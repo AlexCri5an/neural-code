@@ -1,0 +1,1186 @@
+{
+  "schema_version": 2,
+  "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples",
+  "status": "completed_with_errors",
+  "started_at": "2026-12-08T11:24:23.741166Z",
+  "git_commit": "67adb2fce8390fe7c5932436bbaecb1d11d2cc16",
+  "model": "thinkingmachines/Inkling-2-Mini-TEE",
+  "model_api_base": "https://llm.chutes.ai/v1",
+  "model_api_key_env": "CHUTES_API_KEY",
+  "model_settings": {
+    "name": "thinkingmachines/Inkling-2-Mini-TEE",
+    "api_base": "https://llm.chutes.ai/v1",
+    "temperature": null,
+    "max_tokens": null,
+    "reasoning_effort": null,
+    "agentic_reasoning_effort": null,
+    "input_cost_per_million_tokens": null,
+    "cached_input_cost_per_million_tokens": null,
+    "output_cost_per_million_tokens": null,
+    "provider": null,
+    "provider_order": null,
+    "provider_sort": null,
+    "quantizations": null
+  },
+  "proxy_model": "granite4.2:3b",
+  "proxy_api_base": "http://localhost:11434/v1",
+  "proxy_api_key_env": "OLLAMA_API_KEY",
+  "source_filter": "swebench",
+  "task_ids": [
+    "swebench_django__django_10097",
+    "swebench_django__django_10554",
+    "swebench_django_django_11138",
+    "swebench_django_django_11206",
+    "swebench_django__django_10973",
+    "swebench_django_django_11211",
+    "swebench_django__django_11066",
+    "swebench_django__django_11087",
+    "swebench_django_django_11451",
+    "swebench_django_django_11848",
+    "swebench_django_django_12193",
+    "swebench_sympy__sympy_11618",
+    "swebench_sympy__sympy_12096",
+    "swebench_sympy_sympy_13615",
+    "swebench_sympy__sympy_12481",
+    "swebench_sympy_sympy_15875",
+    "swebench_sympy_sympy_16597",
+    "swebench_sympy__sympy_13091",
+    "swebench_sympy_sympy_17139",
+    "swebench_sphinx_doc__sphinx_7440",
+    "swebench_sphinx_doc__sphinx_7454",
+    "swebench_sphinx_doc__sphinx_8056",
+    "swebench_sphinx_doc__sphinx_8621",
+    "swebench_sphinx_doc__sphinx_8721",
+    "swebench_sphinx_doc__sphinx_10673",
+    "swebench_matplotlib__matplotlib_13989",
+    "swebench_matplotlib__matplotlib_20859",
+    "swebench_matplotlib_matplotlib_24149",
+    "swebench_matplotlib__matplotlib_20676",
+    "swebench_matplotlib__matplotlib_20826",
+    "swebench_matplotlib_matplotlib_22719",
+    "swebench_scikit_learn__scikit_learn_10297",
+    "swebench_scikit_learn__scikit_learn_12682",
+    "swebench_scikit_learn__scikit_learn_10908",
+    "swebench_scikit_learn__scikit_learn_11310",
+    "swebench_scikit_learn__scikit_learn_12973",
+    "swebench_astropy__astropy_12907",
+    "swebench_astropy__astropy_13236",
+    "swebench_astropy__astropy_14369",
+    "swebench_astropy__astropy_14365",
+    "swebench_pydata__xarray_2905",
+    "swebench_pydata__xarray_3095",
+    "swebench_pydata__xarray_3151",
+    "swebench_pydata__xarray_3305",
+    "swebench_pytest_dev_pytest_7571",
+    "swebench_pytest_dev_pytest_5631",
+    "swebench_pytest_dev_pytest_10356",
+    "swebench_pytest_dev_pytest_5262",
+    "swebench_astropy_astropy_14995",
+    "swebench_sympy_sympy_13031"
+  ],
+  "instance_ids": [
+    "django__django-10097",
+    "django__django-10554",
+    "django__django-11138",
+    "django__django-11206",
+    "django__django-10973",
+    "django__django-11211",
+    "django__django-11066",
+    "django__django-11087",
+    "django__django-11451",
+    "django__django-11848",
+    "django__django-12193",
+    "sympy__sympy-11618",
+    "sympy__sympy-12096",
+    "sympy__sympy-13615",
+    "sympy__sympy-12481",
+    "sympy__sympy-15875",
+    "sympy__sympy-16597",
+    "sympy__sympy-13091",
+    "sympy__sympy-17139",
+    "sphinx-doc__sphinx-7440",
+    "sphinx-doc__sphinx-7454",
+    "sphinx-doc__sphinx-8056",
+    "sphinx-doc__sphinx-8621",
+    "sphinx-doc__sphinx-8721",
+    "sphinx-doc__sphinx-10673",
+    "matplotlib__matplotlib-13989",
+    "matplotlib__matplotlib-20859",
+    "matplotlib__matplotlib-24149",
+    "matplotlib__matplotlib-20676",
+    "matplotlib__matplotlib-20826",
+    "matplotlib__matplotlib-22719",
+    "scikit-learn__scikit-learn-10297",
+    "scikit-learn__scikit-learn-12682",
+    "scikit-learn__scikit-learn-10908",
+    "scikit-learn__scikit-learn-11310",
+    "scikit-learn__scikit-learn-12973",
+    "astropy__astropy-12907",
+    "astropy__astropy-13236",
+    "astropy__astropy-14369",
+    "astropy__astropy-14365",
+    "pydata__xarray-2905",
+    "pydata__xarray-3095",
+    "pydata__xarray-3151",
+    "pydata__xarray-3305",
+    "pytest-dev__pytest-7571",
+    "pytest-dev__pytest-5631",
+    "pytest-dev__pytest-10356",
+    "pytest-dev__pytest-5262",
+    "astropy__astropy-14995",
+    "sympy__sympy-13031"
+  ],
+  "swebench_tasks": [
+    {
+      "instance_id": "django__django-10097",
+      "repo": "django/django",
+      "base_commit": "b9cf764be62e77b4777b3a75ec256f6209a57671"
+    },
+    {
+      "instance_id": "django__django-10554",
+      "repo": "django/django",
+      "base_commit": "14d026cccb144c6877294ba4cd4e03ebf0842498"
+    },
+    {
+      "instance_id": "django__django-11138",
+      "repo": "django/django",
+      "base_commit": "c84b91b7603e488f7171fdff8f08368ef3d6b856"
+    },
+    {
+      "instance_id": "django__django-11206",
+      "repo": "django/django",
+      "base_commit": "571ab44e8a8936014c22e7eebe4948d9611fd7ce"
+    },
+    {
+      "instance_id": "django__django-10973",
+      "repo": "django/django",
+      "base_commit": "ddb293685235fd09e932805771ae97f72e817181"
+    },
+    {
+      "instance_id": "django__django-11211",
+      "repo": "django/django",
+      "base_commit": "ba726067604ce5a8ca3919edf653496722b433ab"
+    },
+    {
+      "instance_id": "django__django-11066",
+      "repo": "django/django",
+      "base_commit": "4b45b6c8e4d7c9701a332e80d3b1c84209dc36e2"
+    },
+    {
+      "instance_id": "django__django-11087",
+      "repo": "django/django",
+      "base_commit": "8180ffba21bf10f4be905cb0d4890dc2bcff2788"
+    },
+    {
+      "instance_id": "django__django-11451",
+      "repo": "django/django",
+      "base_commit": "e065b293878b1e3ea56655aa9d33e87576cd77ff"
+    },
+    {
+      "instance_id": "django__django-11848",
+      "repo": "django/django",
+      "base_commit": "f0adf3b9b7a19cdee05368ff0c0c2d087f011180"
+    },
+    {
+      "instance_id": "django__django-12193",
+      "repo": "django/django",
+      "base_commit": "3fb7c12158a2402f0f80824f6778112071235803"
+    },
+    {
+      "instance_id": "sympy__sympy-11618",
+      "repo": "sympy/sympy",
+      "base_commit": "360290c4c401e386db60723ddb0109ed499c9f6e"
+    },
+    {
+      "instance_id": "sympy__sympy-12096",
+      "repo": "sympy/sympy",
+      "base_commit": "d7c3045115693e887bcd03599b7ca4650ac5f2cb"
+    },
+    {
+      "instance_id": "sympy__sympy-13615",
+      "repo": "sympy/sympy",
+      "base_commit": "50d8a102f0735da8e165a0369bbb994c7d0592a6"
+    },
+    {
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd"
+    },
+    {
+      "instance_id": "sympy__sympy-15875",
+      "repo": "sympy/sympy",
+      "base_commit": "b506169ad727ee39cb3d60c8b3ff5e315d443d8e"
+    },
+    {
+      "instance_id": "sympy__sympy-16597",
+      "repo": "sympy/sympy",
+      "base_commit": "6fd65310fa3167b9626c38a5487e171ca407d988"
+    },
+    {
+      "instance_id": "sympy__sympy-13091",
+      "repo": "sympy/sympy",
+      "base_commit": "d1320814eda6549996190618a21eaf212cfd4d1e"
+    },
+    {
+      "instance_id": "sympy__sympy-17139",
+      "repo": "sympy/sympy",
+      "base_commit": "1d3327b8e90a186df6972991963a5ae87053259d"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7440",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "9bb204dcabe6ba0fc422bf4a45ad0c79c680d90b"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7454",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "aca3f825f2e4a8817190f3c885a242a285aa0dba"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8056",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "e188d56ed1248dead58f3f8018c0e9a3f99193f7"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8621",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "21698c14461d27933864d73e6fba568a154e83b3"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8721",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "82ef497a8c88f0f6e50d84520e7276bfbf65025d"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10673",
+      "repo": "sphinx-doc/sphinx",
+      "base_commit": "f35d2a6cc726f97d0e859ca7a0e1729f7da8a6c8"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-13989",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a3e2897bfaf9eaac1d6649da535c4e721c89fa69"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20859",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "64619e53e9d0ed417daba287ac0d3a06943a54d5"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24149",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "af39f1edffcd828f05cfdd04f2e59506bb4a27bc"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20676",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "6786f437df54ca7780a047203cbcfaa1db8dc542"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20826",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a0d2e399729d36499a1924e5ca5bc067c8396810"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22719",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "a2a1b0a11b993fe5f8fab64b6161e99243a6393c"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12682",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "d360ffa7c5896a91ae498b3fb9cf464464ce8f34"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10908",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "67d06b18c68ee4452768f8a1e868565dd4354abf"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11310",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "553b5fb8f84ba05c8397f26dd079deece2b05029"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12973",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "a7b8b9e9e16d4e15fabda5ae615086c2e1c47d8a"
+    },
+    {
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "base_commit": "d16bfe05a744909de4b27f5875fe0d4ed41ce607"
+    },
+    {
+      "instance_id": "astropy__astropy-13236",
+      "repo": "astropy/astropy",
+      "base_commit": "6ed769d58d89380ebaa1ef52b300691eefda8928"
+    },
+    {
+      "instance_id": "astropy__astropy-14369",
+      "repo": "astropy/astropy",
+      "base_commit": "fa4e8d1cd279acf9b24560813c8652494ccd5922"
+    },
+    {
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "base_commit": "7269fa3e33e8d02485a647da91a5a2a60a06af61"
+    },
+    {
+      "instance_id": "pydata__xarray-2905",
+      "repo": "pydata/xarray",
+      "base_commit": "7c4e2ac83f7b4306296ff9b7b51aaf016e5ad614"
+    },
+    {
+      "instance_id": "pydata__xarray-3095",
+      "repo": "pydata/xarray",
+      "base_commit": "1757dffac2fa493d7b9a074b84cf8c830a706688"
+    },
+    {
+      "instance_id": "pydata__xarray-3151",
+      "repo": "pydata/xarray",
+      "base_commit": "118f4d996e7711c9aced916e6049af9f28d5ec66"
+    },
+    {
+      "instance_id": "pydata__xarray-3305",
+      "repo": "pydata/xarray",
+      "base_commit": "69c7e01e5167a3137c285cb50d1978252bb8bcbf"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7571",
+      "repo": "pytest-dev/pytest",
+      "base_commit": "422685d0bdc110547535036c1ff398b5e1c44145"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5631",
+      "repo": "pytest-dev/pytest",
+      "base_commit": "cb828ebe70b4fa35cd5f9a7ee024272237eab351"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10356",
+      "repo": "pytest-dev/pytest",
+      "base_commit": "3c1534944cbd34e8a41bc9e76818018fadefc9a1"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5262",
+      "repo": "pytest-dev/pytest",
+      "base_commit": "58e6a09db49f34886ff13f3b7520dd0bcd7063cd"
+    },
+    {
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "base_commit": "b16c7d12ccbc7b2d20364b89fb44285bcbfede54"
+    },
+    {
+      "instance_id": "sympy__sympy-13031",
+      "repo": "sympy/sympy",
+      "base_commit": "2dfa7457f20ee187fbb09b5b6a1631da4458388c"
+    }
+  ],
+  "agent_runtime": {
+    "runtime": "mini-SWE-agent official SWE-bench batch runner",
+    "runner": "mini-extra swebench",
+    "mini_swe_agent_version": "2.4.6",
+    "agent": "minisweagent.run.benchmarks.utils.common.ProgressTrackingAgent",
+    "environment": "minisweagent.environments.docker.DockerEnvironment",
+    "network_disabled": true,
+    "memory_limit": "6g",
+    "cpu_limit": 2.0,
+    "pids_limit": 256,
+    "step_limit": 75,
+    "task_images": {
+      "django__django-10097": "swebench/sweb.eval.x86_64.django_1776_django-10097:latest",
+      "django__django-10554": "swebench/sweb.eval.x86_64.django_1776_django-10554:latest",
+      "django__django-11138": "swebench/sweb.eval.x86_64.django_1776_django-11138:latest",
+      "django__django-11206": "swebench/sweb.eval.x86_64.django_1776_django-11206:latest",
+      "django__django-10973": "swebench/sweb.eval.x86_64.django_1776_django-10973:latest",
+      "django__django-11211": "swebench/sweb.eval.x86_64.django_1776_django-11211:latest",
+      "django__django-11066": "swebench/sweb.eval.x86_64.django_1776_django-11066:latest",
+      "django__django-11087": "swebench/sweb.eval.x86_64.django_1776_django-11087:latest",
+      "django__django-11451": "swebench/sweb.eval.x86_64.django_1776_django-11451:latest",
+      "django__django-11848": "swebench/sweb.eval.x86_64.django_1776_django-11848:latest",
+      "django__django-12193": "swebench/sweb.eval.x86_64.django_1776_django-12193:latest",
+      "sympy__sympy-11618": "swebench/sweb.eval.x86_64.sympy_1776_sympy-11618:latest",
+      "sympy__sympy-12096": "swebench/sweb.eval.x86_64.sympy_1776_sympy-12096:latest",
+      "sympy__sympy-13615": "swebench/sweb.eval.x86_64.sympy_1776_sympy-13615:latest",
+      "sympy__sympy-12481": "swebench/sweb.eval.x86_64.sympy_1776_sympy-12481:latest",
+      "sympy__sympy-15875": "swebench/sweb.eval.x86_64.sympy_1776_sympy-15875:latest",
+      "sympy__sympy-16597": "swebench/sweb.eval.x86_64.sympy_1776_sympy-16597:latest",
+      "sympy__sympy-13091": "swebench/sweb.eval.x86_64.sympy_1776_sympy-13091:latest",
+      "sympy__sympy-17139": "swebench/sweb.eval.x86_64.sympy_1776_sympy-17139:latest",
+      "sphinx-doc__sphinx-7440": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7440:latest",
+      "sphinx-doc__sphinx-7454": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-7454:latest",
+      "sphinx-doc__sphinx-8056": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8056:latest",
+      "sphinx-doc__sphinx-8621": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8621:latest",
+      "sphinx-doc__sphinx-8721": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8721:latest",
+      "sphinx-doc__sphinx-10673": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-10673:latest",
+      "matplotlib__matplotlib-13989": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-13989:latest",
+      "matplotlib__matplotlib-20859": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-20859:latest",
+      "matplotlib__matplotlib-24149": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-24149:latest",
+      "matplotlib__matplotlib-20676": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-20676:latest",
+      "matplotlib__matplotlib-20826": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-20826:latest",
+      "matplotlib__matplotlib-22719": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-22719:latest",
+      "scikit-learn__scikit-learn-10297": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10297:latest",
+      "scikit-learn__scikit-learn-12682": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-12682:latest",
+      "scikit-learn__scikit-learn-10908": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10908:latest",
+      "scikit-learn__scikit-learn-11310": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-11310:latest",
+      "scikit-learn__scikit-learn-12973": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-12973:latest",
+      "astropy__astropy-12907": "swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest",
+      "astropy__astropy-13236": "swebench/sweb.eval.x86_64.astropy_1776_astropy-13236:latest",
+      "astropy__astropy-14369": "swebench/sweb.eval.x86_64.astropy_1776_astropy-14369:latest",
+      "astropy__astropy-14365": "swebench/sweb.eval.x86_64.astropy_1776_astropy-14365:latest",
+      "pydata__xarray-2905": "swebench/sweb.eval.x86_64.pydata_1776_xarray-2905:latest",
+      "pydata__xarray-3095": "swebench/sweb.eval.x86_64.pydata_1776_xarray-3095:latest",
+      "pydata__xarray-3151": "swebench/sweb.eval.x86_64.pydata_1776_xarray-3151:latest",
+      "pydata__xarray-3305": "swebench/sweb.eval.x86_64.pydata_1776_xarray-3305:latest",
+      "pytest-dev__pytest-7571": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7571:latest",
+      "pytest-dev__pytest-5631": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5631:latest",
+      "pytest-dev__pytest-10356": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-10356:latest",
+      "pytest-dev__pytest-5262": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-5262:latest",
+      "astropy__astropy-14995": "swebench/sweb.eval.x86_64.astropy_1776_astropy-14995:latest",
+      "sympy__sympy-13031": "swebench/sweb.eval.x86_64.sympy_1776_sympy-13031:latest"
+    },
+    "task_definition_sha256": {
+      "django__django-10097": {
+        "task_yaml": "b30b6b11711a558d63a9d0fd26b3299d1e007e11a64ab0d8743b5bade9f42bf7",
+        "Dockerfile": "6c6ddee02dcf41160552501b3389c17db497b2fc70290b409905f6aebb44b03a"
+      },
+      "django__django-10554": {
+        "task_yaml": "9c8e45ba2e36d756ba26589bd80aed689cb206a9bf182bff801f70bfd82cede1",
+        "Dockerfile": "178b3a3307770e211f2d49a4e83ddf4d52d0cdf9ee6749f179fbbe2c0ecafb5a"
+      },
+      "django__django-11138": {
+        "task_yaml": "53742758830c5d67f6a7eb2c504162c1407ffe3c930daf81e9fbb30af902b32a",
+        "Dockerfile": "388ff7de56be11d6210c51e93b52ff55a5c1121fbc5f22822b4160d928fb9d57"
+      },
+      "django__django-11206": {
+        "task_yaml": "a75e19a613acf587edc6479d26f08e30e2bd123acd4e343187da61179e3ad9db",
+        "Dockerfile": "5b8ba97c8249c5b3862a143a1b431c8d259545a5796c1723d020e212bf97d745"
+      },
+      "django__django-10973": {
+        "task_yaml": "0e044f143bd199e1962ade38d3aceb7c9a7b95d937c81d3ae0ca98481e49bb64",
+        "Dockerfile": "6a2d96bc811d4bb6164c2c7a1e017f05dddd0d011504391071edd1441b1a11c6"
+      },
+      "django__django-11211": {
+        "task_yaml": "5dacf40cf8a5c43f89da49458a55dff69416b622726ea03d2493be9b7e9bf02e",
+        "Dockerfile": "f6d7e4767db987ffb7b6548adb559b1e7fb529aab60a187401114f53df607c08"
+      },
+      "django__django-11066": {
+        "task_yaml": "2018096114d671feadf803c8266607a6fdf0adc1e6befbb4123d83150d29475e",
+        "Dockerfile": "4da3876f6f7b1ee7df1fa82bb484c03de3508a85faf15a42f3900cc300552aa1"
+      },
+      "django__django-11087": {
+        "task_yaml": "fde4f5869dae13348e5b3af1e81c1fb1aa2ba8a6a205874918faa6f28cfcd88a",
+        "Dockerfile": "b230760142dfb47b4bd1d83c1f2a9a0103e4de4c156278714ae4332e8f69fa70"
+      },
+      "django__django-11451": {
+        "task_yaml": "51e5ec6130110aedc0fa8df55c1b5b7af08f491e4c8e7d685f88ce770c3d1b3d",
+        "Dockerfile": "44c2d3363a39a0b8fa87eb93ad891626df00f1d93191c77b6bced2d5e64af180"
+      },
+      "django__django-11848": {
+        "task_yaml": "f73eeb35c10db71afe65a59817e399a45965d4be24f278b2c8f8cda44619f826",
+        "Dockerfile": "d682cca9427736dd49dfc602de9eb8f2a2d33fa156577ebf760576b60e88cd37"
+      },
+      "django__django-12193": {
+        "task_yaml": "120060d725a60510edeaaba1668fc91290cdc642ab2e3fffc15566cba7b9f742",
+        "Dockerfile": "cc37802f451bd72c3416e4dc0bfadec182e39d8b157d9833ee55b6404522f126"
+      },
+      "sympy__sympy-11618": {
+        "task_yaml": "8b255f1353ef2df2f53d5313e1ee596b1f9fd2e06178e3d8be63c606cae592e0",
+        "Dockerfile": "80d68fae39bdac3e30c0466526cd05680eaf5948bca2980874683aa502dd189b"
+      },
+      "sympy__sympy-12096": {
+        "task_yaml": "5f367abf88b0a6093bd5a11a96c1280600688715937e4ceb1d7a8bcc199dd216",
+        "Dockerfile": "ad110aa0d18871f3d01eab9d84951ca5074bb031e78aaeab878a51b3d55df1bf"
+      },
+      "sympy__sympy-13615": {
+        "task_yaml": "bfbbc52cab7bd51db1c9a3d690e2504a2535a469f48b3dd26be1d5183f1642a1",
+        "Dockerfile": "daa19ff880e272e0520a950af624be131de7f99bffff8ebffd5c72353680f9aa"
+      },
+      "sympy__sympy-12481": {
+        "task_yaml": "9a2ef8ef7a93c7353d7ef4f065c76d40890ed944e56447350698908cc4683916",
+        "Dockerfile": "3293458bcd9ffd480645943232f71ef76df1198b5e9fce5b0947606c585b7dca"
+      },
+      "sympy__sympy-15875": {
+        "task_yaml": "f7df12cce636f59da5bcb83a0ee8fcee267f38c9a9b75bd749234cf00ce27293",
+        "Dockerfile": "f9b7ecac50fa93b199023f1ad7a1c083585a5ad2244ea305eac64c158d7d96c2"
+      },
+      "sympy__sympy-16597": {
+        "task_yaml": "ccaebd29ab0956374a53f54f3921099c73fc7e3160500ec0d05e6507b760cf1d",
+        "Dockerfile": "cb66b189d04983edfab92cbf05733d329b2f11efce3896cb25316312799729e7"
+      },
+      "sympy__sympy-13091": {
+        "task_yaml": "442001b6fceace6c88cd0bfcc8c5fdefaafcabd23b1dff9265c2af9deb13264a",
+        "Dockerfile": "9c1d8f4cf71014ff953f70e96432d95cf928681ae14c49e2736aaf59bbe3fbdd"
+      },
+      "sympy__sympy-17139": {
+        "task_yaml": "0725cf32b04fa51369e1dbb90b3cb14b4927a29dc2882e36bfa31c9df3ef5760",
+        "Dockerfile": "6e83112aae087779554a054244c572b8f4695358356342f254cf2149a505535c"
+      },
+      "sphinx-doc__sphinx-7440": {
+        "task_yaml": "37b76db2eb9c3cc934e7491bfecfa9a6ed5d14b31565175c355c427d5cc3909f",
+        "Dockerfile": "64298d221e19d8f93af0694e9be6665b0951eee90d0dc4094792b811f507f9c9"
+      },
+      "sphinx-doc__sphinx-7454": {
+        "task_yaml": "9191e959601b00d17a2fdb32b96285d5118e5e423b3f32986f938be215d4afc6",
+        "Dockerfile": "a24788ad0fd4068b5e25c907b50357265209781a8a541c4eb3f0b35c7d70fd31"
+      },
+      "sphinx-doc__sphinx-8056": {
+        "task_yaml": "80216c986c439941c656e8b305c07f1e115795c795b2e9793a62b72db376b1b4",
+        "Dockerfile": "3a8efc87fd0293fbd6fec2989e3686933c191aa83bc1fc4062d1b9779ee10f27"
+      },
+      "sphinx-doc__sphinx-8621": {
+        "task_yaml": "710a750b625091f55512661b2bbce098788f4a8bb83274ec6ca0be1c34623817",
+        "Dockerfile": "71b97c0b4eac4302b10511a7d9f8fe00cd46cc65aa5b221b6700b2487ccf5cc0"
+      },
+      "sphinx-doc__sphinx-8721": {
+        "task_yaml": "06e501a6516c3dd26297dba7de5042c2bc9020fa43e7a9e01a73c6a7dafe2a54",
+        "Dockerfile": "2706681bb1f4d6207242669628a97b3a21836e8fc29edec79f9f0b87cf913839"
+      },
+      "sphinx-doc__sphinx-10673": {
+        "task_yaml": "ba89b5e5d350f87c3b64c8961b63211eb668c19956a2af7bedb0016a59952843",
+        "Dockerfile": "e93723582b539e6f606f8521fed82f938046910a571c5255956db18cd60bd4e0"
+      },
+      "matplotlib__matplotlib-13989": {
+        "task_yaml": "38448e7b4c43170fd6d5ea2f8034e173539d7f94c40ac153ba1b6e1ee46c5cd4",
+        "Dockerfile": "7cad0835ed106bfbecdb8dca1d9a038417aecc4f2690d0c52202948d77a865fa"
+      },
+      "matplotlib__matplotlib-20859": {
+        "task_yaml": "1bd8f3541c767c6b10b335ef3f4eea11701a5714e02107f124fcb01e816fe755",
+        "Dockerfile": "e2bc6292533b96e06702bb41160807437acd87de234494335050403d02058947"
+      },
+      "matplotlib__matplotlib-24149": {
+        "task_yaml": "11cb829bb8d591d04d90a8e56484fac0a9b66f95a9b87bdd7179c2102d8b8b79",
+        "Dockerfile": "5ec753641a812d51be6fffe15700fb3128a1de45dd98fafb1bf3797809c4afc4"
+      },
+      "matplotlib__matplotlib-20676": {
+        "task_yaml": "5b0fcd5bb26257f9b7f23a2a76095c39d34ad5a9a65d41bc9a61dca14549fd42",
+        "Dockerfile": "8a235f88df3627203916a6e21ea5ad6f5df628f5543678255eb67878bfcacf41"
+      },
+      "matplotlib__matplotlib-20826": {
+        "task_yaml": "782a1bbbb74ec525fb103c1c5508d8aec98a1b2e9534c35568f220c6f52246be",
+        "Dockerfile": "4fa10b80109dd99d0051c8613b5a531bf3467317876a2f1ed48f56ad4526f054"
+      },
+      "matplotlib__matplotlib-22719": {
+        "task_yaml": "8da01e59a9d9f2e33f7baccfbba155ac14da6331045230f149934dc73bc61c26",
+        "Dockerfile": "07daf5ae92578315275f18ba5acfccb8e4bedc993eb7de5bc21fffa4c7a66c1a"
+      },
+      "scikit-learn__scikit-learn-10297": {
+        "task_yaml": "942861bfa5c0a1756cef5873d5ba90373bb8ab90d60e68a6d2f064a5ecdb1f5a",
+        "Dockerfile": "98fc90e42db55d501244a6cfdfc97e83e05727a0c63db13ae61956bca641b8cc"
+      },
+      "scikit-learn__scikit-learn-12682": {
+        "task_yaml": "8b403d5b9061db18041f12e34732f966e6203300cb0f0609d53bdb6927540ce4",
+        "Dockerfile": "8240099192eaf276fe40422fbcd089a1d663b11b7d5e645c25906b496c4841fc"
+      },
+      "scikit-learn__scikit-learn-10908": {
+        "task_yaml": "dad7bf257e9a15b1a58173c7c04e27dd2bf4c5a0df4c8e80cc299b0feb41991b",
+        "Dockerfile": "f1cc80fcfe4c82e3ab4ee6d2491f6a4c397f6bbfaff6a98fcde3cd5ef99dbf8b"
+      },
+      "scikit-learn__scikit-learn-11310": {
+        "task_yaml": "155d3567623918811403672e3ec50b0606f328877e89832ea735cd87f7d78775",
+        "Dockerfile": "59deb00f6fc6d135849cb410df245d246d51ce9fb438c3c47ecb2cf5ded573eb"
+      },
+      "scikit-learn__scikit-learn-12973": {
+        "task_yaml": "8e8480a7a7e87e49d76e86c6da72355944dac187880392ea4c7199afe3d18b38",
+        "Dockerfile": "14ed72b9d704f39b729950377f1e591ae8c7fad75dfa1144d6f4f8f1b8dcd4c7"
+      },
+      "astropy__astropy-12907": {
+        "task_yaml": "826c98b246e267afffb1bcc71d4de98932a468e775cfc1a5842528d557e7d3a7",
+        "Dockerfile": "ee5e34e9ba01750dacb0ae605d1ad6a2a9caa0658b5ed6a78129b1db112ad770"
+      },
+      "astropy__astropy-13236": {
+        "task_yaml": "6dc04bcc68629b0a51e39b56b7ff8568a3fb7ba369576183315c96a470583e9f",
+        "Dockerfile": "76c30b34e469bf171d944a178c03f810a6a5dba5e569e23ebd1099e13d70a7ae"
+      },
+      "astropy__astropy-14369": {
+        "task_yaml": "a7266ddef20e815793776a2ee89b748b251ffff22c03ea6258e995bc013e2537",
+        "Dockerfile": "ff21329953fdd6179191da05d8a6be14d3aa53de9d3dfc7d59f9879b68c231c9"
+      },
+      "astropy__astropy-14365": {
+        "task_yaml": "c332de242b0a3a4cc7ac75023e81e302f8ff8507c0b81c9b1b1d6c9ad79c2289",
+        "Dockerfile": "c2992b5c42d2b50456a90d3e59e1b3e47c33ec5fd2769c6853dd5f7865b5a03f"
+      },
+      "pydata__xarray-2905": {
+        "task_yaml": "de185dc3784e65b4127b217f0bc1a774310a61b4698d2667f4f5731ebbc58e9a",
+        "Dockerfile": "c1035812a900bb7c6a789a6a572f7b6669e12b8f012ffefd01d2c7715ef1dbb0"
+      },
+      "pydata__xarray-3095": {
+        "task_yaml": "1c22c6e3c47832803b919e6f262ad5318dd82bab707505621ab5c134441d2758",
+        "Dockerfile": "021d0bee432f5c181099ac0bc7f2b37c2a950fea63fa922b00b35b8cd331e661"
+      },
+      "pydata__xarray-3151": {
+        "task_yaml": "05521213894f89dc7d71774b091e121339c51b1a061b8d532e03d353eba677bb",
+        "Dockerfile": "a388a53ae48230c4076c8e894ef8fbc1f520c75a4b8c864468dec6035b81ecae"
+      },
+      "pydata__xarray-3305": {
+        "task_yaml": "d9e2bb4d4b4166223490f9d0b7da12d45d934a6c4107d6e1f23c0a4058d35c0f",
+        "Dockerfile": "85bc79cf9f47738e779ef0fdc2570fa0e3b987d8f33abfad4ca3d822e3b77f7f"
+      },
+      "pytest-dev__pytest-7571": {
+        "task_yaml": "f798053e750177af637fefb9162d0acc8a17d53d685a5d2c1d1fe47cdaf539a3",
+        "Dockerfile": "854ccd4021de8e495168f37e4f22f0fe3d77e3d54c4d1b327112644b842b9783"
+      },
+      "pytest-dev__pytest-5631": {
+        "task_yaml": "1aa93c133b464b928938f2afa0b7986457556eee7315b3e98ce89270308528f6",
+        "Dockerfile": "528f42c3f18f3d2cede7f2fd65d1b76b3c17c0db8ca7a14d6e0197a83c87ed56"
+      },
+      "pytest-dev__pytest-10356": {
+        "task_yaml": "cbc7b2d69c02c7e4fdf9880f5d97127a08fbb4127523d5b4ab81da41a4dee253",
+        "Dockerfile": "b485ffef755a18431d5fa294bbe110d08e30307318f1bf856968313e407bc4ff"
+      },
+      "pytest-dev__pytest-5262": {
+        "task_yaml": "872db72f1cfe06f917eb9fb54717ee892cfc24f3a66fdee1ae658fb0a1b26f21",
+        "Dockerfile": "7fe38bf6ab3197766d79f497505deadf380ab0a7275bfe9543cd2d08582fc5a6"
+      },
+      "astropy__astropy-14995": {
+        "task_yaml": "d5400a7c0d70f11a83db53077eb4db3d44ea2b8062b5dcb306c185336a35e999",
+        "Dockerfile": "57c76215f938ebcc65eef46b4219c9f05d8aa11c767dc30fdb3ed13209640d3c"
+      },
+      "sympy__sympy-13031": {
+        "task_yaml": "88802307d3d8f7720baeab48a6fd1a7c0fcaff07bae33cc0482ce459ee381b4a",
+        "Dockerfile": "c3e3e9586762afc95e3cd5c698d4b265dbc97ffb5621654278d207e980703b48"
+      }
+    }
+  },
+  "samples_per_prompt": 3,
+  "inference_workers": 3,
+  "conditions": [
+    {
+      "id": "A",
+      "name": "direct_generation"
+    },
+    {
+      "id": "B",
+      "name": "ask_when_uncertain"
+    }
+  ],
+  "variants": [
+    "clear",
+    "underspecified"
+  ],
+  "config_sha256": {
+    "experiment.yaml": "e027db578fede40ff2978ea734cfd719782a4cdef969063c3716f06a0cb79363",
+    "prompts.yaml": "d76978bef486db6418e19a8b10f928e67a46c06ee89b64afacdeaccc7819eca2",
+    "combined_dataset.jsonl": "bacf72cb805b9b82b2eeb7c520d07abf16b801937ee87d747aeee5b80b2f056a"
+  },
+  "source_sha256": {
+    "src/neural_code/swebench/official_batch.py": "c5971a70fd13f3541c1880846da7c46fd78f53651029a66f67d809100180aa00",
+    "src/neural_code/swebench/official_model.py": "8309eb387f5a25314d48c2a6420f65f19e2ad6393148fc5c9793ebc1d8200e9a",
+    "src/neural_code/inference/runner.py": "efe6f579cf5fde702d00241b7d3877030bf481ea2f75e6ee5f4171fd3d37e648",
+    "src/neural_code/pipeline/conversation_runner.py": "eb88e683112aee6cb82c10bb41c505a00ae0999e32bdbf1d89974e41f90a34d3",
+    "src/neural_code/pipeline/prompter.py": "e3e8c0a62f494c0aaf1eeef4fe6efe279fe54503607f93e4841f86774cbfc812",
+    "src/neural_code/pipeline/user_proxy.py": "e4a4016d6df649e87c775229d4c16c5a3e049d7a9db75c750145c2af47717fa3",
+    "src/neural_code/utils/config.py": "288d0b25b24cdd7e404db724a26b5127da5b76da1244078fd276d42694b7bb1f",
+    "src/neural_code/utils/logger.py": "66080d57a7c4e371c0d7c811b6223e68fcc81744f07a6e4f222d0b6ad43424d0",
+    "src/neural_code/utils/rate_limiter.py": "f182ef76886a1b33c7454185389d96c2cd61ef4952c5096da37e5d4c9e091a1f",
+    "src/neural_code/analysis/summary.py": "bb6ab87506d5877684ad8ae26169b06fe70a8ceb83d7448157bc71762774d142",
+    "src/neural_code/pipeline/response_parser.py": "5ed3566bc7e36f7209b9ebedb72da013a22d83c4566e842c955c2152715c6f94",
+    "src/neural_code/reporting/extract.py": "a7fe0ba7ddd252bc354467a83a9ba586467df639f6e109f2f774cd080ece9a02",
+    "src/neural_code/evaluation/swebench_executor.py": "ede0b38ea34cfb3a0d944a3fc0a1a9c56f2e55007a7ff2c5a2f99a20f9e3a341"
+  },
+  "run_directory": "/Users/alexandrucrisan/USI/YEAR_1/SEM_1/NEURAL_CODE_1.2/neural-code/runs/inkling-2-mini-chutes-swebench-50x2",
+  "inference_file": "inference.jsonl",
+  "cell_errors": 9,
+  "finished_at": "2026-12-09T16:26:07.214561Z",
+  "extraction": {
+    "status": "completed",
+    "cell_count": 600,
+    "file": "cells.jsonl",
+    "finished_at": "2026-12-09T16:35:50.333750Z"
+  },
+  "evaluation": {
+    "benchmark": "SWE-bench Verified",
+    "harness": "official SWE-bench Docker harness",
+    "harness_version": "5.0.2",
+    "status": "completed",
+    "cells": [
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 40,
+        "resolved_instances": 33,
+        "unresolved_instances": 7,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 10,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7440",
+          "sphinx-doc__sphinx-7454",
+          "sympy__sympy-13091",
+          "sympy__sympy-15875"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 37,
+        "resolved_instances": 32,
+        "unresolved_instances": 5,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 0,
+        "empty_patch_instances": 13,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [],
+        "empty_patch_ids": [
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "pydata__xarray-3305",
+          "pytest-dev__pytest-10356",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sympy__sympy-13031",
+          "sympy__sympy-13091",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {}
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 39,
+        "resolved_instances": 34,
+        "unresolved_instances": 5,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 11,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "pydata__xarray-3095",
+          "pydata__xarray-3151",
+          "sphinx-doc__sphinx-10673",
+          "sympy__sympy-13031",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 35,
+        "resolved_instances": 21,
+        "unresolved_instances": 14,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 15,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "django__django-11211",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "matplotlib__matplotlib-20859",
+          "matplotlib__matplotlib-24149",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8721",
+          "sympy__sympy-13031",
+          "sympy__sympy-15875",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 34,
+        "resolved_instances": 21,
+        "unresolved_instances": 13,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 16,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "django__django-11211",
+          "matplotlib__matplotlib-20826",
+          "matplotlib__matplotlib-20859",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7440",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sphinx-doc__sphinx-8721",
+          "sympy__sympy-12096",
+          "sympy__sympy-13031",
+          "sympy__sympy-13615",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 32,
+        "resolved_instances": 22,
+        "unresolved_instances": 10,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 18,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "django__django-11211",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "matplotlib__matplotlib-20859",
+          "matplotlib__matplotlib-24149",
+          "pydata__xarray-3095",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sphinx-doc__sphinx-8721",
+          "sympy__sympy-13031",
+          "sympy__sympy-13091",
+          "sympy__sympy-15875",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 38,
+        "resolved_instances": 31,
+        "unresolved_instances": 7,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 12,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sphinx-doc__sphinx-8721",
+          "sympy__sympy-13031",
+          "sympy__sympy-13091",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 40,
+        "resolved_instances": 33,
+        "unresolved_instances": 7,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 10,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20826",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7440",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sympy__sympy-13091",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 39,
+        "resolved_instances": 35,
+        "unresolved_instances": 4,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 11,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20826",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sympy__sympy-13091",
+          "sympy__sympy-15875",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 38,
+        "resolved_instances": 29,
+        "unresolved_instances": 9,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 12,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20826",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sphinx-doc__sphinx-8721",
+          "sympy__sympy-13031",
+          "sympy__sympy-13091",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 36,
+        "resolved_instances": 26,
+        "unresolved_instances": 10,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 14,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "django__django-10554",
+          "django__django-11066",
+          "django__django-11087",
+          "django__django-11138",
+          "matplotlib__matplotlib-20826",
+          "matplotlib__matplotlib-20859",
+          "matplotlib__matplotlib-24149",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8056",
+          "sphinx-doc__sphinx-8721",
+          "sympy__sympy-12096",
+          "sympy__sympy-13031",
+          "sympy__sympy-13091"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      },
+      {
+        "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2",
+        "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2",
+        "status": "completed",
+        "prediction_file": "swebench/predictions/thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2/predictions.jsonl",
+        "official_report": "swebench/evaluation/thinkingmachines__Inkling-2-Mini-TEE.inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2.json",
+        "return_code": 0,
+        "dataset_instances": 50,
+        "submitted_instances": 50,
+        "completed_instances": 36,
+        "resolved_instances": 27,
+        "unresolved_instances": 9,
+        "error_instances": 0,
+        "error_ids": [],
+        "infra_failure_instances": 0,
+        "ambiguous_failure_instances": 1,
+        "empty_patch_instances": 14,
+        "infra_failure_ids": [],
+        "ambiguous_failure_ids": [
+          "pytest-dev__pytest-10356"
+        ],
+        "empty_patch_ids": [
+          "astropy__astropy-13236",
+          "django__django-10097",
+          "django__django-10554",
+          "django__django-11087",
+          "django__django-11138",
+          "django__django-11211",
+          "matplotlib__matplotlib-20676",
+          "matplotlib__matplotlib-20826",
+          "matplotlib__matplotlib-20859",
+          "sphinx-doc__sphinx-10673",
+          "sphinx-doc__sphinx-7454",
+          "sphinx-doc__sphinx-8621",
+          "sympy__sympy-13615",
+          "sympy__sympy-16597"
+        ],
+        "failure_reasons": {
+          "pytest-dev__pytest-10356": "no_tests_collected"
+        }
+      }
+    ],
+    "finished_at": "2026-12-09T17:01:31.266802Z"
+  },
+  "analysis": {
+    "status": "completed",
+    "summary_file": "summary.json"
+  }
+}

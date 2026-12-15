@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "run_id": "gpt-6-luna_granite4.2-3b_mceval_50tasks-3samples",
+  "judge_model": "gpt-6.1-terra",
+  "prompt_version": "question-labeler-v1.0",
+  "prompt_sha256": "29cb2977f2dcc13af95fc970bcdc61dcb17ca91b50c9da92783e4f6835211812",
+  "question_count": 160,
+  "labeled_count": 160,
+  "unclassifiable_count": 0,
+  "error_count": 0,
+  "not_processed_count": 0,
+  "labels": {
+    "unnecessary": 56,
+    "useful": 59,
+    "relevant_not_needed": 45
+  },
+  "proxy_answer_assessments": {
+    "accurate": 48,
+    "appropriate_refusal": 61,
+    "inappropriate_refusal": 22,
+    "incorrect": 13,
+    "not_provided": 1,
+    "partially_accurate": 6,
+    "unsupported": 9
+  },
+  "by_model_condition_variant": {
+    "gpt-6-luna/B/clear": {
+      "unnecessary": 56
+    },
+    "gpt-6-luna/B/underspecified": {
+      "relevant_not_needed": 45,
+      "useful": 59
+    }
+  },
+  "generated_at": "2026-12-13T14:55:11.395926Z",
+  "source_cells_file": "cells.jsonl",
+  "output_file": "question_labels.jsonl"
+}

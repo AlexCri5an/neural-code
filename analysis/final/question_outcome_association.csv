@@ -1,0 +1,20 @@
+model_family,model,benchmark,condition,variant,question_behavior,metric,interpretation,numerator,denominator,estimate
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,90.0,101.0,0.8910891089108911
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,unnecessary_question_only,success_rate_given_question_behavior,Observational association; not a causal effect.,37.0,49.0,0.7551020408163265
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,at_least_one_useful_question,success_rate_given_question_behavior,Observational association; not a causal effect.,43.0,56.0,0.7678571428571429
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,37.0,57.0,0.6491228070175439
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,relevant_not_needed_only,success_rate_given_question_behavior,Observational association; not a causal effect.,19.0,37.0,0.5135135135135135
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,96.0,149.0,0.6442953020134228
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,unnecessary_question_only,success_rate_given_question_behavior,Observational association; not a causal effect.,1.0,1.0,1.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,at_least_one_useful_question,success_rate_given_question_behavior,Observational association; not a causal effect.,62.0,112.0,0.5535714285714286
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,20.0,25.0,0.8
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,relevant_not_needed_only,success_rate_given_question_behavior,Observational association; not a causal effect.,5.0,13.0,0.38461538461538464
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,96.0,125.0,0.768
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,unnecessary_question_only,success_rate_given_question_behavior,Observational association; not a causal effect.,18.0,25.0,0.72
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,at_least_one_useful_question,success_rate_given_question_behavior,Observational association; not a causal effect.,48.0,59.0,0.8135593220338984
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,43.0,72.0,0.5972222222222222
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,relevant_not_needed_only,success_rate_given_question_behavior,Observational association; not a causal effect.,11.0,19.0,0.5789473684210527
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,99.0,150.0,0.66
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,at_least_one_useful_question,success_rate_given_question_behavior,Observational association; not a causal effect.,40.0,65.0,0.6153846153846154
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,no_question,success_rate_given_question_behavior,Observational association; not a causal effect.,41.0,82.0,0.5
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,relevant_not_needed_only,success_rate_given_question_behavior,Observational association; not a causal effect.,1.0,3.0,0.3333333333333333

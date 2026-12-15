@@ -1,0 +1,13 @@
+model_family,metric,benchmark_1,benchmark_1_estimate,benchmark_1_task_count,benchmark_2,benchmark_2_estimate,benchmark_2_task_count,difference_benchmark_2_minus_benchmark_1,interpretation,variant
+GPT-6 Luna,B_underspecified_question_cell_rate,McEval-Hard,0.62,50,SWE-bench Verified,0.8333333333333333,50,0.21333333333333326,Descriptive benchmark contrast; task sets differ.,
+GPT-6 Luna,B_clear_unnecessary_question_rate,McEval-Hard,0.32666666666666666,50,SWE-bench Verified,0.006666666666666666,50,-0.32,Descriptive benchmark contrast; task sets differ.,
+GPT-6 Luna,underspecified_useful_question_share,McEval-Hard,0.5673076923076923,36,SWE-bench Verified,0.8888888888888888,44,0.32158119658119655,Descriptive benchmark contrast; task sets differ.,
+GPT-6 Luna,B_underspecified_success_rate,McEval-Hard,0.66,50,SWE-bench Verified,0.58,50,-0.08000000000000007,Descriptive benchmark contrast; task sets differ.,
+Inkling-2 Mini,B_underspecified_question_cell_rate,McEval-Hard,0.52,50,SWE-bench Verified,0.45333333333333337,50,-0.06666666666666665,Descriptive benchmark contrast; task sets differ.,
+Inkling-2 Mini,B_clear_unnecessary_question_rate,McEval-Hard,0.16666666666666663,50,SWE-bench Verified,0.0,50,-0.16666666666666663,Descriptive benchmark contrast; task sets differ.,
+Inkling-2 Mini,underspecified_useful_question_share,McEval-Hard,0.6813186813186813,35,SWE-bench Verified,0.92,29,0.2386813186813187,Descriptive benchmark contrast; task sets differ.,
+Inkling-2 Mini,B_underspecified_success_rate,McEval-Hard,0.68,50,SWE-bench Verified,0.5466666666666666,50,-0.13333333333333341,Descriptive benchmark contrast; task sets differ.,
+GPT-6 Luna,B_minus_A_success_effect_interaction,McEval-Hard,-0.006666666666666666,50,SWE-bench Verified,0.006666666666666666,50,0.013333333333333332,Difference-in-differences; benchmark task sets are distinct.,clear
+GPT-6 Luna,B_minus_A_success_effect_interaction,McEval-Hard,0.13333333333333333,50,SWE-bench Verified,0.006666666666666666,50,-0.12666666666666668,Difference-in-differences; benchmark task sets are distinct.,underspecified
+Inkling-2 Mini,B_minus_A_success_effect_interaction,McEval-Hard,-0.06,50,SWE-bench Verified,0.0,50,0.06,Difference-in-differences; benchmark task sets are distinct.,clear
+Inkling-2 Mini,B_minus_A_success_effect_interaction,McEval-Hard,0.18666666666666668,50,SWE-bench Verified,0.12,50,-0.06666666666666668,Difference-in-differences; benchmark task sets are distinct.,underspecified

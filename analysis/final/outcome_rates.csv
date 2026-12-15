@@ -1,0 +1,17 @@
+model_family,model,benchmark,condition,variant,metric,success_definition,numerator,denominator,estimate
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,128.0,150.0,0.8533333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,79.0,150.0,0.5266666666666666
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,127.0,150.0,0.8466666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,99.0,150.0,0.66
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,96.0,150.0,0.64
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,86.0,150.0,0.5733333333333334
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,97.0,150.0,0.6466666666666666
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,87.0,150.0,0.58
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,123.0,150.0,0.82
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,74.0,150.0,0.49333333333333335
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,114.0,150.0,0.76
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,102.0,150.0,0.68
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,99.0,150.0,0.66
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,64.0,150.0,0.4266666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,success_rate,PASS for McEval; resolved instance for official SWE-bench,99.0,150.0,0.66
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,success_rate,PASS for McEval; resolved instance for official SWE-bench,82.0,150.0,0.5466666666666666

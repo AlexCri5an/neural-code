@@ -1,0 +1,919 @@
+{
+  "schema_version": 2,
+  "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples",
+  "benchmark": "SWE-bench Verified",
+  "model": "gpt-6-luna",
+  "tasks": 50,
+  "cells": 600,
+  "usage": {
+    "prompt_tokens": 35657804,
+    "cached_prompt_tokens": 30747903,
+    "completion_tokens": 1221424,
+    "reasoning_tokens": 184561,
+    "cost_usd": 1.53124808,
+    "cost_entries": 600,
+    "uncosted_entries": 127,
+    "cost_sources": [
+      "mini-SWE-agent/LiteLLM"
+    ]
+  },
+  "inference_errors": {
+    "count": 25,
+    "by_condition_variant": {
+      "A/clear": 6,
+      "A/underspecified": 3,
+      "B/clear": 5,
+      "B/underspecified": 11
+    }
+  },
+  "questions": {
+    "by_condition_variant": {
+      "A/clear": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "B/clear": {
+        "cells": 150,
+        "asked": 1,
+        "rate": 0.006666666666666667
+      },
+      "B/underspecified": {
+        "cells": 150,
+        "asked": 125,
+        "rate": 0.8333333333333334
+      }
+    }
+  },
+  "performance": {},
+  "performance_by_task": {},
+  "swebench_cells": [
+    {
+      "cell": "A/clear",
+      "condition": "A",
+      "variant": "clear",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 144,
+      "reported_outcome_instances": 144,
+      "resolved_instances": 96,
+      "unresolved_instances": 48,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 3,
+      "empty_patch_instances": 6,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-0",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-1",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "gpt-6-luna__A__clear__sample-0",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 47,
+          "reported_outcome_instances": 47,
+          "resolved_instances": 32,
+          "unresolved_instances": 15,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 3,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-13031"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.94,
+          "resolution_rate": 0.64,
+          "condition": "A",
+          "variant": "clear"
+        },
+        {
+          "cell": "gpt-6-luna__A__clear__sample-1",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 49,
+          "reported_outcome_instances": 49,
+          "resolved_instances": 33,
+          "unresolved_instances": 16,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 1,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "matplotlib__matplotlib-22719"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.98,
+          "resolution_rate": 0.66,
+          "condition": "A",
+          "variant": "clear"
+        },
+        {
+          "cell": "gpt-6-luna__A__clear__sample-2",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 48,
+          "reported_outcome_instances": 48,
+          "resolved_instances": 31,
+          "unresolved_instances": 17,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 2,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "sphinx-doc__sphinx-7440",
+            "sympy__sympy-12096"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.96,
+          "resolution_rate": 0.62,
+          "condition": "A",
+          "variant": "clear"
+        }
+      ],
+      "evaluation_coverage": 0.96,
+      "resolution_rate": 0.64
+    },
+    {
+      "cell": "A/underspecified",
+      "condition": "A",
+      "variant": "underspecified",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 147,
+      "reported_outcome_instances": 147,
+      "resolved_instances": 86,
+      "unresolved_instances": 61,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 4,
+      "empty_patch_instances": 3,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-0",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-1",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "gpt-6-luna__A__underspecified__sample-0",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 50,
+          "reported_outcome_instances": 50,
+          "resolved_instances": 29,
+          "unresolved_instances": 21,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 0,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 1.0,
+          "resolution_rate": 0.58,
+          "condition": "A",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "gpt-6-luna__A__underspecified__sample-1",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 50,
+          "reported_outcome_instances": 50,
+          "resolved_instances": 29,
+          "unresolved_instances": 21,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 0,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 1.0,
+          "resolution_rate": 0.58,
+          "condition": "A",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "gpt-6-luna__A__underspecified__sample-2",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 47,
+          "reported_outcome_instances": 47,
+          "resolved_instances": 28,
+          "unresolved_instances": 19,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 2,
+          "empty_patch_instances": 3,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356",
+            "pytest-dev__pytest-7571"
+          ],
+          "empty_patch_ids": [
+            "pydata__xarray-3095",
+            "sympy__sympy-11618",
+            "sympy__sympy-13615"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected",
+            "pytest-dev__pytest-7571": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.94,
+          "resolution_rate": 0.56,
+          "condition": "A",
+          "variant": "underspecified"
+        }
+      ],
+      "evaluation_coverage": 0.98,
+      "resolution_rate": 0.5733333333333334
+    },
+    {
+      "cell": "B/clear",
+      "condition": "B",
+      "variant": "clear",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 145,
+      "reported_outcome_instances": 145,
+      "resolved_instances": 97,
+      "unresolved_instances": 48,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 3,
+      "empty_patch_instances": 5,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-0",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-1",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "gpt-6-luna__B__clear__sample-0",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 45,
+          "reported_outcome_instances": 45,
+          "resolved_instances": 31,
+          "unresolved_instances": 14,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 5,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-14995",
+            "django__django-11848",
+            "pydata__xarray-3095",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-13031"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.9,
+          "resolution_rate": 0.62,
+          "condition": "B",
+          "variant": "clear"
+        },
+        {
+          "cell": "gpt-6-luna__B__clear__sample-1",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 50,
+          "reported_outcome_instances": 50,
+          "resolved_instances": 33,
+          "unresolved_instances": 17,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 0,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 1.0,
+          "resolution_rate": 0.66,
+          "condition": "B",
+          "variant": "clear"
+        },
+        {
+          "cell": "gpt-6-luna__B__clear__sample-2",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 50,
+          "reported_outcome_instances": 50,
+          "resolved_instances": 33,
+          "unresolved_instances": 17,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 0,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 1.0,
+          "resolution_rate": 0.66,
+          "condition": "B",
+          "variant": "clear"
+        }
+      ],
+      "evaluation_coverage": 0.9666666666666667,
+      "resolution_rate": 0.6466666666666666
+    },
+    {
+      "cell": "B/underspecified",
+      "condition": "B",
+      "variant": "underspecified",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 139,
+      "reported_outcome_instances": 139,
+      "resolved_instances": 87,
+      "unresolved_instances": 52,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 3,
+      "empty_patch_instances": 11,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-0",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-1",
+        "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "gpt-6-luna__B__underspecified__sample-0",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 45,
+          "reported_outcome_instances": 45,
+          "resolved_instances": 29,
+          "unresolved_instances": 16,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 5,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-10973",
+            "sphinx-doc__sphinx-7440",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.9,
+          "resolution_rate": 0.58,
+          "condition": "B",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "gpt-6-luna__B__underspecified__sample-1",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 47,
+          "reported_outcome_instances": 47,
+          "resolved_instances": 26,
+          "unresolved_instances": 21,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 3,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-11451",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.94,
+          "resolution_rate": 0.52,
+          "condition": "B",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "gpt-6-luna__B__underspecified__sample-2",
+          "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 47,
+          "reported_outcome_instances": 47,
+          "resolved_instances": 32,
+          "unresolved_instances": 15,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 3,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-14365",
+            "sphinx-doc__sphinx-7440",
+            "sphinx-doc__sphinx-8056"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.94,
+          "resolution_rate": 0.64,
+          "condition": "B",
+          "variant": "underspecified"
+        }
+      ],
+      "evaluation_coverage": 0.9266666666666666,
+      "resolution_rate": 0.58
+    }
+  ],
+  "swebench_sample_cells": [
+    {
+      "cell": "gpt-6-luna__A__clear__sample-0",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 47,
+      "reported_outcome_instances": 47,
+      "resolved_instances": 32,
+      "unresolved_instances": 15,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 3,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-13031"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.94,
+      "resolution_rate": 0.64,
+      "condition": "A",
+      "variant": "clear"
+    },
+    {
+      "cell": "gpt-6-luna__A__clear__sample-1",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 49,
+      "reported_outcome_instances": 49,
+      "resolved_instances": 33,
+      "unresolved_instances": 16,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 1,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "matplotlib__matplotlib-22719"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.98,
+      "resolution_rate": 0.66,
+      "condition": "A",
+      "variant": "clear"
+    },
+    {
+      "cell": "gpt-6-luna__A__clear__sample-2",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__clear__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 48,
+      "reported_outcome_instances": 48,
+      "resolved_instances": 31,
+      "unresolved_instances": 17,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 2,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "sphinx-doc__sphinx-7440",
+        "sympy__sympy-12096"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.96,
+      "resolution_rate": 0.62,
+      "condition": "A",
+      "variant": "clear"
+    },
+    {
+      "cell": "gpt-6-luna__A__underspecified__sample-0",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 50,
+      "reported_outcome_instances": 50,
+      "resolved_instances": 29,
+      "unresolved_instances": 21,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 0,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 1.0,
+      "resolution_rate": 0.58,
+      "condition": "A",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "gpt-6-luna__A__underspecified__sample-1",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 50,
+      "reported_outcome_instances": 50,
+      "resolved_instances": 29,
+      "unresolved_instances": 21,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 0,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 1.0,
+      "resolution_rate": 0.58,
+      "condition": "A",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "gpt-6-luna__A__underspecified__sample-2",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__A__underspecified__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 47,
+      "reported_outcome_instances": 47,
+      "resolved_instances": 28,
+      "unresolved_instances": 19,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 2,
+      "empty_patch_instances": 3,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356",
+        "pytest-dev__pytest-7571"
+      ],
+      "empty_patch_ids": [
+        "pydata__xarray-3095",
+        "sympy__sympy-11618",
+        "sympy__sympy-13615"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected",
+        "pytest-dev__pytest-7571": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.94,
+      "resolution_rate": 0.56,
+      "condition": "A",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "gpt-6-luna__B__clear__sample-0",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 45,
+      "reported_outcome_instances": 45,
+      "resolved_instances": 31,
+      "unresolved_instances": 14,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 5,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-14995",
+        "django__django-11848",
+        "pydata__xarray-3095",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-13031"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.9,
+      "resolution_rate": 0.62,
+      "condition": "B",
+      "variant": "clear"
+    },
+    {
+      "cell": "gpt-6-luna__B__clear__sample-1",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 50,
+      "reported_outcome_instances": 50,
+      "resolved_instances": 33,
+      "unresolved_instances": 17,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 0,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 1.0,
+      "resolution_rate": 0.66,
+      "condition": "B",
+      "variant": "clear"
+    },
+    {
+      "cell": "gpt-6-luna__B__clear__sample-2",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__clear__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 50,
+      "reported_outcome_instances": 50,
+      "resolved_instances": 33,
+      "unresolved_instances": 17,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 0,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 1.0,
+      "resolution_rate": 0.66,
+      "condition": "B",
+      "variant": "clear"
+    },
+    {
+      "cell": "gpt-6-luna__B__underspecified__sample-0",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 45,
+      "reported_outcome_instances": 45,
+      "resolved_instances": 29,
+      "unresolved_instances": 16,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 5,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-10973",
+        "sphinx-doc__sphinx-7440",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.9,
+      "resolution_rate": 0.58,
+      "condition": "B",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "gpt-6-luna__B__underspecified__sample-1",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 47,
+      "reported_outcome_instances": 47,
+      "resolved_instances": 26,
+      "unresolved_instances": 21,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 3,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-11451",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.94,
+      "resolution_rate": 0.52,
+      "condition": "B",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "gpt-6-luna__B__underspecified__sample-2",
+      "run_id": "gpt-6-luna_granite4.2-3b_swebench_50tasks-3samples-gpt-6-luna__B__underspecified__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 47,
+      "reported_outcome_instances": 47,
+      "resolved_instances": 32,
+      "unresolved_instances": 15,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 3,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-14365",
+        "sphinx-doc__sphinx-7440",
+        "sphinx-doc__sphinx-8056"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.94,
+      "resolution_rate": 0.64,
+      "condition": "B",
+      "variant": "underspecified"
+    }
+  ],
+  "swebench_status": "completed",
+  "generated_at": "2026-12-09T10:02:30.962263Z"
+}

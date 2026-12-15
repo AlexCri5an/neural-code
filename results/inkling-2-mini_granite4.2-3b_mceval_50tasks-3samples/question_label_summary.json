@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "run_id": "inkling-2-mini_granite4.2-3b_mceval_50tasks-3samples",
+  "judge_model": "gpt-6.1-terra",
+  "prompt_version": "question-labeler-v1.0",
+  "prompt_sha256": "29cb2977f2dcc13af95fc970bcdc61dcb17ca91b50c9da92783e4f6835211812",
+  "question_count": 118,
+  "labeled_count": 118,
+  "unclassifiable_count": 0,
+  "error_count": 0,
+  "not_processed_count": 0,
+  "labels": {
+    "useful": 62,
+    "unnecessary": 29,
+    "relevant_not_needed": 27
+  },
+  "proxy_answer_assessments": {
+    "accurate": 47,
+    "appropriate_refusal": 24,
+    "inappropriate_refusal": 15,
+    "incorrect": 12,
+    "not_provided": 3,
+    "partially_accurate": 6,
+    "unsupported": 11
+  },
+  "by_model_condition_variant": {
+    "thinkingmachines/Inkling-2-Mini-TEE/B/clear": {
+      "unnecessary": 27
+    },
+    "thinkingmachines/Inkling-2-Mini-TEE/B/underspecified": {
+      "relevant_not_needed": 27,
+      "unnecessary": 2,
+      "useful": 62
+    }
+  },
+  "generated_at": "2026-12-13T15:04:11.119284Z",
+  "source_cells_file": "cells.jsonl",
+  "output_file": "question_labels.jsonl"
+}

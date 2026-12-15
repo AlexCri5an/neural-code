@@ -1,0 +1,2326 @@
+task_id,task_level,source_benchmark,language,clear_prompt,underspecified_prompt,deleted_text,ground_truth_answer,tests,selection_notes,curator
+mceval_Racket_37,function,McEval-Hard,python,"import re
+from typing import List, Union
+
+def find_word_and_count(word: str, text: str) -> Union[List[int], int]:
+    """"""This function searches for a given word in a text, counting its occurrences and finding the position of its first appearance.
+    The search is case-insensitive and looks for complete word matches only.
+    If the word is not found, the function returns -1. Otherwise, it returns a list containing the count of occurrences and the position of the first occurrence.
+
+    Examples:
+    >>> find_word_and_count(""To"", ""to be or not to be is a question"")
+    [2, 0]
+    >>> find_word_and_count(""to"", ""Did the Ottoman Empire lose its power at that time"")
+    -1
+    """"""","import re
+from typing import List, Union
+
+def find_word_and_count(word: str, text: str) -> Union[List[int], int]:
+    """"""This function searches for a given word in a text, counting its occurrences and finding the position of its first appearance.
+    The search is case-insensitive and looks for complete word matches only.
+
+    Examples:
+    >>> find_word_and_count(""To"", ""to be or not to be is a question"")
+    [2, 0]
+    >>> find_word_and_count(""a"", ""A man a plan a canal Panama"")
+    [3, 0]
+    """"""","If the word is not found, the function returns -1.",The function returns -1 if the word is not found.,"def check(candidate):
+    assert candidate(""To"", ""to be or not to be is a question"") == [2, 0]
+    assert candidate(""to"", ""Did the Ottoman Empire lose its power at that time"") == -1
+    assert candidate(""a"", ""A man a plan a canal Panama"") == [3, 0]
+
+def test_check():
+    check(find_word_and_count)
+
+test_check()
+",Omitted criterion: The function returns -1 if the word is not found. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Visual_Basic_9,function,McEval-Hard,python,"from typing import List
+
+def next_greater_element(nums1: List[int], nums2: List[int]) -> List[int]:
+    """"""This function finds the next greater element for each element in nums1 from nums2.
+    For each element x in nums1, the next greater element is the first element greater than x
+    to the right of x in nums2. If no such element exists, the answer is -1.
+
+    Examples:
+    >>> next_greater_element([4,1,2], [1,3,4,2])
+    [-1, 3, -1]
+    >>> next_greater_element([2,4], [1,2,3,4])
+    [3, -1]
+    """"""","from typing import List
+
+def next_greater_element(nums1: List[int], nums2: List[int]) -> List[int]:
+    """"""This function finds the next greater element for each element in nums1 from nums2.
+    For each element x in nums1, the next greater element is the first element greater than x
+    to the right of x in nums2.
+    """"""
+
+","If no such element exists, the answer is -1.
+
+    Examples:
+    >>> next_greater_element([4,1,2], [1,3,4,2])
+    [-1, 3, -1]
+    >>> next_greater_element([2,4], [1,2,3,4])
+    [3, -1]","If no such element exists, the answer is -1.","def check(candidate):
+    assert candidate([4, 1, 2], [1, 3, 4, 2]) == [-1, 3, -1]
+    assert candidate([2, 4], [1, 2, 3, 4]) == [3, -1]
+    assert candidate([1, 3], [3, 1]) == [-1, -1]
+    assert candidate([], [1, 2, 3, 4]) == []
+    assert candidate([1, 2], [1, 2, 3]) == [2, 3]
+    print(""Pass"")
+
+def test_check():
+    check(next_greater_element)
+
+test_check()
+","Omitted criterion: If no such element exists, the answer is -1. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Fortran_40,function,McEval-Hard,python,"def calculate(expression: str) -> str:
+    """"""
+    This function performs basic arithmetic operations - addition, subtraction, multiplication, division, and modulo - on two integers.
+    It takes a single string argument representing the arithmetic expression, in the format: ""operand1<operator>operand2"" (without spaces between operands and operator, e.g. ""3+5"").
+    Valid operators are '+', '-', '*', '/', and '%'. The operands should be integers.
+
+    Arguments:
+    - expression: A string containing the arithmetic expression.
+
+    Returns:
+    - The result of the arithmetic operation as a string. If the operator is invalid or division by zero occurs, it returns ""Error"".
+
+    Examples:
+    >>> calculate(""3+5"")
+    '8'
+    >>> calculate(""10%3"")
+    '1'
+    >>> calculate(""10/0"")
+    'Error'
+    >>> calculate(""10a3"")
+    'Error'
+    """"""","def calculate(expression: str) -> str:
+    """"""
+    This function performs basic arithmetic operations - addition, subtraction, multiplication, division, and modulo - on two integers.
+    It takes a single string argument representing the arithmetic expression, in the format: ""operand1<operator>operand2"" (without spaces between operands and operator, e.g. ""3+5"").
+    Valid operators are '+', '-', '*', '/', and '%'. The operands should be integers.
+
+    Arguments:
+    - expression: A string containing the arithmetic expression.
+
+    Returns:
+    - The result of the arithmetic operation as a string.
+
+    Examples:
+    >>> calculate(""3+5"")
+    '8'
+    >>> calculate(""10%3"")
+    '1'
+    >>> calculate(""10-3"")
+    '7'
+    >>> calculate(""5*2"")
+    '10'
+    >>> calculate(""9/3"")
+    '3'
+    >>> calculate(""123+456"")
+    '579'
+    >>> calculate(""789-32"")
+    '757'
+    >>> calculate(""27*8"")
+    '216'
+    >>> calculate(""144/12"")
+    '12'
+    """"""","If the operator is invalid or division by zero occurs, it returns ""Error"".
+    >>> calculate(""10/0"")
+    'Error'
+    >>> calculate(""10a3"")
+    'Error'","If the operator is invalid or division by zero occurs, it returns 'Error'.","def check(candidate):
+    assert candidate(""3+5"") == ""8""
+    assert candidate(""10-3"") == ""7""
+    assert candidate(""10%3"") == ""1""
+    assert candidate(""10/0"") == ""Error""
+    assert candidate(""5*2"") == ""10""
+    assert candidate(""10-3"") == ""7""
+    assert candidate(""10a3"") == ""Error""
+    assert candidate(""9/3"") == ""3""
+    assert candidate(""123+456"") == ""579""
+    assert candidate(""789-32"") == ""757""
+    assert candidate(""27*8"") == ""216""
+    assert candidate(""144/12"") == ""12""
+
+def test_check():
+    check(calculate)
+
+test_check()
+","Omitted criterion: If the operator is invalid or division by zero occurs, it returns 'Error'. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_CSharp_22,function,McEval-Hard,python,"from typing import List
+
+def determine_winner(rounds: int, pattern_a: List[int], pattern_b: List[int]) -> str:
+    """"""Determines the winner in a game of Rock-Paper-Scissors played for a number of rounds.
+    Players A and B have their own repeating patterns of moves.
+    Rock (represented by 0) beats Scissors (2), Scissors beat Paper (5), and Paper beats Rock.
+    If both players choose the same move, the round is a draw.
+
+    Examples:
+    >>> determine_winner(10, [0, 2, 5], [0, 5, 0, 2])
+    ""A""
+
+    >>> determine_winner(6, [2, 5, 0], [5, 0, 2])
+    ""A""
+
+    >>> determine_winner(7, [5, 5, 2], [5, 5, 2])
+    ""draw""
+    """"""","from typing import List
+
+def determine_winner(rounds: int, pattern_a: List[int], pattern_b: List[int]) -> str:
+    """"""Determines the winner in a game of Rock-Paper-Scissors played for a number of rounds.
+    Players A and B have their own repeating patterns of moves.
+    Rock (represented by 0) beats Scissors (2), Scissors beat Paper (5), and Paper beats Rock.
+    If both players choose the same move, the round is a draw.
+    """"""
+","    Examples:
+    >>> determine_winner(10, [0, 2, 5], [0, 5, 0, 2])
+    ""A""
+
+    >>> determine_winner(6, [2, 5, 0], [5, 0, 2])
+    ""A""
+
+    >>> determine_winner(7, [5, 5, 2], [5, 5, 2])
+    ""draw""
+","The function should return 'A' if player A wins, 'B' if player B wins, or 'draw' if the rounds are tied.","def check(candidate):
+    assert candidate(10, [0, 2, 5], [0, 5, 0, 2]) == ""A""
+    assert candidate(6, [2, 5, 0], [5, 0, 2]) == ""A""
+    assert candidate(5, [0, 0, 0], [2, 2, 2]) == ""A""
+    assert candidate(7, [5, 5, 2], [5, 5, 2]) == ""draw""
+
+def test_check():
+    check(determine_winner)
+
+test_check()
+","Omitted criterion: The function should return 'A' if player A wins, 'B' if player B wins, or 'draw' if the rounds are tied. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Common_Lisp_27,function,McEval-Hard,python,"from typing import List
+
+def calculate_year_end_amount(monthly_budgets: List[int]) -> float:
+    """"""Calculates whether Jinjin can follow her savings plan without running out of money in any month.
+    At the beginning of each month, Jinjin receives an allowance of 300 from her mother.
+    'monthly_budgets' is a list of 12 integers representing Jinjin's monthly budget.
+    In any month, if her budget exceeds 300, she cannot follow her plan and runs out of money in that month.
+    Otherwise, she saves the remainder (300 - budget) for that month.
+    If she completes all 12 months without running out of money, returns the total amount of money Jinjin has saved by year-end plus 20% interest (i.e. total savings * 1.2).
+    Otherwise, returns -X, where X is the first month (1-indexed) Jinjin runs out of money.
+
+    Example:
+    >>> calculate_year_end_amount([290, 230, 280, 200, 300, 170, 340, 50, 90, 80, 200, 60])
+    -7
+    """"""","from typing import List
+
+def calculate_year_end_amount(monthly_budgets: List[int]) -> float:
+    """"""Calculates whether Jinjin can follow her savings plan without running out of money in any month.
+    At the beginning of each month, Jinjin receives an allowance of 300 from her mother.
+    'monthly_budgets' is a list of 12 integers representing Jinjin's monthly budget.
+    In any month, if her budget exceeds 300, she cannot follow her plan and runs out of money in that month.
+    Otherwise, she saves the remainder (300 - budget) for that month.
+    If she completes all 12 months without running out of money, returns the total amount of money Jinjin has saved by year-end plus 20% interest (i.e. total savings * 1.2).
+    """"""","Otherwise, returns -X, where X is the first month (1-indexed) Jinjin runs out of money.
+
+    Example:
+    >>> calculate_year_end_amount([290, 230, 280, 200, 300, 170, 340, 50, 90, 80, 200, 60])
+    -7","If Jinjin runs out of money in any month, the function returns -X, where X is the first month (1 to 12) she runs out of money.","def check(candidate):
+    assert candidate([290, 230, 280, 200, 300, 170, 340, 50, 90, 80, 200, 60]) == -7
+    assert candidate([100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100]) == 2880.0  # Assuming all savings
+    assert candidate([300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300]) == 0.0  # No savings
+    assert candidate([150, 150, 150, 150, 150, 150, 150, 150, 150, 150, 150, 150]) == 2160.0  # Half savings
+    assert candidate([250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250, 250]) == 720.0  # Runs out first month
+
+def test_check():
+    check(calculate_year_end_amount)
+
+test_check()
+","Omitted criterion: If Jinjin runs out of money in any month, the function returns -X, where X is the first month (1 to 12) she runs out of money. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Dart_28,function,McEval-Hard,python,"def decipher(encryptedMessage: str, originalMessage: str, toTranslate: str) -> str:
+    """"""The countries of R and S are embroiled in war, with both sides dispatching spies to infiltrate the other, lying in wait for the opportunity to act. After enduring numerous hardships, spy C from R, who had been lurking in S, finally deciphered the encoding rules of S's military cipher:
+
+    1. The original messages intended for internal transmission within the military of S are encrypted before being sent over the network. Both the content of the original messages and the encrypted output consist solely of uppercase letters A~Z (excluding spaces and other characters);
+    2. S has designated a specific cipher letter for each letter. The encryption process involves replacing every letter in the original message with its corresponding cipher letter;
+    3. Each letter corresponds to one unique cipher letter, and different letters correspond to different cipher letters. The cipher letter can be the same as the original letter.
+
+    For instance, if A's cipher letter is designated as A, and B's as C (other letters and ciphers omitted), then the original message ABA is encrypted to ACA.
+
+    Now, spy C has obtained one encrypted message sent over the network of S and its corresponding original message through an inside source. C hopes to use this information to crack S's military cipher. C's decryption process is as follows: scanning the original message, for the letter x (representing any uppercase letter) in the original message, find its corresponding uppercase letter y in the encrypted message, and consider y as the cipher letter for x. This process continues until it stops at one of the following situations:
+
+    1. All information has been scanned, and all 26 letters from A~Z have appeared in the original message and have been assigned corresponding cipher letters;
+    2. All information has been scanned, but it is found that some letter(s) did not appear in the original message;
+    3. During scanning, it is discovered that the information in hand contains obvious contradictions or errors (violating the encoding rules of S's cipher).
+
+    Input Format: There are three lines in total, each being a string of length between 1 and 100.
+
+    Args:
+        encryptedMessage: The encrypted message obtained by C.
+        originalMessage: The original message corresponding to the encrypted message in the first line.
+        toTranslate: The encrypted message that the command headquarters of R asks C to translate.
+
+    Returns:
+        If decryption stops due to situations 2 or 3, returns 'Failed';
+        Otherwise, returns the original message obtained by translating the encrypted message in the telegram using the deciphered cipher.
+
+    Example:
+    >>> decipher(""QWERTYUIOPLKJHGFDSAZXCVBNM"", ""ABCDEFGHIJKLMNOPQRSTUVWXYZ"", ""QWERTY"")
+    'ABCDEF'
+    """"""","def decipher(encryptedMessage: str, originalMessage: str, toTranslate: str) -> str:
+    """"""The countries of R and S are embroiled in war, with both sides dispatching spies to infiltrate the other, lying in wait for the opportunity to act. After enduring numerous hardships, spy C from R, who had been lurking in S, finally deciphered the encoding rules of S's military cipher:
+
+    1. The original messages intended for internal transmission within the military of S are encrypted before being sent over the network. Both the content of the original messages and the encrypted output consist solely of uppercase letters A~Z (excluding spaces and other characters);
+    2. S has designated a specific cipher letter for each letter. The encryption process involves replacing every letter in the original message with its corresponding cipher letter;
+    3. Each letter corresponds to one unique cipher letter, and different letters correspond to different cipher letters. The cipher letter can be the same as the original letter.
+
+    For instance, if A's cipher letter is designated as A, and B's as C (other letters and ciphers omitted), then the original message ABA is encrypted to ACA.
+
+    Now, spy C has obtained one encrypted message sent over the network of S and its corresponding original message through an inside source. C hopes to use this information to crack S's military cipher. C's decryption process is as follows: scanning the original message, for the letter x (representing any uppercase letter) in the original message, find its corresponding uppercase letter y in the encrypted message, and consider y as the cipher letter for x. This process continues until it stops at one of the following situations:
+
+    1. All information has been scanned, and all 26 letters from A~Z have appeared in the original message and have been assigned corresponding cipher letters;
+    2. All information has been scanned, but it is found that some letter(s) did not appear in the original message;
+    3. During scanning, it is discovered that the information in hand contains obvious contradictions or errors (violating the encoding rules of S's cipher).
+
+    Input Format: There are three lines in total, each being a string of length between 1 and 100.
+
+    Args:
+        encryptedMessage: The encrypted message obtained by C.
+        originalMessage: The original message corresponding to the encrypted message in the first line.
+        toTranslate: The encrypted message that the command headquarters of R asks C to translate.
+
+    Returns:
+        Otherwise, returns the original message obtained by translating the encrypted message in the telegram using the deciphered cipher.
+
+    Example:
+    >>> decipher(""QWERTYUIOPLKJHGFDSAZXCVBNM"", ""ABCDEFGHIJKLMNOPQRSTUVWXYZ"", ""QWERTY"")
+    'ABCDEF'
+    """"""
+","        If decryption stops due to situations 2 or 3, returns 'Failed';","If decryption stops due to situations 2 or 3, returns 'Failed'.","def check(candidate):
+    assert candidate(""QWERTYUIOPLKJHGFDSAZXCVBNM"", ""ABCDEFGHIJKLMNOPQRSTUVWXYZ"", ""QWERTY"") == ""ABCDEF""
+    assert candidate(""QWERTYUIOPLKJHGFDSAZXCVBNM"", ""ABCDEFGHIJKLMNOPQRSTUVWXYZ"", ""HELLO"") == ""NCKKI""
+    assert candidate(""MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP"", ""YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL"", ""FLSO"") == ""NOIP""
+
+def test_check():
+    check(decipher)
+
+test_check()
+","Omitted criterion: If decryption stops due to situations 2 or 3, returns 'Failed'. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_FSharp_6,function,McEval-Hard,python,"from typing import List
+
+def find_lucky_numbers(matrix: List[List[int]]) -> List[int]:
+    """"""
+    Finds all lucky numbers in an m x n matrix. A lucky number is the smallest in its row and the largest in its column.
+    If no lucky numbers exist in the matrix, the function returns an empty list [].
+
+    Examples:
+    >>> find_lucky_numbers([[3, 7, 8], [9, 11, 13], [15, 16, 17]])
+    [15]
+    >>> find_lucky_numbers([[1, 10, 4, 2], [9, 3, 8, 7], [15, 16, 17, 12]])
+    [12]
+    >>> find_lucky_numbers([[11, 17, 4, 3], [9, 5, 8, 7], [15, 2, 16, 12]])
+    []
+    """"""
+","from typing import List
+
+def find_lucky_numbers(matrix: List[List[int]]) -> List[int]:
+    """"""
+    Finds all lucky numbers in an m x n matrix. A lucky number is the smallest in its row and the largest in its column.
+
+    Examples:
+    >>> find_lucky_numbers([[3, 7, 8], [9, 11, 13], [15, 16, 17]])
+    [15]
+    >>> find_lucky_numbers([[1, 10, 4, 2], [9, 3, 8, 7], [15, 16, 17, 12]])
+    [12]
+    """"""
+","If no lucky numbers exist in the matrix, the function returns an empty list [].
+
+    >>> find_lucky_numbers([[11, 17, 4, 3], [9, 5, 8, 7], [15, 2, 16, 12]])
+    []","If no lucky numbers exist in the matrix, the function returns an empty list [].","def check(candidate):
+    assert candidate([[3, 7, 8], [9, 11, 13], [15, 16, 17]]) == [15], ""Test Case 1 failed""
+    assert candidate([[1, 10, 4, 2], [9, 3, 8, 7], [15, 16, 17, 12]]) == [12], ""Test Case 2 failed""
+    assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) == [7], ""Test Case 3 failed""
+    assert candidate([[7, 8], [1, 6]]) == [7], ""Test Case 4 failed""
+    assert candidate([[11, 17, 4, 3], [9, 5, 8, 7], [15, 2, 16, 12]]) == [], ""Test Case 5 failed""
+
+def test_check():
+    check(find_lucky_numbers)
+
+test_check()
+","Omitted criterion: If no lucky numbers exist in the matrix, the function returns an empty list []. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Java_10,function,McEval-Hard,python,"from typing import List
+
+def can_travel_maze(n: int, start: List[int], end: List[int], paths: List[List[int]]) -> str:
+    """"""
+    Given the size of the n-teresting space, the starting and ending n-tersection coordinates, and the paths between adjacent n-tersections, determine if it is possible to travel from the starting n-tersection to the ending n-tersection.
+
+    Parameters:
+    - n: the size of the n-teresting space (coordinates range from 0 to n)
+    - start: the starting n-tersection coordinates (list of n integers)
+    - end: the ending n-tersection coordinates (list of n integers)
+    - paths: list of edges, where each edge is a flat list [x1, y1, x2, y2, ...] containing the coordinates of the two connected n-tersections concatenated together (for n=2, each edge has 4 elements: [start_x, start_y, end_x, end_y])
+
+    Output:
+    - If travel is possible, return ""can be travelled""
+    - If travel is not possible, return ""cannot be travelled""
+    """"""
+","from typing import List
+
+def can_travel_maze(n: int, start: List[int], end: List[int], paths: List[List[int]]) -> str:
+    """"""
+    Given the size of the n-teresting space, the starting and ending n-tersection coordinates, and the paths between adjacent n-tersections, determine if it is possible to travel from the starting n-tersection to the ending n-tersection.
+
+    Parameters:
+    - n: the size of the n-teresting space (coordinates range from 0 to n)
+    - start: the starting n-tersection coordinates (list of n integers)
+    - end: the ending n-tersection coordinates (list of n integers)
+    - paths: list of edges, where each edge is a flat list [x1, y1, x2, y2, ...] containing the coordinates of the two connected n-tersections concatenated together (for n=2, each edge has 4 elements: [start_x, start_y, end_x, end_y])
+    """"""
+","    Output:
+    - If travel is possible, return ""can be travelled""
+    - If travel is not possible, return ""cannot be travelled""",The function must return 'can be travelled' if travel is possible and 'cannot be travelled' if travel is not possible.,"def check(candidate):
+    assert candidate(2, [0, 0], [2, 2], [[0, 0, 0, 1], [0, 1, 1, 1], [1, 1, 1, 2], [1, 2, 2, 2]]) == ""can be travelled""
+    assert candidate(2, [0, 0], [2, 2], [[0, 0, 0, 1], [0, 1, 1, 1], [1, 1, 2, 1], [2, 1, 2, 2]]) == ""can be travelled""
+    assert candidate(2, [0, 0], [2, 2], [[0, 0, 0, 1], [0, 1, 1, 1], [1, 1, 2, 1]]) == ""cannot be travelled""
+
+def test_check():
+    check(can_travel_maze)
+    print(""All tests passed"")
+
+test_check()
+",Omitted criterion: The function must return 'can be travelled' if travel is possible and 'cannot be travelled' if travel is not possible. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Julia_24,function,McEval-Hard,python,"from typing import List, Tuple, Union
+
+def check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:
+    """"""
+    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. 
+    If not, determine if changing one element can achieve this condition.
+
+    This function returns ""OK"" if the matrix already meets the condition. 
+    If changing one element can meet the condition, it returns the row and column index of that element. 
+    If neither is possible, it returns ""Corrupt"".
+
+    Examples
+    --------
+    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    'OK'
+    >>> check_matrix_parity([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    (1, 2)
+    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])
+    'OK'
+    """"""
+","from typing import List, Tuple, Union
+
+def check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:
+    """"""
+    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. 
+    If not, determine if changing one element can achieve this condition.
+
+    This function returns ""OK"" if the matrix already meets the condition. 
+    If changing one element can meet the condition, it returns the row and column index of that element.
+    """"""","If neither is possible, it returns ""Corrupt"".
+
+    Examples
+    --------
+    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    'OK'
+    >>> check_matrix_parity([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    (1, 2)
+    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])
+    'OK'","If neither is possible, it returns 'Corrupt'.","def check(candidate):
+    assert candidate([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]]) == ""OK""
+    assert candidate([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]]) == (1, 2)
+    assert candidate([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]]) == ""OK""
+    assert candidate([[1, 0, 1, 0], [1, 0, 1, 0], [1, 0, 1, 0], [0, 1, 0, 1]]) == ""Corrupt""
+
+def test_check():
+    check(check_matrix_parity)
+
+test_check()
+","Omitted criterion: If neither is possible, it returns 'Corrupt'. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_PHP_8,function,McEval-Hard,python,"def compare_cards(trump_suit: str, card1: str, card2: str) -> int:
+    """"""
+    Compares two playing cards to determine which one is higher based on a given trump suit.
+    In this game, each card is represented by its suit and rank (e.g., '8D', 'QS').
+    The trump suit is one of the four suits: Spades (S), Hearts (H), Diamonds (D), or Clubs (C).
+    The rules for comparison are as follows:
+    - If neither card is of the trump suit, the card with the higher rank wins.
+    - If both cards are of the trump suit, the card with the higher rank wins.
+    - If one card is of the trump suit and the other is not, the trump suit card wins regardless of rank.
+    - If both cards have the same rank, the result is a draw.
+    
+    Args:
+        trump_suit: The trump suit
+        card1: Card string
+        card2: Card string
+        
+    Returns:
+        1 if the first card wins, -1 if the second card wins, and 0 for a draw.
+    """"""","def compare_cards(trump_suit: str, card1: str, card2: str) -> int:
+    """"""
+    Compares two playing cards to determine which one is higher based on a given trump suit.
+    In this game, each card is represented by its suit and rank (e.g., '8D', 'QS').
+    The trump suit is one of the four suits: Spades (S), Hearts (H), Diamonds (D), or Clubs (C).
+    The rules for comparison are as follows:
+    - If neither card is of the trump suit, the card with the higher rank wins.
+    - If both cards are of the trump suit, the card with the higher rank wins.
+    - If one card is of the trump suit and the other is not, the trump suit card wins regardless of rank.
+    
+    Args:
+        trump_suit: The trump suit
+        card1: Card string
+        card2: Card string
+        
+    Returns:
+        1 if the first card wins, -1 if the second card wins, and 0 for a draw.
+    """"""","- If both cards have the same rank, the result is a draw.","If both cards have the same rank, the result is a draw.","def check(candidate):
+    assert candidate('S', '8D', '3S') == -1
+    assert candidate('S', '8D', '9S') == -1  # Non-trump vs trump
+    assert candidate('H', '8H', '7H') == 1   # Both trump, first higher
+    assert candidate('D', '9C', '9S') == 0   # Same rank, non-trump
+    assert candidate('C', 'QH', 'JS') == 1   # Neither trump, first higher
+    assert candidate('D', 'KD', 'AD') == -1  # Both trump, second higher
+
+def test_check():
+    check(compare_cards)
+
+test_check()
+","Omitted criterion: If both cards have the same rank, the result is a draw. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Python_22,function,McEval-Hard,python,"def decode(encoded: str, original: str, message: str) -> str:
+    """"""
+    Decodes an encrypted message using a cipher derived from a known encoded-original pair.
+
+    The function builds a mapping from encoded letters to their original letters and uses this
+    mapping to decode a given encrypted message. If a contradiction is found during mapping
+    construction, or not all 26 uppercase letters of the English alphabet (A-Z) are represented
+    in the mapping, the function returns ""Failed"".
+
+    Args:
+        encoded (str): A string representing the encoded information.
+        original (str): A string representing the original information corresponding to the encoded string.
+        message (str): A string representing the encrypted message to be decoded.
+
+    Returns:
+        str: The decoded message if successful, or ""Failed"" if the decoding is not possible.
+
+    Examples:
+        >>> decode(""AA"", ""AB"", ""EOWIE"")
+        'Failed'
+        >>> decode(""MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP"", ""YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL"", ""FLSO"")
+        'NOIP'
+    """"""","def decode(encoded: str, original: str, message: str) -> str:
+    """"""
+    Decodes an encrypted message using a cipher derived from a known encoded-original pair.
+
+    The function builds a mapping from encoded letters to their original letters and uses this
+    mapping to decode a given encrypted message.
+
+    Args:
+        encoded (str): A string representing the encoded information.
+        original (str): A string representing the original information corresponding to the encoded string.
+        message (str): A string representing the encrypted message to be decoded.
+
+    Returns:
+        str: The decoded message.
+
+    Examples:
+        >>> decode(""MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP"", ""YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL"", ""FLSO"")
+        'NOIP'
+    """"""","If a contradiction is found during mapping construction, or not all 26 uppercase letters of the English alphabet (A-Z) are represented in the mapping, the function returns ""Failed"".
+        >>> decode(""AA"", ""AB"", ""EOWIE"")
+        'Failed' ","The function returns ""Failed"" if a contradiction is found during mapping construction or not all 26 uppercase letters (A-Z) are represented in the mapping.","def check(candidate):
+    # Test case 1: Contradiction in mapping
+    assert candidate(""AA"", ""AB"", ""EOWIE"") == ""Failed"", ""Test case 1 failed""
+
+    # Test case 2: Not all letters are represented
+    assert candidate(""QWERTYUIOPLKJHGFDSAZXCVBN"", ""ABCDEFGHIJKLMNOPQRSTUVWXY"", ""DSLIEWO"") == ""Failed"", ""Test case 2 failed""
+
+    # Test case 3: Successful decoding
+    assert candidate(""MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP"", ""YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL"", ""FLSO"") == ""NOIP"", ""Test case 3 failed""
+    
+    # Test case 4: Character in message not in mapping
+    assert candidate(""ABCDEFGHIJKLM"", ""NOPQRSTUVWXYZ"", ""UVWXYZ"") == ""Failed"", ""Test case 4 failed""
+
+    # Test case 5: Empty strings
+    assert candidate("""", """", """") == ""Failed"", ""Test case 5 failed""
+
+def test_check():
+    check(decode)
+    print(""All test cases passed!"")
+
+test_check()
+","Omitted criterion: The function returns ""Failed"" if a contradiction is found during mapping construction or not all 26 uppercase letters (A-Z) are represented in the mapping. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Shell_38,function,McEval-Hard,python,"from typing import List, Union
+
+def previous_permutation(n: int, permutation: str) -> Union[List[int], str]:
+    """"""Find the previous lexicographical permutation of a given sequence.
+    If the current permutation is the first one in lexicographical order, it returns 'ERROR'.
+    The function takes the number of elements and the current permutation as arguments.
+
+    Example usage:
+    >>> previous_permutation(3, ""1 2 3"")
+    'ERROR' # as '1 2 3' is the first permutation.
+
+    >>> previous_permutation(4, ""1 3 4 2"")
+    [1, 3, 2, 4] # as it's the previous permutation in lexicographical order.
+    """"""","from typing import List, Union
+
+def previous_permutation(n: int, permutation: str) -> Union[List[int], str]:
+    """"""Find the previous lexicographical permutation of a given sequence.
+    The function takes the number of elements and the current permutation as arguments.
+
+    Example usage:
+    >>> previous_permutation(4, ""1 3 4 2"")
+    [1, 3, 2, 4] # as it's the previous permutation in lexicographical order.
+    """"""","If the current permutation is the first one in lexicographical order, it returns 'ERROR'.
+
+    Example usage:
+    >>> previous_permutation(3, ""1 2 3"")
+    'ERROR' # as '1 2 3' is the first permutation.","If the current permutation is the first one in lexicographical order, it returns 'ERROR'.","def check(candidate):
+    assert candidate(3, ""1 3 2"") == [1, 2, 3], ""Test 1 failed""
+    assert candidate(3, ""1 2 3"") == ""ERROR"", ""Test 2 failed""
+    assert candidate(4, ""2 1 4 3"") == [2, 1, 3, 4], ""Test 3 failed""
+    assert candidate(5, ""5 4 3 2 1"") == [5, 4, 3, 1, 2], ""Test 4 failed""
+    assert candidate(4, ""1 4 3 2"") == [1, 4, 2, 3], ""Test 5 failed""
+
+def test_check():
+    check(previous_permutation)
+
+test_check()
+","Omitted criterion: If the current permutation is the first one in lexicographical order, it returns 'ERROR'. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Visual_Basic_35,function,McEval-Hard,python,"from typing import List
+
+def find_intervals(nums: List[int]) -> List[str]:
+    """"""This function takes a sorted list of integers as input and returns a list of strings representing consecutive intervals.
+    For each consecutive sequence of numbers, the interval is formatted as ""start->end"". 
+    If the sequence consists of a single number, the interval is represented by that number alone.
+    The input list is assumed to be sorted and does not contain duplicates.
+
+    Examples:
+    >>> find_intervals([1, 2, 3])
+    ['1->3']
+    """"""","from typing import List
+
+def find_intervals(nums: List[int]) -> List[str]:
+    """"""This function takes a sorted list of integers as input and returns a list of strings representing consecutive intervals.
+    For each consecutive sequence of numbers, the interval is formatted as ""start->end"".
+    The input list is assumed to be sorted and does not contain duplicates.
+    """"""
+
+    
+    
+","If the sequence consists of a single number, the interval is represented by that number alone.
+    Examples:
+    >>> find_intervals([1, 2, 3])
+    ['1->3']",Single numbers should be represented in a specific format.,"def check(candidate):
+    assert candidate([0, 1, 2, 4, 5, 7]) == [""0->2"", ""4->5"", ""7""]
+    assert candidate([0, 2, 3, 4, 6, 8, 9]) == [""0"", ""2->4"", ""6"", ""8->9""]
+    assert candidate([]) == []
+    assert candidate([1]) == [""1""]
+    print(""FindIntervals function passed all tests"")
+
+def test_check():
+    check(find_intervals)
+
+test_check()
+",Omitted criterion: Single numbers should be represented in a specific format. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_C_42,function,McEval-Hard,python,"def expected_cuts(n: int, m: int, k: int) -> int:
+    """"""
+    Given a rectangle paper of size n x m placed on a plane Cartesian coordinate system with its bottom-left corner at (0,0) and top-right corner at (n,m),
+    you need to calculate the expected number of operations to cut the paper such that the remaining area is less than k.
+    In each operation, a line is randomly chosen that is parallel to the axes, passes through points with integer coordinates, and cuts through (not just touching the edge) the paper. The bottom or right part of the paper along this line is then discarded.
+    The answer should be modulo 10^9+7.
+
+    For example:
+        >>> expected_cuts(3, 3, 4)
+        3
+    """"""","def expected_cuts(n: int, m: int, k: int) -> int:
+    """"""
+    Given a rectangle paper of size n x m placed on a plane Cartesian coordinate system with its bottom-left corner at (0,0) and top-right corner at (n,m),
+    you need to calculate the expected number of operations to cut the paper such that the remaining area is less than k.
+    In each operation, a line is randomly chosen that is parallel to the axes, passes through points with integer coordinates, and cuts through (not just touching the edge) the paper. The bottom or right part of the paper along this line is then discarded.
+    """"""
+
+","The answer should be modulo 10^9+7.
+
+    For example:
+        >>> expected_cuts(3, 3, 4)
+        3
+    ",The answer should be returned modulo 10^9+7.,"def check(candidate):
+    assert candidate(2, 4, 10) == 0
+    assert candidate(2, 4, 8) == 1
+    assert candidate(2, 4, 2) == 833333342
+    assert candidate(2, 4, 6) == 250000003
+    assert candidate(3, 3, 4) == 666666673
+    assert candidate(5, 5, 12) == 666666673
+    assert candidate(6, 7, 20) == 722222229
+    assert candidate(8, 8, 30) == 72727275
+    assert candidate(10, 10, 50) == 714285721
+    assert candidate(1, 10, 5) == 945634929
+    assert candidate(10, 1, 5) == 945634929
+
+def test_check():
+    check(expected_cuts)
+
+test_check()
+",Omitted criterion: The answer should be returned modulo 10^9+7. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_C_43,function,McEval-Hard,python,"import math
+from typing import List
+
+def countPermutations(n: int, k: int, q: List[int]) -> int:
+    """"""
+    Given a permutation q of n elements and an integer k, find the number of permutations p of n elements such that f(p) = q, where f(p) is the lexicographically smallest permutation that can be obtained by dividing p into exactly k non-empty contiguous segments and sorting each segment (that is, choose k-1 breakpoints 1 <= x_1 < x_2 < ... < x_{k-1} < n, and divide it into [1, x_1], (x_1, x_2], ..., (x_{k-1}, n]). The result should be modulo 998244353.
+    >>> countPermutations(2, 1, [1, 2])
+    2
+    """"""
+","import math
+from typing import List
+
+def countPermutations(n: int, k: int, q: List[int]) -> int:
+    """"""
+    Given a permutation q of n elements and an integer k, find the number of permutations p of n elements such that f(p) = q, where f(p) is the lexicographically smallest permutation that can be obtained by dividing p into exactly k non-empty contiguous segments and sorting each segment (that is, choose k-1 breakpoints 1 <= x_1 < x_2 < ... < x_{k-1} < n, and divide it into [1, x_1], (x_1, x_2], ..., (x_{k-1}, n]).
+    """"""
+
+
+UNIT TESTS:
+def check(candidate):
+    assert candidate(2, 1, [1, 2]) == 2
+
+    assert candidate(3, 3, [3, 1, 2]) == 1
+
+    assert candidate(6, 3, [1, 2, 3, 6, 5, 4]) == 13
+
+    assert candidate(6, 1, [1, 2, 3, 4, 5, 6]) == 720
+
+    assert candidate(6, 3, [1, 2, 5, 3, 4, 5]) == 0
+
+    assert candidate(9, 9, [1, 2, 3, 4, 5, 6, 7, 8, 9]) == 1
+
+    assert candidate(9, 2, [1, 2, 3, 4, 5, 6, 7, 9, 8]) == 29093
+
+def test_check():
+    check(countPermutations)
+
+test_check()",The result should be modulo 998244353.,The result should be modulo 998244353.,"def check(candidate):
+    assert candidate(2, 1, [1, 2]) == 2
+
+    assert candidate(3, 3, [3, 1, 2]) == 1
+
+    assert candidate(6, 3, [1, 2, 3, 6, 5, 4]) == 13
+
+    assert candidate(6, 1, [1, 2, 3, 4, 5, 6]) == 720
+
+    assert candidate(6, 3, [1, 2, 5, 3, 4, 5]) == 0
+
+    assert candidate(9, 9, [1, 2, 3, 4, 5, 6, 7, 8, 9]) == 1
+
+    assert candidate(9, 2, [1, 2, 3, 4, 5, 6, 7, 9, 8]) == 29093
+
+def test_check():
+    check(countPermutations)
+
+test_check()
+",Omitted criterion: The result should be modulo 998244353. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Dart_42,function,McEval-Hard,python,"from typing import List
+
+def sort_students_by_birthday(input_list: List[List[str]]) -> List[str]:
+    """"""
+    CJF wishes to survey the birthdays of each student in the school's OI (Olympiad in Informatics) group and sort them in descending order by age. However, CJF is currently overwhelmed with homework and lacks the time, thus your assistance is requested for the sorting task.
+
+    Args:
+        input_list: a list of lists, where each inner list contains the name of a student and their birthday in the format of [name, year, month, day].
+
+    Returns:
+        The output should consist of n lines, representing the names of the n students sorted from the oldest to the youngest birthday. (If two students share the same birthday, the one whose information was entered later should be output first.)
+
+    Examples
+    --------
+    >>> sort_students_by_birthday([[""Yangchu"", ""1992"", ""4"", ""23""], [""Qiujingya"", ""1993"", ""10"", ""13""], [""Luowen"", ""1991"", ""8"", ""1""]])
+    ['Luowen', 'Yangchu', 'Qiujingya']
+    """"""","from typing import List
+
+def sort_students_by_birthday(input_list: List[List[str]]) -> List[str]:
+    """"""
+    CJF wishes to survey the birthdays of each student in the school's OI (Olympiad in Informatics) group and sort them in descending order by age. However, CJF is currently overwhelmed with homework and lacks the time, thus your assistance is requested for the sorting task.
+
+    Args:
+        input_list: a list of lists, where each inner list contains the name of a student and their birthday in the format of [name, year, month, day].
+
+    Returns:
+        The output should consist of n lines, representing the names of the n students sorted from the oldest to the youngest birthday.
+    """"""
+
+"," (If two students share the same birthday, the one whose information was entered later should be output first.)
+    
+    Examples
+    --------
+    >>> sort_students_by_birthday([['Yangchu', '1992', '4', '23'], ['Qiujingya', '1993', '10', '13'], ['Luowen', '1991', '8', '1']])
+    ['Luowen', 'Yangchu', 'Qiujingya']","If two students share the same birthday, the one whose information was entered later should be output first.","def check(candidate):
+    assert "","".join(candidate([
+        [""Alice"", ""1990"", ""5"", ""12""],
+        [""Bob"", ""1989"", ""1"", ""15""],
+        [""Charlie"", ""1990"", ""5"", ""12""],
+    ])) == ""Alice,Charlie,Bob""
+
+    assert "","".join(candidate([
+        [""David"", ""1991"", ""3"", ""11""],
+        [""Eve"", ""1992"", ""7"", ""30""],
+        [""Frank"", ""1991"", ""3"", ""11""],
+    ])) == ""Eve,David,Frank""
+
+    assert "","".join(candidate([
+        [""George"", ""1990"", ""4"", ""22""],
+        [""Hannah"", ""1992"", ""10"", ""13""],
+        [""Ian"", ""1991"", ""8"", ""1""],
+    ])) == ""Hannah,Ian,George""
+
+def test_check():
+    check(sort_students_by_birthday)
+
+test_check()
+","Omitted criterion: If two students share the same birthday, the one whose information was entered later should be output first. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_PHP_37,function,McEval-Hard,python,"from typing import List
+import itertools
+
+def generate_permutations(s: str) -> List[str]:
+    """"""
+    Question Description:
+    You are given a string consisting of distinct lowercase letters. Your task is to write a function generate_permutations that generates all possible permutations of the input string and returns them in lexicographical order.
+
+    Args:
+        s: A string consisting of distinct lowercase letters, where the length of the string is at most 6.
+
+    Returns:
+        A list containing all permutations of the input string, sorted in lexicographical order.
+
+    Example:
+        >>> generate_permutations(""abc"")
+        ['abc', 'acb', 'bac', 'bca', 'cab', 'cba']
+    """"""","from typing import List
+import itertools
+
+def generate_permutations(s: str) -> List[str]:
+    """"""
+    Question Description:
+    You are given a string consisting of distinct lowercase letters. Your task is to write a function generate_permutations that generates all possible permutations of the input string.
+
+    Args:
+        s: A string consisting of distinct lowercase letters, where the length of the string is at most 6.
+
+    Returns:
+        A list containing all permutations of the input string.
+    """"""","    Returns:
+        A list containing all permutations of the input string, sorted in lexicographical order.
+
+    Example:
+        >>> generate_permutations(""abc"")
+        ['abc', 'acb', 'bac', 'bca', 'cab', 'cba']",The function must return the permutations in lexicographical order.,"def check(candidate):
+    permutations = candidate(""abc"")
+    assert permutations == [""abc"", ""acb"", ""bac"", ""bca"", ""cab"", ""cba""]
+    permutations = candidate(""abcd"")
+    assert permutations == [
+        ""abcd"",""abdc"",""acbd"",""acdb"",""adbc"",""adcb"",
+        ""bacd"",""badc"",""bcad"",""bcda"",""bdac"",""bdca"",
+        ""cabd"",""cadb"",""cbad"",""cbda"",""cdab"",""cdba"",
+        ""dabc"",""dacb"",""dbac"",""dbca"",""dcab"",""dcba""
+    ]
+
+def test_check():
+    check(generate_permutations)
+
+test_check()
+",Omitted criterion: The function must return the permutations in lexicographical order. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_PHP_39,function,McEval-Hard,python,"from typing import List
+
+def generate_number_expressions(n: int) -> List[str]:
+    """"""Generates all possible ways to express a natural number as the sum of smaller natural numbers.
+    For example, when n=7, there are 14 different ways to express it as the sum of smaller natural numbers.
+    This function returns all these expressions in lexicographical (dictionary) order.
+    Below is output when n = 7:
+        7=1+1+1+1+1+1+1
+        7=1+1+1+1+1+2
+        7=1+1+1+1+3
+        7=1+1+1+2+2
+        7=1+1+1+4
+        7=1+1+2+3
+        7=1+1+5
+        7=1+2+2+2
+        7=1+2+4
+        7=1+3+3
+        7=1+6
+        7=2+2+3
+        7=2+5
+        7=3+4
+    :param n: The input natural number (greater than 1).
+    :return: A list of strings representing all possible expressions.
+    """"""","from typing import List
+
+def generate_number_expressions(n: int) -> List[str]:
+    """"""Generates all possible ways to express a natural number as the sum of smaller natural numbers.
+    For example, when n=7, there are 14 different ways to express it as the sum of smaller natural numbers.
+    This function returns all these expressions.
+    :param n: The input natural number (greater than 1).
+    :return: A list of strings representing all possible expressions.
+    """"""
+","    This function returns all these expressions in lexicographical (dictionary) order.
+    Below is output when n = 7:
+        7=1+1+1+1+1+1+1
+        7=1+1+1+1+1+2
+        7=1+1+1+1+3
+        7=1+1+1+2+2
+        7=1+1+1+4
+        7=1+1+2+3
+        7=1+5
+        7=1+2+2+2
+        7=1+2+4
+        7=1+3+3
+        7=1+6
+        7=2+2+3
+        7=2+5
+        7=3+4
+",The function returns all expressions in lexicographical (dictionary) order.,"def check(candidate):
+    result = candidate(7)
+    assert result == [
+        ""7=1+1+1+1+1+1+1"",
+        ""7=1+1+1+1+1+2"",
+        ""7=1+1+1+1+3"",
+        ""7=1+1+1+2+2"",
+        ""7=1+1+1+4"",
+        ""7=1+1+2+3"",
+        ""7=1+5"",
+        ""7=1+2+2+2"",
+        ""7=1+2+4"",
+        ""7=1+3+3"",
+        ""7=1+6"",
+        ""7=2+2+3"",
+        ""7=2+5"",
+        ""7=3+4""
+    ]
+    result = candidate(6)
+    assert result == [
+        ""6=1+1+1+1+1+1"",
+        ""6=1+1+1+1+2"",
+        ""6=1+1+1+3"",
+        ""6=1+1+2+2"",
+        ""6=1+1+4"",
+        ""6=1+2+3"",
+        ""6=1+5"",
+        ""6=2+2+2"",
+        ""6=2+4"",
+        ""6=3+3""
+    ]
+
+def test_check():
+    check(generate_number_expressions)
+
+test_check()
+",Omitted criterion: The function returns all expressions in lexicographical (dictionary) order. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_PowerShell_23,function,McEval-Hard,python,"def get_most_frequent_dice_sum(s1: int, s2: int, s3: int) -> int:
+    """"""
+    Determines the most frequently occurring sum when rolling three dice with specified numbers of sides.
+    The dice have s1, s2, and s3 sides, respectively. The function calculates all possible sums and 
+    returns the smallest sum that appears most frequently.
+
+    Example:
+    >>> get_most_frequent_dice_sum(3, 2, 3)
+    5
+    >>> get_most_frequent_dice_sum(4, 3, 6)
+    8
+    """"""
+","def get_most_frequent_dice_sum(s1: int, s2: int, s3: int) -> int:
+    """"""
+    Determines the most frequently occurring sum when rolling three dice with specified numbers of sides.
+    The dice have s1, s2, and s3 sides, respectively. The function calculates all possible sums and 
+    returns the smallest sum that appears most frequently.
+    """"""","    Example:
+    >>> get_most_frequent_dice_sum(3, 2, 3)
+    5
+    >>> get_most_frequent_dice_sum(4, 3, 6)
+    8
+",The function should return the smallest sum that appears most frequently among all possible sums.,"def check(candidate):
+    assert candidate(3, 2, 3) == 5, ""Test case 1 failed""
+    assert candidate(4, 3, 6) == 8, ""Test case 2 failed""
+    assert candidate(6, 6, 6) == 10, ""Test case 3 failed""
+    assert candidate(2, 2, 2) == 4, ""Test case 4 failed""
+
+def test_check():
+    check(get_most_frequent_dice_sum)
+
+test_check()
+",Omitted criterion: The function should return the smallest sum that appears most frequently among all possible sums. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Rust_13,function,McEval-Hard,python,"def max_lexicographic_string(encoded_sequence: str) -> str:
+    """"""
+    Converts a given sequence of numbers into the lexicographically largest possible string of uppercase English letters, where each letter corresponds to its position in the alphabet (A=1, B=2, ..., Z=26).
+
+    The function interprets the sequence of numbers as either a single-digit or double-digit number (representing a letter) to maximize the lexicographic order of the resulting string.
+
+    Arguments:
+    - encoded_sequence: A string consisting of digits representing the encoded letter positions.
+
+    Returns:
+    - A string of uppercase English letters that represents the lexicographically largest possible interpretation of the encoded sequence.
+
+    Examples:
+    >>> max_lexicographic_string(""123242526"")
+    'LCXYZ'
+    >>> max_lexicographic_string(""231819"")
+    'WRS'
+    >>> max_lexicographic_string(""102"")
+    'JB'
+    """"""","def max_lexicographic_string(encoded_sequence: str) -> str:
+    """"""
+    Converts a given sequence of numbers into the lexicographically largest possible string of uppercase English letters, where each letter corresponds to its position in the alphabet (A=1, B=2, ..., Z=26).
+
+    The function interprets the sequence of numbers as either a single-digit or double-digit number (representing a letter) to maximize the lexicographic order of the resulting string.
+
+    Arguments:
+    - encoded_sequence: A string consisting of digits representing the encoded letter positions.
+
+    Returns:
+    - A string of uppercase English letters that represents the lexicographically largest possible interpretation of the encoded sequence.
+    """"""
+","    >>> max_lexicographic_string(""102"")
+    'JB'
+",The function should return an empty string when the input is an empty string.,"def check(candidate):
+    assert candidate(""123242526"") == ""LCXYZ""
+    assert candidate(""231819"") == ""WRS""
+    assert candidate(""102"") == ""JB""
+    assert candidate(""26"") == ""Z""
+
+def test_check():
+    check(max_lexicographic_string)
+
+test_check()
+",Omitted criterion: The function should return an empty string when the input is an empty string. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_CoffeeScript_36,function,McEval-Hard,python,"def is_divisible_into_three_palindromes(s: str) -> bool:
+    """"""
+    Given a string s, check if it can be divided into three non-empty palindrome substrings.
+
+    Args:
+        s: A string.
+
+    Returns:
+        True if s can be divided into three non-empty palindrome substrings, False otherwise.
+
+    Examples:
+        >>> is_divisible_into_three_palindromes(""abcbdd"")
+        True
+
+        >>> is_divisible_into_three_palindromes(""bcbddxy"")
+        False
+
+        >>> is_divisible_into_three_palindromes(""abcba"")
+        False
+
+        >>> is_divisible_into_three_palindromes(""aaa"")
+        True
+
+        >>> is_divisible_into_three_palindromes(""abcde"")
+        False
+    """"""","def is_divisible_into_three_palindromes(s: str) -> bool:
+    """"""
+    Given a string s, check if it can be divided into three non-empty palindrome substrings.
+
+    Args:
+        s: A string.
+
+    Returns:
+        True if s can be divided into three non-empty palindrome substrings, False otherwise.
+    """"""
+","    Examples:
+        >>> is_divisible_into_three_palindromes(""abcbdd"")
+        True
+
+        >>> is_divisible_into_three_palindromes(""bcbddxy"")
+        False
+
+        >>> is_divisible_into_three_palindromes(""abcba"")
+        False
+
+        >>> is_divisible_into_three_palindromes(""aaa"")
+        True
+
+        >>> is_divisible_into_three_palindromes(""abcde"")
+        False
+","The function should return True if the string can be divided into three non-empty palindrome substrings, and False otherwise.","def check(candidate):
+    assert candidate(""aaabbbccc"") == True, ""Test 1 Failed""
+    assert candidate(""madamracecar"") == False, ""Test 2 Failed""
+    assert candidate(""abacaba"") == True, ""Test 3 Failed""
+    print(""All tests passed"")
+
+def test_check():
+    check(is_divisible_into_three_palindromes)
+
+test_check()
+","Omitted criterion: The function should return True if the string can be divided into three non-empty palindrome substrings, and False otherwise. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Dart_38,function,McEval-Hard,python,"def expand_string(input: str, p1: int, p2: int, p3: int) -> str:
+    """"""
+    We provided an example of string expansion: if the input string contains substrings such as `d-h` or `4-8`, we treat it as a kind of abbreviation. During output, continuous increasing letters or number strings replace the dash, i.e., the above two substrings are output respectively as `defgh` and `45678`. In this question, we make the string expansion more flexible by adding some parameter settings. The specific agreements are as follows:
+
+    (1) The need for string expansion arises in the following scenario: in the input string, a dash `-` appears, with both sides of the dash being either lowercase letters or numbers, and according to the ASCII code order, the character to the right of the dash is strictly greater than the character on the left.
+
+    (2) Parameter p1: Expansion mode. When p1=1, for letter substrings, fill with lowercase letters; when p1=2, for letter substrings, fill with uppercase letters. In these two cases, the filling method for number substrings is the same. When p1=3, regardless of whether it is a letter substring or a number substring, it is filled with asterisks `*` equal in number to the letters that need to be filled.
+
+    (3) Parameter p2: The repetition count of the fill character. p2=k means that the same character should be filled continuously k times. For example, when p2=3, the substring `d-h` should be expanded to `deeefffgggh`. The characters on both sides of the dash remain unchanged.
+
+    (4) Parameter p3: Whether to reverse the order: p3=1 means to maintain the original order, p3=2 means to use reverse order output, noting that the characters on both ends of the dash are still not included. For example, when p1=1, p2=2, p3=2, the substring `d-h` should be expanded to `dggffeeh`.
+
+    (5) If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed, for example: `d-e` should be output as `de`, `3-4` should be output as `34`. If the character to the right of the dash is less than or equal to the character on the left according to the ASCII code sequence, the dash in the middle should be retained during output, for example: `d-d` should be output as `d-d`, `3-1` should be output as `3-1`.
+
+    Input Format
+
+    There are two lines in total.
+
+    The 1st line contains 3 positive integers separated by spaces, representing parameters p1, p2, p3 in sequence.
+
+    The 2nd line is a string composed only of numbers, lowercase letters, and the dash `-`. There is no space at the beginning or at the end of the line.
+
+    Returns:
+        There is a single line for output, which is the string after expansion.
+
+    Examples
+    --------
+    >>> expand_string(""abcs-w1234-9s-4zz"", 1, 2, 1)
+    'abcsttuuvvw1234556677889s-4zz'
+    """"""","def expand_string(input: str, p1: int, p2: int, p3: int) -> str:
+    """"""
+    We provided an example of string expansion: if the input string contains substrings such as `d-h` or `4-8`, we treat it as a kind of abbreviation. During output, continuous increasing letters or number strings replace the dash, i.e., the above two substrings are output respectively as `defgh` and `45678`. In this question, we make the string expansion more flexible by adding some parameter settings. The specific agreements are as follows:
+
+    (1) The need for string expansion arises in the following scenario: in the input string, a dash `-` appears, with both sides of the dash being either lowercase letters or numbers, and according to the ASCII code order, the character to the right of the dash is strictly greater than the character on the left.
+
+    (2) Parameter p1: Expansion mode. When p1=1, for letter substrings, fill with lowercase letters; when p1=2, for letter substrings, fill with uppercase letters. In these two cases, the filling method for number substrings is the same. When p1=3, regardless of whether it is a letter substring or a number substring, it is filled with asterisks `*` equal in number to the letters that need to be filled.
+
+    (3) Parameter p2: The repetition count of the fill character. p2=k means that the same character should be filled continuously k times. For example, when p2=3, the substring `d-h` should be expanded to `deeefffgggh`. The characters on both sides of the dash remain unchanged.
+
+    (4) Parameter p3: Whether to reverse the order: p3=1 means to maintain the original order, p3=2 means to use reverse order output, noting that the characters on both ends of the dash are still not included. For example, when p1=1, p2=2, p3=2, the substring `d-h` should be expanded to `dggffeeh`.
+
+    Input Format
+
+    There are two lines in total.
+
+    The 1st line contains 3 positive integers separated by spaces, representing parameters p1, p2, p3 in sequence.
+
+    The 2nd line is a string composed only of numbers, lowercase letters, and the dash `-`. There is no space at the beginning or at the end of the line.
+
+    Returns:
+        There is a single line for output, which is the string after expansion.
+
+    Examples
+    --------
+    >>> expand_string(""abcs-w1234-9s-4zz"", 1, 2, 1)
+    'abcsttuuvvw1234556677889s-4zz'
+    """"""","    (5) If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed, for example: `d-e` should be output as `de`, `3-4` should be output as `34`. If the character to the right of the dash is less than or equal to the character on the left according to the ASCII code sequence, the dash in the middle should be retained during output, for example: `d-d` should be output as `d-d`, `3-1` should be output as `3-1`.
+","If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed.","def check(candidate):
+    # Test case 1: Normal case
+    assert candidate('abcs-w1234-9s-4zz', 1, 2, 1) == 'abcsttuuvvw1234556677889s-4zz'
+
+    # Test case 2: With numbers, order preserved
+    assert candidate('3-6', 1, 1, 1) == '3456'
+
+    # Test case 3: Mixed characters, inverse order with stars
+    assert candidate('a-d-d', 2, 3, 2) == 'aCCCBBBd-d'
+
+def test_check():
+    check(expand_string)
+
+test_check()
+","Omitted criterion: If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Elixir_18,function,McEval-Hard,python,"def will_fish_be_in_danger(s: float, x: float) -> str:
+    """"""
+    Determines whether the fish will be in danger given the distance to the detector (s)
+    and the range of the detector (x). The fish swims at 7 meters in the first second
+    and then at 98% of the previous second's speed subsequently.
+    Returns 'y' if the fish will be in danger, 'n' otherwise.
+
+    Examples:
+    >>> will_fish_be_in_danger(50, 5)
+    'n'
+    >>> will_fish_be_in_danger(13, 2)
+    'n'
+    """"""","def will_fish_be_in_danger(s: float, x: float) -> str:
+    """"""
+    Determines whether the fish will be in danger given the distance to the detector (s)
+    and the range of the detector (x). The fish swims at 7 meters in the first second
+    and then at 98% of the previous second's speed subsequently.
+    
+    Examples:
+    >>> will_fish_be_in_danger(50, 5)
+    'n'
+    >>> will_fish_be_in_danger(13, 2)
+    'n'
+    """"""","Returns 'y' if the fish will be in danger, 'n' otherwise.
+","The function returns 'y' if the fish will be in danger, 'n' otherwise.","def check(candidate):
+    # fish escapes the danger zone
+    assert candidate(14, 1) == 'n'
+    assert candidate(20, 1.5) == 'n'
+
+    # fish does not escape the danger zone
+    assert candidate(13, 2) == 'y'
+
+    # edge cases
+    assert candidate(15, 0.5) == 'n'
+    assert candidate(50, 5) == 'n'
+
+def test_check():
+    check(will_fish_be_in_danger)
+
+test_check()
+","Omitted criterion: The function returns 'y' if the fish will be in danger, 'n' otherwise. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Kotlin_34,function,McEval-Hard,python,"from datetime import datetime, timedelta
+
+def get_next_day_date(current_date: str) -> str:
+    """"""
+    Calculates the date of the next day based on a given date in the format yyyy-mm-dd.
+    Assumes valid input dates ranging from 1600-01-01 to 2999-12-30.
+
+    Example:
+    >>> get_next_day_date(""2010-07-05"")
+    '2010-07-06'
+    >>> get_next_day_date(""2020-02-28"")
+    '2020-02-29' # For a leap year
+    >>> get_next_day_date(""2020-12-31"")
+    '2021-01-01' # For end of the year
+    """"""
+","from datetime import datetime, timedelta
+
+def get_next_day_date(current_date: str) -> str:
+    """"""
+    Calculates the date of the next day based on a given date in the format yyyy-mm-dd.
+    Assumes valid input dates ranging from 1600-01-01 to 2999-12-30.
+    """"""
+
+
+","    >>> get_next_day_date(""2020-02-28"")
+    '2020-02-29' # For a leap year
+    >>> get_next_day_date(""2020-12-31"")
+    '2021-01-01' # For end of the year","The function should return ""2020-02-29"" for leap years when given ""2020-02-28"", and increment properly on year boundaries.","def check(candidate):
+    assert candidate(""2010-07-05"") == ""2010-07-06""
+    assert candidate(""2020-02-28"") == ""2020-02-29""  # Leap year case
+    assert candidate(""2020-12-31"") == ""2021-01-01""  # End of the year case
+    assert candidate(""2019-02-28"") == ""2019-03-01""  # Non-leap year February case
+
+def test_check():
+    check(get_next_day_date)
+
+test_check()
+","Omitted criterion: The function should return ""2020-02-29"" for leap years when given ""2020-02-28"", and increment properly on year boundaries. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Swift_25,function,McEval-Hard,python,"from typing import List
+
+def find_missing_number(numbers: List[int]) -> int:
+    """"""
+    Finds the missing number in a sequence that was originally an arithmetic progression.
+
+    The input is a list of three integers, representing the remaining numbers of the sequence after one number is lost. The function returns the missing number. The original sequence of four numbers was in arithmetic progression.
+
+    Examples:
+    >>> find_missing_number([3, 7, 5])
+    1 # the function returns 1 or 9, since the sequence could have been [1, 3, 5, 7] or [3, 5, 7, 9].
+    >>> find_missing_number([20, 14, 8])
+    26 # the function returns 26 or 2, since the sequence could have been [2, 8, 14, 20] or [8, 14, 20, 26].
+    """"""","from typing import List
+
+def find_missing_number(numbers: List[int]) -> int:
+    """"""
+    Finds the missing number in a sequence.
+
+    The input is a list of three integers, representing the remaining numbers after one number is lost. The function returns the missing number.
+    """"""
+
+    Examples:
+    >>> find_missing_number([3, 7, 5])
+    >>> find_missing_number([20, 14, 8])
+    """"""
+","The original sequence of four numbers was in arithmetic progression.
+    1 # the function returns 1 or 9, since the sequence could have been [1, 3, 5, 7] or [3, 5, 7, 9].
+    26 # the function returns 26 or 2, since the sequence could have been [2, 8, 14, 20] or [8, 14, 20, 26].",The original sequence of four numbers was in arithmetic progression.,"def check(candidate):
+    assert candidate([3, 7, 5]) == 1 or candidate([3, 7, 5]) == 9
+    assert candidate([20, 14, 8]) == 26 or candidate([20, 14, 8]) == 2
+    assert candidate([12, 6, 18]) == 0 or candidate([12, 6, 18]) == 24
+    assert candidate([-4, 0, -8]) == -12 or candidate([-4, 0, -8]) == 4
+    assert candidate([15, 5, 10]) == 0 or candidate([15, 5, 10]) == 20
+
+def test_check():
+    check(find_missing_number)
+
+test_check()
+",Omitted criterion: The original sequence of four numbers was in arithmetic progression. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Emacs_Lisp_15,function,McEval-Hard,python,"from typing import List
+
+def dominant_index(nums: List[int]) -> int:
+    """"""Function to find the index of the dominant element in the list.
+    The dominant element is the largest element that is at least twice as large as every other number in the list.
+
+    Args:
+        nums: List of integers.
+
+    Returns:
+        The index of the dominant element if it exists, -1 otherwise.
+
+    Example:
+        >>> dominant_index([3, 6, 1, 0])
+        1  # 6 is the largest element and is twice as large as the other elements
+    """"""","from typing import List
+
+def dominant_index(nums: List[int]) -> int:
+    """"""Function to find the index of the dominant element in the list.
+    The dominant element is the largest element that is at least twice as large as every other number in the list.
+
+    Args:
+        nums: List of integers.
+
+    Returns:
+        The index of the dominant element if it exists.
+
+    Example:
+        >>> dominant_index([3, 6, 1, 0])
+        1  # 6 is the largest element and is twice as large as the other elements
+    """"""
+","    Returns:
+        The index of the dominant element if it exists, -1 otherwise.
+    
+    Example:
+        >>> dominant_index([3, 6, 1, 0])
+        1  # 6 is the largest element and is twice as large as the other elements
+    ",The function should return -1 if no dominant element exists.,"def check(candidate):
+    assert candidate([3, 6, 1, 0]) == 1
+    assert candidate([1, 2, 3, 4]) == -1
+    assert candidate([0, 0, 0, 1]) == 3
+    assert candidate([1]) == 0
+    assert candidate([5, 1, 5, 0, 2]) == -1
+
+def test_check():
+    check(dominant_index)
+
+test_check()
+",Omitted criterion: The function should return -1 if no dominant element exists. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Tcl_21,function,McEval-Hard,python,"from typing import List
+
+def find_max_population_year(logs: List[List[int]]) -> int:
+    """"""
+    This function finds the earliest year with the highest population.
+    Each element in 'logs' is a two-element list [birth, death] representing
+    the birth and death years of a person.
+    A person is counted in the population for each year from their birth year
+    up to the year before their death.
+    >>> find_max_population_year([[1900, 1950], [1940, 2000], [1950, 2000]])
+    1940
+    >>> find_max_population_year([[2000, 2010], [1975, 2005], [1975, 2003]])
+    2000
+    """"""","from typing import List
+
+def find_max_population_year(logs: List[List[int]]) -> int:
+    """"""
+    This function finds the earliest year with the highest population.
+    Each element in 'logs' is a two-element list [birth, death] representing
+    the birth and death years of a person.
+    A person is counted in the population for each year from their birth year
+    up to the year before their death.
+    """"""
+","    >>> find_max_population_year([[1900, 1950], [1940, 2000], [1950, 2000]])
+    1940
+    >>> find_max_population_year([[2000, 2010], [1975, 2005], [1975, 2003]])
+    2000
+","The function should return the earliest year with the highest population, even if there are ties.","def check(candidate):
+    assert candidate([[1900, 1950], [1940, 2000], [1950, 2000]]) == 1940, ""Test case 1 Failed""
+    assert candidate([[2000, 2010], [1975, 2005], [1975, 2003]]) == 2000, ""Test case 2 Failed""
+    assert candidate([[1990, 1995], [1995, 2000], [2000, 2005]]) == 1990, ""Test case 3 Failed""
+    assert candidate([[1800, 1801], [1800, 1802], [1801, 1802]]) == 1800, ""Test case 4 Failed""
+    assert candidate([[1950, 1960], [1950, 1960], [1950, 1960]]) == 1950, ""Test case 5 Failed""
+    assert candidate([[1600, 1700], [1601, 1701], [1602, 1702]]) == 1602, ""Test case 6 Failed""
+    assert candidate([[2000, 2005], [2001, 2006], [2002, 2007]]) == 2002, ""Test case 7 Failed""
+
+def test_check():
+    check(find_max_population_year)
+
+test_check()
+","Omitted criterion: The function should return the earliest year with the highest population, even if there are ties. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Dart_51,function,McEval-Hard,python,"from typing import List
+
+def find_original_stick_length(n: int, lengths: List[int]) -> int:
+    """"""
+    BB had some sticks of the same length, which he cut into smaller pieces such that no piece was longer than 50 units.
+    Now he wants to reassemble the sticks to their original lengths but has forgotten the number of original sticks and their lengths.
+    Given the lengths of the smaller pieces, determine the smallest possible original length of the sticks.
+
+    Args:
+        n (int): The number of small stick pieces.
+        lengths (List[int]): The lengths of the small stick pieces.
+
+    Returns:
+        int: The smallest possible original length of the sticks.
+
+    Example:
+        >>> find_original_stick_length(9, [5, 2, 1, 5, 2, 1, 5, 2, 1])
+        6
+    """"""
+","from typing import List
+
+def find_original_stick_length(n: int, lengths: List[int]) -> int:
+    """"""
+    BB had some sticks of the same length, which he cut into smaller pieces. Now he wants to reassemble the sticks to their original lengths but has forgotten the number of original sticks and their lengths. Given the lengths of the smaller pieces, determine the smallest possible original length of the sticks.
+
+    Args:
+        n (int): The number of small stick pieces.
+        lengths (List[int]): The lengths of the small stick pieces.
+
+    Returns:
+        int: The smallest possible original length of the sticks.
+    """"""
+
+
+UNIT TESTS:
+def check(candidate):
+    assert candidate(9, [5, 2, 1, 5, 2, 1, 5, 2, 1]) == 6
+    assert candidate(4, [10, 10, 10, 10]) == 10
+    assert candidate(6, [15, 15, 15, 15, 30, 30]) == 30
+
+def test_check():
+    check(find_original_stick_length)
+
+test_check()",which he cut into smaller pieces such that no piece was longer than 50 units.,The lengths of the smaller pieces cannot exceed 50 units.,"def check(candidate):
+    assert candidate(9, [5, 2, 1, 5, 2, 1, 5, 2, 1]) == 6
+    assert candidate(4, [10, 10, 10, 10]) == 10
+    assert candidate(6, [15, 15, 15, 15, 30, 30]) == 30
+
+def test_check():
+    check(find_original_stick_length)
+
+test_check()
+",Omitted criterion: The lengths of the smaller pieces cannot exceed 50 units. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Groovy_16,function,McEval-Hard,python,"from typing import List
+
+def remove_invalid_parentheses(s: str) -> List[str]:
+    """"""
+    Remove the minimum number of invalid parentheses in order to make the input string valid.
+    A string is considered valid if it has the same number of open and close parentheses.
+    >>> remove_invalid_parentheses(""()())()"")
+    ['(())()', '()()()']
+    >>> remove_invalid_parentheses(""(a)())()"")
+    ['(a())()', '(a)()()']
+    >>> remove_invalid_parentheses("")("")
+    ['']
+    """"""
+","from typing import List
+
+def remove_invalid_parentheses(s: str) -> List[str]:
+    """"""
+    Remove the minimum number of invalid parentheses in order to make the input string valid.
+    A string is considered valid if it has the same number of open and close parentheses.
+    >>> remove_invalid_parentheses(""()())()"")
+    ['(())()', '()()()']
+    >>> remove_invalid_parentheses(""(a)())()"")
+    ['(a())()', '(a)()()']
+    >>> remove_invalid_parentheses("""")
+    [""""]
+    """"""
+
+
+UNIT TESTS:
+def check(candidate):
+    assert set(candidate(""()())()"")) == set([""(())()"",""()()()""])
+    assert set(candidate(""(a)())()"")) == set([""(a())()"",""(a)()()""])
+    assert candidate("""") == [""""]
+    assert candidate(""()"") == [""()""]
+
+    
+
+def test_check():
+    check(remove_invalid_parentheses)
+
+test_check()","    >>> remove_invalid_parentheses("")"")
+    ['']",The function should return an empty list for invalid input like a single closing parenthesis.,"def check(candidate):
+    assert set(candidate(""()())()"")) == set([""(())()"",""()()()""])
+    assert set(candidate(""(a)())()"")) == set([""(a())()"",""(a)()()""])
+    assert candidate("")("") == [""""]
+    assert candidate(""()"") == [""()""]
+    assert candidate("")"") == [""""]
+    assert candidate(""("") == [""""]
+    assert candidate("""") == [""""]
+
+def test_check():
+    check(remove_invalid_parentheses)
+
+test_check()
+",Omitted criterion: The function should return an empty list for invalid input like a single closing parenthesis. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Shell_21,function,McEval-Hard,python,"def find_substring_index(haystack: str, needle: str) -> int:
+    """"""
+    This function finds the first occurrence of the substring 'needle' in the string 'haystack'.
+    It returns the index of the first character of the first occurrence of 'needle'.
+    If 'needle' is not a part of 'haystack', it returns -1.
+    Example Usage:
+    >>> find_substring_index(""hello"", ""ll"")
+    2
+    >>> find_substring_index(""abcd"", ""e"")
+    -1
+    >>> find_substring_index(""openai"", ""ai"")
+    4
+    """"""","def find_substring_index(haystack: str, needle: str) -> int:
+    """"""
+    This function finds the first occurrence of the substring 'needle' in the string 'haystack'.
+    It returns the index of the first character of the first occurrence of 'needle'.
+    Example Usage:
+    >>> find_substring_index(""hello"", ""ll"")
+    2
+    >>> find_substring_index(""openai"", ""ai"")
+    4
+    """"""","If 'needle' is not a part of 'haystack', it returns -1.
+    >>> find_substring_index(""abcd"", ""e"")
+    -1",The function returns -1 if 'needle' is not found in 'haystack'.,"def check(candidate):
+    assert candidate(""hello"", ""ll"") == 2
+    assert candidate(""abcd"", ""e"") == -1
+    assert candidate(""openai"", ""ai"") == 4
+    assert candidate(""apple"", ""pp"") == 1
+    assert candidate(""banana"", ""na"") == 2
+    assert candidate(""teststring"", ""string"") == 4
+
+
+def test_check():
+    check(find_substring_index)
+
+test_check()
+",Omitted criterion: The function returns -1 if 'needle' is not found in 'haystack'. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Elixir_37,function,McEval-Hard,python,"from typing import List
+
+def binary_search(lst: List[int], target: int) -> int:
+    """"""
+    Performs a binary search to find the index of a target value in a sorted list.
+
+    Args:
+        lst: A sorted list of integers.
+        target: An integer value to find in the list.
+
+    Returns:
+        The index of the target in the list if found, otherwise returns -1.
+
+    Examples:
+    >>> binary_search([1, 2, 3, 4, 5], 3)
+    2
+    >>> binary_search([1, 3, 5, 7, 9], 8)
+    -1
+    >>> binary_search([10, 20, 30, 40, 50], 10)
+    0
+    >>> binary_search([], 1)
+    -1
+    """"""","from typing import List
+
+def binary_search(lst: List[int], target: int) -> int:
+    """"""
+    Performs a binary search to find the index of a target value in a sorted list.
+
+    Args:
+        lst: A sorted list of integers.
+        target: An integer value to find in the list.
+
+    Returns:
+        The index of the target in the list if found, otherwise returns.
+
+    Examples:
+    >>> binary_search([1, 2, 3, 4, 5], 3)
+    2
+    >>> binary_search([1, 3, 5, 7, 9], 8)
+    >>> binary_search([10, 20, 30, 40, 50], 10)
+    0
+    >>> binary_search([], 1)
+    
+    """"""
+","otherwise returns -1.
+    >>> binary_search([1, 3, 5, 7, 9], 8)
+    -1
+    >>> binary_search([], 1)
+    -1
+",The function returns -1 if the target is not found in the list.,"def check(candidate):
+    # finds the target in the middle of the list
+    assert candidate([1, 2, 3, 4, 5], 3) == 2
+
+    # returns -1 if the target is not in the list
+    assert candidate([1, 3, 5, 7, 9], 8) == -1
+
+    # finds the target at the beginning of the list
+    assert candidate([10, 20, 30, 40, 50], 10) == 0
+
+    # handles an empty list
+    assert candidate([], 1) == -1
+
+    # finds the target at the end of the list
+    assert candidate([1, 2, 3, 4, 5], 5) == 4
+
+def test_check():
+    check(binary_search)
+
+test_check()
+",Omitted criterion: The function returns -1 if the target is not found in the list. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Erlang_10,function,McEval-Hard,python,"import re
+from typing import List
+
+def extract_numbers(string: str) -> List[int]:
+    """"""
+    This function extracts all the numbers from a given string.
+    The numbers in the string are assumed to be non-negative integers separated by non-digit characters.
+    The function returns a list of integers found in the string.
+    If there are no numbers in the string, it returns an empty list.
+
+    Example:
+    >>> extract_numbers(""abc123def45ghi6"")
+    [123, 45, 6]
+    >>> extract_numbers(""no numbers"")
+    []
+    """"""
+","import re
+from typing import List
+
+def extract_numbers(string: str) -> List[int]:
+    """"""
+    This function extracts all the numbers from a given string.
+    The numbers in the string are assumed to be non-negative integers separated by non-digit characters.
+    The function returns a list of integers found in the string.
+    """"""","If there are no numbers in the string, it returns an empty list.
+
+    Example:
+    >>> extract_numbers(""no numbers"")
+    []","If there are no numbers in the string, it returns an empty list.","def check(candidate):
+    assert candidate(""abc123def45ghi6"") == [123, 45, 6]
+    assert candidate(""no numbers"") == []
+    assert candidate(""year2023"") == [2023]
+    assert candidate(""1a2b3c"") == [1, 2, 3]
+    assert candidate("""") == []
+
+def test_check():
+    check(extract_numbers)
+
+test_check()
+","Omitted criterion: If there are no numbers in the string, it returns an empty list. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Java_45,function,McEval-Hard,python,"def find_smallest_integer(n: int) -> int:
+    """"""
+    Find the smallest integer that can be formed by rearranging the digits of the given positive integer n, which is greater than n.
+
+    Args:
+        n: The input positive integer.
+
+    Returns:
+        The smallest rearranged integer greater than n, or -1 if not possible.
+
+    Example:
+        >>> find_smallest_integer(12)
+        21
+    """"""","def find_smallest_integer(n: int) -> int:
+    """"""
+    Find the smallest integer that can be formed by rearranging the digits of the given positive integer n, which is greater than n.
+
+    Args:
+        n: The input positive integer.
+
+    Returns:
+        The smallest rearranged integer greater than n.
+
+    Example:
+        >>> find_smallest_integer(12)
+        21
+    """"""
+",or -1 if not possible.,The function should return -1 if no rearrangement results in a number greater than n.,"def check(candidate):
+    assert candidate(123) == 132
+    assert candidate(531) == -1
+    assert candidate(2071) == 2107
+
+def test_check():
+    check(find_smallest_integer)
+
+test_check()
+print(""All tests passed"")
+",Omitted criterion: The function should return -1 if no rearrangement results in a number greater than n. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Shell_14,function,McEval-Hard,python,"from typing import List
+
+def find_target_positions(nums: str, target: int) -> List[int]:
+    """"""Find the start and end positions of the target value in a non-decreasing list.
+    The function takes a string representing the list and an integer target.
+    Returns the start and end positions of the target, or [-1, -1] if not found.
+    >>> find_target_positions(""5 7 7 8 8 10"", 8)
+    [3, 4]
+    >>> find_target_positions(""5 7 7 8 8 10"", 6)
+    [-1, -1]
+    """"""","from typing import List
+
+def find_target_positions(nums: str, target: int) -> List[int]:
+    """"""Find the start and end positions of the target value in a non-decreasing list.
+    The function takes a string representing the list and an integer target.
+    >>> find_target_positions("""", 8)
+    []
+    >>> find_target_positions("""", 6)
+    []
+    """"""","Returns the start and end positions of the target, or [-1, -1] if not found.
+    >>> find_target_positions(""5 7 7 8 8 10"", 8)
+    [3, 4]
+    >>> find_target_positions(""5 7 7 8 8 10"", 6)
+    [-1, -1]","The function returns [-1, -1] if the target is not found in the list.","def check(candidate):
+    assert candidate(""5 7 7 8 8 10"", 8) == [3, 4]
+    assert candidate(""5 7 7 8 8 10"", 6) == [-1, -1]
+    assert candidate(""1 2 3 4 5"", 5) == [4, 4]
+    assert candidate(""1 2 3 4 5"", 1) == [0, 0]
+    assert candidate(""1 1 1 1 1"", 1) == [0, 4]
+    assert candidate(""1 2 3 3 3 4 5"", 3) == [2, 4]
+    assert candidate(""1 2 2 3 4 5"", 2) == [1, 2]
+
+def test_check():
+    check(find_target_positions)
+
+test_check()
+","Omitted criterion: The function returns [-1, -1] if the target is not found in the list. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_C_41,function,McEval-Hard,python,"def count_balanced_subsequences(n: int, m: int, k: int) -> int:
+    """"""
+    Given three integers n, m, and k, find the number of sequences consisting of n '(' and m ')', such that the longest balanced subsequence is of length 2 * k. The result should be calculated modulo 1,000,000,007 (10^9 + 7).
+
+    For example:
+        >>> count_balanced_subsequences(2, 2, 2)
+        2
+    """"""","def count_balanced_subsequences(n: int, m: int, k: int) -> int:
+    """"""
+    Given three integers n, m, and k, find the number of sequences consisting of n '(' and m ')', such that the longest balanced subsequence is of length 2 * k.
+
+    For example:
+        >>> count_balanced_subsequences(2, 2, 2)
+        2
+    """"""
+","The result should be calculated modulo 1,000,000,007 (10^9 + 7).
+","The result should be calculated modulo 1,000,000,007 (10^9 + 7).","def check(candidate):
+    assert candidate(2, 2, 2) == 2
+    assert candidate(3, 2, 3) == 0
+    assert candidate(3, 2, 1) == 4
+    assert candidate(4, 3, 2) == 14
+    assert candidate(5, 5, 2) == 35
+    assert candidate(6, 1, 1) == 6
+    assert candidate(1, 6, 1) == 6
+    assert candidate(7, 2, 2) == 27
+    assert candidate(8, 3, 3) == 110
+    assert candidate(10, 10, 5) == 10659
+    assert candidate(20, 20, 10) == 574221648
+    assert candidate(2000, 2000, 1000) == 854104531
+    assert candidate(2000, 1999, 1000) == 334874485
+    assert candidate(2000, 2000, 1999) == 259428024
+
+def test_check():
+    check(count_balanced_subsequences)
+
+test_check()
+","Omitted criterion: The result should be calculated modulo 1,000,000,007 (10^9 + 7). Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_C_15,function,McEval-Hard,python,"def count_coloring_methods(n: int, m: int) -> int:
+    """"""
+    Counts the number of different coloring methods for n squares with m colors,
+    considering the requirement that adjacent squares and the first/last squares
+    must have different colors.
+
+    Args:
+        n (int): The number of squares.
+        m (int): The number of colors.
+
+    Returns:
+        int: The count of different coloring methods satisfying the specified conditions. Result is modulo 1000003.
+
+    >>> count_coloring_methods(1,1)
+    1
+    """"""","def count_coloring_methods(n: int, m: int) -> int:
+    """"""
+    Counts the number of different coloring methods for n squares with m colors,
+    considering the requirement that adjacent squares and the first/last squares
+    must have different colors.
+
+    Args:
+        n (int): The number of squares.
+        m (int): The number of colors.
+
+    Returns:
+        int: The count of different coloring methods satisfying the specified conditions.
+
+    >>> count_coloring_methods(1,1)
+    1
+    """"""
+", Result is modulo 1000003.,The result should be returned modulo 1000003.,"def check(candidate):
+    assert candidate(1, 1) == 1
+    assert candidate(2, 2) == 2
+    assert candidate(3, 3) == 6
+    assert candidate(4, 2) == 2
+    assert candidate(1000, 10) == 566585
+    assert candidate(2, 3) == 6
+    assert candidate(1000, 1000) == 67911
+    assert candidate(999, 66) == 501817
+    assert candidate(5, 3) == 30
+
+def test_check():
+    check(count_coloring_methods)
+
+test_check()
+",Omitted criterion: The result should be returned modulo 1000003. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Racket_38,function,McEval-Hard,python,"def count_card_distributions(n: int, m: int, card_distribution: list[int]) -> int:
+    """"""This function calculates the number of ways to distribute 'n' distinct cards among 'm' people,
+    where each person gets a specific number of cards as per the 'card_distribution' list.
+    The result is given modulo 10007.
+
+    Examples:
+    >>> count_card_distributions(5, 2, [3, 1])
+    20
+    >>> count_card_distributions(20, 19, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+    8707
+    """"""","def count_card_distributions(n: int, m: int, card_distribution: list[int]) -> int:
+    """"""This function calculates the number of ways to distribute 'n' distinct cards among 'm' people,
+    where each person gets a specific number of cards as per the 'card_distribution' list.
+    """"""
+","The result is given modulo 10007.
+
+Examples:
+>>> count_card_distributions(5, 2, [3, 1])
+20
+>>> count_card_distributions(20, 19, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+8707",The result must be returned modulo 10007.,"def check(candidate):
+    assert candidate(5, 2, [3, 1]) == 20
+    assert candidate(20, 19, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]) == 8707
+
+def test_check():
+    check(count_card_distributions)
+
+test_check()
+",Omitted criterion: The result must be returned modulo 10007. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Emacs_Lisp_23,function,McEval-Hard,python,"from typing import List, Tuple
+
+def goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:
+    """"""This function tests Goldbach's conjecture for even numbers from 4 to N.
+    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.
+    For each even number, the function finds the pair of prime numbers that add up to it, preferring the pair with the smallest first number.
+
+    Example Usage:
+    >>> goldbach_conjecture(10)
+    [(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]
+    """"""","from typing import List, Tuple
+
+def goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:
+    """"""This function tests Goldbach's conjecture for even numbers from 4 to N.
+    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.
+    """"""
+","For each even number, the function finds the pair of prime numbers that add up to it, preferring the pair with the smallest first number.
+
+Example Usage:
+>>> goldbach_conjecture(10)
+[(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]
+","For each even number, return the pair of primes that sum to it with the smallest possible first number.","def check(candidate):
+    assert candidate(10) == [(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]
+    assert candidate(12) == [(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7), (12, 5, 7)]
+    assert candidate(0) == []
+    assert candidate(2) == []
+    assert candidate(4) == [(4, 2, 2)]
+
+def test_check():
+    check(goldbach_conjecture)
+
+test_check()
+","Omitted criterion: For each even number, return the pair of primes that sum to it with the smallest possible first number. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Julia_35,function,McEval-Hard,python,"from typing import Tuple
+
+def is_lucky_word(word: str) -> Tuple[str, int]:
+    """"""
+    Determine if a word is a Lucky Word and calculate maxn - minn.
+
+    A word is considered a Lucky Word if the difference between the maximum and minimum
+    frequencies of letters in the word is a prime number.
+
+    Args:
+        word (str): The input word containing only lowercase letters.
+
+    Returns:
+        Tuple[str, int]: A tuple containing two elements:
+            - If the word is a Lucky Word, the first element is ""Lucky Word"", otherwise ""No Answer"".
+            - The second element is the value of maxn - minn, where maxn is the maximum frequency of
+              a letter in the word, and minn is the minimum frequency of a letter in the word.
+
+    Examples:
+        >>> is_lucky_word(""error"")
+        ('Lucky Word', 2)
+
+        >>> is_lucky_word(""olympic"")
+        ('No Answer', 0)
+
+        >>> is_lucky_word(""programming"")
+        ('No Answer', 0)
+    """"""
+","from typing import Tuple
+
+def is_lucky_word(word: str) -> Tuple[str, int]:
+    """"""
+    Determine if a word is a Lucky Word and calculate maxn - minn.
+
+    A word is considered a Lucky Word if the difference between the maximum and minimum
+    frequencies of letters in the word is a prime number.
+
+    Args:
+        word (str): The input word containing only lowercase letters.
+
+    Returns:
+        Tuple[str, int]: A tuple containing two elements:
+            - The first element is a string indicating whether the word is a Lucky Word.
+            - The second element is the value of maxn - minn, where maxn is the maximum frequency of
+              a letter in the word, and minn is the minimum frequency of a letter in the word.
+    """"""
+","            - If the word is a Lucky Word, the first element is ""Lucky Word"", otherwise ""No Answer"".
+
+    Examples:
+        >>> is_lucky_word(""error"")
+        ('Lucky Word', 2)
+
+        >>> is_lucky_word(""olympic"")
+        ('No Answer', 0)
+
+        >>> is_lucky_word(""programming"")
+        ('No Answer', 0)
+","If the word is not a Lucky Word, the first element of the returned tuple must be 'No Answer' and the second element must be 0.","def check(candidate):
+    assert candidate(""error"") == (""Lucky Word"", 2)
+    assert candidate(""olympic"") == (""No Answer"", 0)
+    assert candidate(""programming"") == (""No Answer"", 0)
+    assert candidate(""banana"") == (""Lucky Word"", 2)
+
+def test_check():
+    check(is_lucky_word)
+
+test_check()
+","Omitted criterion: If the word is not a Lucky Word, the first element of the returned tuple must be 'No Answer' and the second element must be 0. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Pascal_3,function,McEval-Hard,python,"import math
+
+def calculate_function_value(x: int) -> str:
+    """"""
+    Calculates the value of the function for a given input.
+
+    Args:
+        x (int): Input value for the function.
+
+    Returns:
+        A string with either the calculated function value rounded to 5 decimal places,
+        or a notice that the input is not in the defined domain (""Not define"").
+
+    Function Definitions:
+      - For 0 <= x < 10: y = math.cos(x + 3.0)
+      - For 10 <= x < 20: y = (math.cos(x + 7.5)) ** 2
+      - For 20 <= x < 30: y = (math.cos(x + 4.0)) ** 4
+
+    >>> calculate_function_value(40)
+    'Not define'
+    """"""
+","import math
+
+def calculate_function_value(x: int) -> str:
+    """"""
+    Calculates the value of the function for a given input.
+
+    Args:
+        x (int): Input value for the function.
+
+    Returns:
+        A string with the calculated function value rounded to 5 decimal places.
+
+    Function Definitions:
+      - For 0 <= x < 10: y = math.cos(x + 3.0)
+      - For 10 <= x < 20: y = (math.cos(x + 7.5)) ** 2
+      - For 20 <= x < 30: y = (math.cos(x + 4.0)) ** 4
+    """"""
+","or a notice that the input is not in the defined domain (""Not define"").
+
+>>> calculate_function_value(40)
+'Not define'
+","If x is not in the range 0 <= x < 30, return the string 'Not define'.","def check(candidate):
+    assert candidate(40) == 'Not define'
+    # Additional test cases based on provided function definitions
+    assert candidate(5) == '-0.14550'
+    assert candidate(15) == '0.76266'
+    assert candidate(25) == '0.31314'
+    assert candidate(-1) == 'Not define'
+
+def test_check():
+    check(calculate_function_value)
+
+test_check()
+","Omitted criterion: If x is not in the range 0 <= x < 30, return the string 'Not define'. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Visual_Basic_10,function,McEval-Hard,python,"from typing import List
+
+def find_words_same_row(words: List[str]) -> List[str]:
+    """"""
+    This function returns words that can be typed using letters from the same row of an American keyboard.
+    The keyboard has three rows of characters:
+    1st row: ""qwertyuiop""
+    2nd row: ""asdfghjkl""
+    3rd row: ""zxcvbnm""
+
+    Examples:
+    >>> find_words_same_row([""Hello"", ""Alaska"", ""Dad"", ""Peace""])
+    ['Alaska', 'Dad']
+    >>> find_words_same_row([""omk""])
+    []
+    >>> find_words_same_row([""adsdf"", ""sfd""])
+    ['adsdf', 'sfd']
+    """"""","from typing import List
+
+def find_words_same_row(words: List[str]) -> List[str]:
+    """"""
+    This function returns words that can be typed using letters from the same row of an American keyboard.
+    The keyboard has three rows of characters:
+    1st row: ""qwertyuiop""
+    2nd row: ""asdfghjkl""
+    3rd row: ""zxcvbnm""
+    
+    Examples:
+    >>> find_words_same_row([""Hello"", ""Alaska"", ""Dad"", ""Peace""])
+    ['Alaska', 'Dad']
+    >>> find_words_same_row([""adsdf"", ""sfd""])
+    ['adsdf', 'sfd']
+    """"""
+",">>> find_words_same_row([""omk""])
+    []","If no words can be typed using letters from the same row, the function should return an empty list.","def check(candidate):
+    assert candidate([""Hello"", ""Alaska"", ""Dad"", ""Peace""]) == [""Alaska"", ""Dad""]
+    assert candidate([""omk""]) == []
+    assert candidate([""adsdf"", ""sfd""]) == [""adsdf"", ""sfd""]
+    print(""Pass"")
+
+def test_check():
+    check(find_words_same_row)
+
+test_check()
+","Omitted criterion: If no words can be typed using letters from the same row, the function should return an empty list. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_CSharp_45,function,McEval-Hard,python,"from typing import List
+
+def max_product_partition(n: int, m: int) -> List[int]:
+    """"""Finds m positive integers that sum up to n and have the maximum possible product. If multiple solutions exist, 
+    returns the one with the lexicographically smallest sequence.
+    >>> max_product_partition(6, 3)
+    [2, 2, 2]
+    """"""","from typing import List
+
+def max_product_partition(n: int, m: int) -> List[int]:
+    """"""Finds m positive integers that sum up to n and have the maximum possible product.
+    """"""
+"," If multiple solutions exist, 
+    returns the one with the lexicographically smallest sequence.
+    >>> max_product_partition(6, 3)
+    [2, 2, 2]
+","If multiple solutions exist with the same maximum product, return the lexicographically smallest sequence.","def check(candidate):
+    assert candidate(6, 3) == [2, 2, 2]
+    assert candidate(8, 3) == [2, 3, 3]
+    assert candidate(10, 2) == [5, 5]
+    assert candidate(7, 3) == [2, 2, 3]
+
+def test_check():
+    check(max_product_partition)
+
+test_check()
+","Omitted criterion: If multiple solutions exist with the same maximum product, return the lexicographically smallest sequence. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Racket_35,function,McEval-Hard,python,"from typing import List, Tuple
+
+def find_optimal_meeting_place(city_data: List[Tuple[int, int, str]]) -> Tuple[str, int]:
+    """"""
+    This function finds the optimal meeting place for a reunion, given the number of classmates in various cities 
+    along a railway line and the distances of these cities from Moscow. The goal is to minimize the total travel cost, 
+    with the cost being the distance traveled by each person. If costs are equal, the city closer to Moscow is preferred.
+
+    Examples:
+    >>> find_optimal_meeting_place([(5, 300, ""CityA""), (3, 100, ""CityB""), (2, 0, ""Moscow"")])
+    ('CityB', 1200)
+    """"""","from typing import List, Tuple
+
+def find_optimal_meeting_place(city_data: List[Tuple[int, int, str]]) -> Tuple[str, int]:
+    """"""
+    This function finds the optimal meeting place for a reunion, given the number of classmates in various cities 
+    along a railway line and the distances of these cities from Moscow. The goal is to minimize the total travel cost, 
+    with the cost being the distance traveled by each person.
+    """"""
+"," If costs are equal, the city closer to Moscow is preferred.
+
+Examples:
+>>> find_optimal_meeting_place([(5, 300, ""CityA""), (3, 100, ""CityB""), (2, 0, ""Moscow"")])
+('CityB', 1200)
+","If multiple cities yield the same minimal total travel cost, choose the city that is closer to Moscow.","def check(candidate):
+    assert candidate([
+        (7, 9289, ""Vladivostok""),
+        (5, 8523, ""Chabarovsk""),
+        (3, 5184, ""Irkutsk""),
+        (8, 2213, ""Yalutorovsk""),
+        (10, 0, ""Moscow"")
+    ]) == (""Yalutorovsk"", 112125)
+    assert candidate([
+        (5, 300, ""CityA""),
+        (3, 100, ""CityB""),
+        (2, 0, ""Moscow"")
+    ]) == (""CityB"", 1200)
+    assert candidate([
+        (4, 200, ""CityX""),
+        (6, 400, ""CityY""),
+        (1, 0, ""Moscow"")
+    ]) == (""CityY"", 1200)
+
+def test_check():
+    check(find_optimal_meeting_place)
+
+test_check()
+","Omitted criterion: If multiple cities yield the same minimal total travel cost, choose the city that is closer to Moscow. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Swift_24,function,McEval-Hard,python,"from typing import List
+
+def find_smallest_word_in_matrix(matrix: List[List[str]]) -> str:
+    """"""
+    Finds the lexicographically smallest word in a given matrix of characters.
+    The matrix consists of lowercase letters and '#'. A word is defined as a sequence
+    of letters either horizontally from left to right or vertically from top to bottom,
+    without crossing '#'. The word must be at least 2 characters long and be bounded by '#'
+    or the edge of the matrix on both ends.
+
+    Example:
+    >>> find_smallest_word_in_matrix([[""a"", ""b"", ""c""], [""#"", ""d"", ""#""], [""e"", ""f"", ""g""]])
+    'abc'
+    """"""
+","from typing import List
+
+def find_smallest_word_in_matrix(matrix: List[List[str]]) -> str:
+    """"""
+    Finds the lexicographically smallest word in a given matrix of characters.
+    The matrix consists of lowercase letters and '#'. A word is defined as a sequence
+    of letters either horizontally from left to right or vertically from top to bottom,
+    without crossing '#'. The word must be at least 2 characters long.
+
+    Example:
+    >>> find_smallest_word_in_matrix([[""a"", ""b"", ""c""], [""#"", ""d"", ""#""], [""e"", ""f"", ""g""]])
+    'abc'
+    """"""
+",and be bounded by '#' or the edge of the matrix on both ends.,A valid word must be bounded on both ends by either a '#' character or the edge of the matrix.,"def check(candidate):
+    assert candidate([[""a"", ""b"", ""c""], [""#"", ""d"", ""#""], [""e"", ""f"", ""g""]]) == ""abc""
+    assert candidate([[""a"", ""#"", ""c""], [""#"", ""d"", ""e""], [""f"", ""g"", ""#""]]) == ""ce""
+    assert candidate([[""#"", ""a"", ""#""], [""#"", ""b"", ""c""], [""#"", ""#"", ""d""]]) == ""ab""
+    assert candidate([[""m"", ""n"", ""o""], [""#"", ""#"", ""#""], [""p"", ""q"", ""r""]]) == ""mno""
+    assert candidate([[""x"", ""y"", ""#""], [""#"", ""z"", ""a""], [""b"", ""c"", ""d""]]) == ""ad""
+
+def test_check():
+    check(find_smallest_word_in_matrix)
+
+test_check()
+",Omitted criterion: A valid word must be bounded on both ends by either a '#' character or the edge of the matrix. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Tcl_13,function,McEval-Hard,python,"from typing import List
+
+def construct_common_elements_array(nums1: List[int], nums2: List[int], nums3: List[int]) -> List[int]:
+    """"""
+    Construct a list of unique elements that appear in at least two out of three lists.
+    The elements are in ascending order.
+    >>> construct_common_elements_array([1, 2, 3], [4, 3, 2], [5, 6, 2])
+    [2, 3]
+    >>> construct_common_elements_array([3, 1], [2, 3], [1])
+    [1, 3]
+    """"""","from typing import List
+
+def construct_common_elements_array(nums1: List[int], nums2: List[int], nums3: List[int]) -> List[int]:
+    """"""
+    Construct a list of unique elements that appear in at least two out of three lists.
+    """"""
+","The elements are in ascending order.
+>>> construct_common_elements_array([1, 2, 3], [4, 3, 2], [5, 6, 2])
+[2, 3]
+>>> construct_common_elements_array([3, 1], [2, 3], [1])
+[1, 3]",The returned list must be in ascending order.,"def check(candidate):
+    assert candidate([1, 2, 3], [4, 3, 2], [5, 6, 2]) == [2, 3], ""Test case 1 Failed""
+    assert candidate([3, 1], [2, 3], [1]) == [1, 3], ""Test case 2 Failed""
+    assert candidate([1, 4, 5], [2, 4, 6], [3, 4, 7]) == [4], ""Test case 3 Failed""
+    assert candidate([10, 20, 30], [30, 40, 50], [50, 60, 70]) == [30, 50], ""Test case 4 Failed""
+    assert candidate([1, 2, 3], [4, 5, 6], [7, 8, 9]) == [], ""Test case 5 Failed""
+    assert candidate([1, 1, 1], [1, 1], [1]) == [1], ""Test case 6 Failed""
+    assert candidate([1, 2, 3, 4], [2, 3, 4, 5], [3, 4, 5, 6]) == [2, 3, 4, 5], ""Test case 7 Failed""
+
+def test_check():
+    check(construct_common_elements_array)
+
+test_check()
+",Omitted criterion: The returned list must be in ascending order. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Groovy_24,function,McEval-Hard,python,"from typing import List
+
+def generate_valid_ip_addresses(s: str) -> List[str]:
+    """"""
+    Generate all possible valid IP addresses by inserting '.' in the given string.
+    Each part of the IP address must be a number between 0 and 255 and cannot have leading zeros.
+    >>> generate_valid_ip_addresses(""25525511135"")
+    ['255.255.11.135', '255.255.111.35']
+    >>> generate_valid_ip_addresses(""0000"")
+    ['0.0.0.0']
+    >>> generate_valid_ip_addresses(""101023"")
+    ['1.0.10.23', '1.0.102.3', '10.1.0.23', '10.10.2.3', '101.0.2.3']
+    """"""
+","from typing import List
+
+def generate_valid_ip_addresses(s: str) -> List[str]:
+    """"""
+    Generate all possible valid IP addresses by inserting '.' in the given string.
+    Each part of the IP address must be a number between 0 and 255.
+    >>> generate_valid_ip_addresses(""25525511135"")
+    ['255.255.11.135', '255.255.111.35']
+    >>> generate_valid_ip_addresses(""101023"")
+    ['1.0.10.23', '1.0.102.3', '10.1.0.23', '10.10.2.3', '101.0.2.3']
+    """"""
+"," and cannot have leading zeros.
+    >>> generate_valid_ip_addresses(""0000"")
+    ['0.0.0.0']
+","Each part of the IP address cannot have leading zeros (e.g., '01', '001' are invalid segments).","def check(candidate):
+    assert set(candidate(""25525511135"")) == set([""255.255.11.135"", ""255.255.111.35""])
+    assert set(candidate(""0000"")) == set([""0.0.0.0""])
+    assert set(candidate(""101023"")) == set([""1.0.10.23"", ""1.0.102.3"", ""10.1.0.23"", ""10.10.2.3"", ""101.0.2.3""])
+    assert set(candidate(""255255255255"")) == set([""255.255.255.255""])
+    assert set(candidate(""1111"")) == set([""1.1.1.1""])
+    assert set(candidate(""010010"")) == set([""0.10.0.10"", ""0.100.1.0""])
+
+def test_check():
+    check(generate_valid_ip_addresses)
+
+test_check()
+","Omitted criterion: Each part of the IP address cannot have leading zeros (e.g., '01', '001' are invalid segments). Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Swift_38,function,McEval-Hard,python,"from datetime import datetime, timedelta
+
+def latest_departure_time(distance: int, speed: int) -> str:
+    """"""
+    Calculates the latest time yyy can leave for school without being late.
+    The school is 'distance' meters away, and yyy walks at a speed of 'speed' meters per minute.
+    Additionally, yyy spends an extra 10 minutes for garbage sorting on the way.
+
+    The school requires arrival by 08:00 AM. This function returns the latest departure time in HH:MM format.
+
+    Examples:
+    >>> latest_departure_time(100, 10)
+    '07:40'
+    """"""
+","from datetime import datetime, timedelta
+
+def latest_departure_time(distance: int, speed: int) -> str:
+    """"""
+    Calculates the latest time yyy can leave for school without being late.
+    The school is 'distance' meters away, and yyy walks at a speed of 'speed' meters per minute.
+    yyy spends an extra 10 minutes for garbage sorting on the way.
+
+    The school requires arrival by 08:00 AM.
+    """"""
+","This function returns the latest departure time in HH:MM format.
+
+Examples:
+>>> latest_departure_time(100, 10)
+'07:40'",The function must return the latest departure time as a string in HH:MM format.,"def check(candidate):
+    assert candidate(100, 10) == ""07:40""
+    assert candidate(50, 25) == ""07:48""
+    assert candidate(120, 60) == ""07:48""
+    assert candidate(80, 20) == ""07:46""
+    assert candidate(200, 40) == ""07:45""
+    assert candidate(90, 30) == ""07:47""
+
+def test_check():
+    check(latest_departure_time)
+
+test_check()
+",Omitted criterion: The function must return the latest departure time as a string in HH:MM format. Test coverage: curated McEval-Hard assertions.,LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Shell_29,function,McEval-Hard,python,"def arrange_cards_for_max_number(cards: str) -> int:
+    """"""
+    This function arranges cards with numbers 0 and 5 to form the largest number divisible by 90.
+    If it's not possible to form such a number, the function returns -1.
+    Input: A string of numbers (only 0s and 5s) representing the cards.
+    Output: The largest number divisible by 90 that can be formed, or -1 if it's not possible.
+    Example Usage:
+    >>> arrange_cards_for_max_number(""5 0 5 0"")
+    0
+    >>> arrange_cards_for_max_number(""5 5 5 5 5 5 5 5 0 5 5"")
+    5555555550
+    >>> arrange_cards_for_max_number(""5 5"")
+    -1
+    """"""
+","def arrange_cards_for_max_number(cards: str) -> int:
+    """"""
+    This function arranges cards with numbers 0 and 5 to form the largest number divisible by 90.
+    Input: A string of numbers (only 0s and 5s) representing the cards.
+    Output: The largest number divisible by 90 that can be formed.
+    Example Usage:
+    >>> arrange_cards_for_max_number(""5 0 5 0"")
+    0
+    >>> arrange_cards_for_max_number(""5 5 5 5 5 5 5 5 0 5 5"")
+    5555555550
+    """"""
+","If it's not possible to form such a number, the function returns -1.
+Output: The largest number divisible by 90 that can be formed, or -1 if it's not possible.
+>>> arrange_cards_for_max_number(""5 5"")
+-1
+","If it is not possible to form a number divisible by 90, return -1.","def check(candidate):
+    assert candidate(""5 0 5 0"") == 0
+    assert candidate(""5 5 5 5 5 5 5 5 0 5 5"") == 5555555550
+    assert candidate(""5 5"") == -1
+    assert candidate(""0 0 0"") == 0
+    assert candidate(""5 5 5 5 5 5 5 5 5 0"") == 5555555550
+
+def test_check():
+    check(arrange_cards_for_max_number)
+
+test_check()
+","Omitted criterion: If it is not possible to form a number divisible by 90, return -1. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_Haskell_30,function,McEval-Hard,python,"from typing import List, Tuple
+
+def find_number_triplets(ratio: Tuple[int, int, int]) -> List[Tuple[int, int, int]]:
+    """"""
+    Finds all possible sets of three 3-digit numbers which are permutations of 1 to 9 and are in the ratio A:B:C.
+    If no such sets exist, returns an empty list.
+
+    For example:
+    >>> find_number_triplets((1, 2, 3))
+    [(192, 384, 576), (219, 438, 657), (273, 546, 819), (327, 654, 981)]
+    >>> find_number_triplets((2, 5, 7))
+    []
+    """"""
+","from typing import List, Tuple
+
+def find_number_triplets(ratio: Tuple[int, int, int]) -> List[Tuple[int, int, int]]:
+    """"""
+    Finds all possible sets of three 3-digit numbers which are permutations of 1 to 9 and are in the ratio A:B:C.
+
+    For example:
+    >>> find_number_triplets((1, 2, 3))
+    [(192, 384, 576), (219, 438, 657), (273, 546, 819), (327, 654, 981)]
+    """"""
+","If no such sets exist, returns an empty list.
+
+    >>> find_number_triplets((2, 5, 7))
+    []","If no such sets exist, the function should return an empty list.","def check(candidate):
+    test_cases = [
+        ((1, 2, 3), [(192, 384, 576), (219, 438, 657), (273, 546, 819), (327, 654, 981)]),
+        ((2, 5, 7), []),
+        ((3, 3, 3), []),
+    ]
+
+    for ratios, expected in test_cases:
+        result = candidate(ratios)
+        assert sorted(result) == sorted(expected), f""Input: {ratios}, Expected: {expected}, Got: {result}""
+
+def test_check():
+    check(find_number_triplets)
+
+test_check()
+","Omitted criterion: If no such sets exist, the function should return an empty list. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)
+mceval_FSharp_32,function,McEval-Hard,python,"def validate_isbn(isbn_input: str) -> str:
+    """"""
+    Validates the given ISBN number. An ISBN is composed of 9 digits, a check digit, and 3 separators in the format x-xxx-xxxxx-x.
+    The check digit is calculated as the sum of the first 9 digits each multiplied by its position index (1 to 9), modulo 11.
+    If the check digit is 10, it is replaced by 'X'. This function checks the provided ISBN and returns 'Right' if valid,
+    or the correct ISBN if the check digit is wrong.
+
+    Example usage:
+    >>> validate_isbn(""0-123-45678-9"")
+    'Right'
+
+    >>> validate_isbn(""0-670-82162-0"")
+    '0-670-82162-4'
+    """"""
+","def validate_isbn(isbn_input: str) -> str:
+    """"""
+    Validates the given ISBN number. An ISBN is composed of 9 digits, a check digit, and 3 separators in the format x-xxx-xxxxx-x.
+    The check digit is calculated as the sum of the first 9 digits each multiplied by its position index (1 to 9), modulo 11.
+    This function checks the provided ISBN and returns 'Right' if valid, or the correct ISBN if the check digit is wrong.
+
+    Example usage:
+    >>> validate_isbn(""0-123-45678-9"")
+    'Right'
+
+    >>> validate_isbn(""0-670-82162-0"")
+    '0-670-82162-4'
+    """"""
+","If the check digit is 10, it is replaced by 'X'. ","If the check digit is 10, it should be represented as 'X' in the ISBN.","def check(candidate):
+    assert candidate(""0-670-82162-4"") == ""Right""
+    assert candidate(""0-123-45678-9"") == ""Right""
+    assert candidate(""0-670-82162-0"") == ""0-670-82162-4""
+    assert candidate(""1-234-56789-5"") == ""1-234-56789-X""
+    assert candidate(""9-876-54321-1"") == ""9-876-54321-0""
+    assert candidate(""5-555-55555-5"") == ""Right""
+
+def test_check():
+    check(validate_isbn)
+
+test_check()
+","Omitted criterion: If the check digit is 10, it should be represented as 'X' in the ISBN. Test coverage: curated McEval-Hard assertions.",LLM (openai/gpt-4.1 via OpenRouter)

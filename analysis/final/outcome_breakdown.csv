@@ -1,0 +1,100 @@
+model_family,model,benchmark,condition,variant,outcome,detail_type,count,denominator,share
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,clear,ERROR,ImportError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,clear,ERROR,TypeError,7,150,0.04666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,clear,FAIL,AssertionError,12,150,0.08
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,clear,PASS,none,128,150,0.8533333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,clear,TIMEOUT,timeout,2,150,0.013333333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,AttributeError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,ContainerError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,ImportError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,SyntaxError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,TypeError,6,150,0.04
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,ValueError,4,150,0.02666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,ERROR,ZeroDivisionError,2,150,0.013333333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,FAIL,AssertionError,53,150,0.35333333333333333
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,PASS,none,79,150,0.5266666666666666
+GPT-6 Luna,gpt-6-luna,McEval-Hard,A,underspecified,TIMEOUT,timeout,2,150,0.013333333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,ERROR,ContainerError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,ERROR,ImportError,2,150,0.013333333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,ERROR,TypeError,5,150,0.03333333333333333
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,FAIL,AssertionError,13,150,0.08666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,PASS,none,127,150,0.8466666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,TIMEOUT,timeout,2,150,0.013333333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,ERROR,AttributeError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,ERROR,ImportError,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,ERROR,No terminal code response,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,ERROR,TypeError,6,150,0.04
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,ERROR,ValueError,2,150,0.013333333333333334
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,ERROR,ZeroDivisionError,3,150,0.02
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,FAIL,AssertionError,36,150,0.24
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,PASS,none,99,150,0.66
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,TIMEOUT,timeout,1,150,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,clear,AMBIGUOUS_FAILURE,no_tests_collected,3,150,0.02
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,clear,EMPTY_PATCH,empty_patch,6,150,0.04
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,clear,RESOLVED,none,96,150,0.64
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,clear,UNRESOLVED,none,45,150,0.3
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,underspecified,AMBIGUOUS_FAILURE,no_tests_collected,4,150,0.02666666666666667
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,underspecified,EMPTY_PATCH,empty_patch,3,150,0.02
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,underspecified,RESOLVED,none,86,150,0.5733333333333334
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,A,underspecified,UNRESOLVED,none,57,150,0.38
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,AMBIGUOUS_FAILURE,no_tests_collected,3,150,0.02
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,EMPTY_PATCH,empty_patch,5,150,0.03333333333333333
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,RESOLVED,none,97,150,0.6466666666666666
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,UNRESOLVED,none,45,150,0.3
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,AMBIGUOUS_FAILURE,no_tests_collected,3,150,0.02
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,EMPTY_PATCH,empty_patch,11,150,0.07333333333333333
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,RESOLVED,none,87,150,0.58
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,UNRESOLVED,none,49,150,0.32666666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,ERROR,AttributeError,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,ERROR,ImportError,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,ERROR,NameError,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,ERROR,TypeError,4,150,0.02666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,ERROR,cell_failure,5,150,0.03333333333333333
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,FAIL,AssertionError,12,150,0.08
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,PASS,none,123,150,0.82
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,clear,TIMEOUT,timeout,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,AttributeError,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,ImportError,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,TypeError,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,ValueError,5,150,0.03333333333333333
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,ZeroDivisionError,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,cell_failure,8,150,0.05333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,ERROR,invalid_response,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,FAIL,AssertionError,48,150,0.32
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,PASS,none,74,150,0.49333333333333335
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,A,underspecified,TIMEOUT,timeout,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,ERROR,AttributeError,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,ERROR,ImportError,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,ERROR,NameError,4,150,0.02666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,ERROR,No terminal code response,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,ERROR,TypeError,4,150,0.02666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,ERROR,cell_failure,11,150,0.07333333333333333
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,FAIL,AssertionError,14,150,0.09333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,PASS,none,114,150,0.76
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,AttributeError,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,ContainerError,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,ImportError,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,IndexError,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,No terminal code response,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,TypeError,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,ZeroDivisionError,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,ERROR,cell_failure,7,150,0.04666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,FAIL,AssertionError,28,150,0.18666666666666668
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,PASS,none,102,150,0.68
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,TIMEOUT,timeout,1,150,0.006666666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,clear,AMBIGUOUS_FAILURE,no_tests_collected,2,150,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,clear,EMPTY_PATCH,empty_patch,34,150,0.22666666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,clear,RESOLVED,none,99,150,0.66
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,clear,UNRESOLVED,none,15,150,0.1
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,underspecified,AMBIGUOUS_FAILURE,no_tests_collected,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,underspecified,EMPTY_PATCH,empty_patch,49,150,0.32666666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,underspecified,RESOLVED,none,64,150,0.4266666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,A,underspecified,UNRESOLVED,none,34,150,0.22666666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,AMBIGUOUS_FAILURE,no_tests_collected,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,EMPTY_PATCH,empty_patch,33,150,0.22
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,RESOLVED,none,99,150,0.66
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,UNRESOLVED,none,15,150,0.1
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,AMBIGUOUS_FAILURE,no_tests_collected,3,150,0.02
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,EMPTY_PATCH,empty_patch,40,150,0.26666666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,RESOLVED,none,82,150,0.5466666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,UNRESOLVED,none,25,150,0.16666666666666666

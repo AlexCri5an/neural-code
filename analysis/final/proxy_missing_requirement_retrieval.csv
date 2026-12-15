@@ -1,0 +1,17 @@
+model_family,model,benchmark,condition,subset,question_turns,answers_with_retrieval_judgement,missing_proxy_answers,retrieval_true_count,metric,numerator,denominator,estimate
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,all_underspecified_question_turns,104,103,1,48,retrieval_yield_per_question_turn,48.0,104.0,0.46153846153846156
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,all_underspecified_question_turns,104,103,1,48,retrieval_rate_given_proxy_answer,48.0,103.0,0.46601941747572817
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,useful_underspecified_question_turns,59,58,1,48,retrieval_yield_per_question_turn,48.0,59.0,0.8135593220338984
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,useful_underspecified_question_turns,59,58,1,48,retrieval_rate_given_proxy_answer,48.0,58.0,0.8275862068965517
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,all_underspecified_question_turns,126,126,0,90,retrieval_yield_per_question_turn,90.0,126.0,0.7142857142857143
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,all_underspecified_question_turns,126,126,0,90,retrieval_rate_given_proxy_answer,90.0,126.0,0.7142857142857143
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,useful_underspecified_question_turns,112,112,0,88,retrieval_yield_per_question_turn,88.0,112.0,0.7857142857142857
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,useful_underspecified_question_turns,112,112,0,88,retrieval_rate_given_proxy_answer,88.0,112.0,0.7857142857142857
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,all_underspecified_question_turns,91,89,2,53,retrieval_yield_per_question_turn,53.0,91.0,0.5824175824175825
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,all_underspecified_question_turns,91,89,2,53,retrieval_rate_given_proxy_answer,53.0,89.0,0.5955056179775281
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,useful_underspecified_question_turns,62,60,2,50,retrieval_yield_per_question_turn,50.0,62.0,0.8064516129032258
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,useful_underspecified_question_turns,62,60,2,50,retrieval_rate_given_proxy_answer,50.0,60.0,0.8333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,all_underspecified_question_turns,75,75,0,52,retrieval_yield_per_question_turn,52.0,75.0,0.6933333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,all_underspecified_question_turns,75,75,0,52,retrieval_rate_given_proxy_answer,52.0,75.0,0.6933333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,useful_underspecified_question_turns,69,69,0,52,retrieval_yield_per_question_turn,52.0,69.0,0.7536231884057971
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,useful_underspecified_question_turns,69,69,0,52,retrieval_rate_given_proxy_answer,52.0,69.0,0.7536231884057971

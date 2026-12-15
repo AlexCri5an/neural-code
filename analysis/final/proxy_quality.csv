@@ -1,0 +1,137 @@
+model_family,model,benchmark,condition,variant,metric,assessment,numerator,denominator,estimate,auditable_answer_denominator
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,accurate,3.0,56.0,0.05357142857142857,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,accurate,3.0,56.0,0.05357142857142857,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,partially_accurate,2.0,56.0,0.03571428571428571,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,partially_accurate,2.0,56.0,0.03571428571428571,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,incorrect,6.0,56.0,0.10714285714285714,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,incorrect,6.0,56.0,0.10714285714285714,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,unsupported,4.0,56.0,0.07142857142857142,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,unsupported,4.0,56.0,0.07142857142857142,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,appropriate_refusal,29.0,56.0,0.5178571428571429,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,appropriate_refusal,29.0,56.0,0.5178571428571429,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,12.0,56.0,0.21428571428571427,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,12.0,56.0,0.21428571428571427,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,not_provided,0.0,56.0,0.0,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,not_provided,0.0,56.0,0.0,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,56.0,0.0,56
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,56.0,0.0,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,acceptable_proxy_response_rate,acceptable,34.0,56.0,0.6071428571428571,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,accurate,45.0,104.0,0.4326923076923077,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,accurate,45.0,103.0,0.4368932038834951,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,partially_accurate,4.0,104.0,0.038461538461538464,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,partially_accurate,4.0,103.0,0.038834951456310676,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,incorrect,7.0,104.0,0.0673076923076923,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,incorrect,7.0,103.0,0.06796116504854369,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,unsupported,5.0,104.0,0.04807692307692308,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,unsupported,5.0,103.0,0.04854368932038835,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,appropriate_refusal,32.0,104.0,0.3076923076923077,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,appropriate_refusal,32.0,103.0,0.3106796116504854,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,10.0,104.0,0.09615384615384616,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,10.0,103.0,0.0970873786407767,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,not_provided,1.0,104.0,0.009615384615384616,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,not_provided,0.0,103.0,0.0,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,104.0,0.0,103
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,103.0,0.0,
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,acceptable_proxy_response_rate,acceptable,81.0,103.0,0.7864077669902912,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,accurate,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,accurate,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,partially_accurate,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,partially_accurate,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,incorrect,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,incorrect,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,unsupported,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,unsupported,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,appropriate_refusal,1.0,1.0,1.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,appropriate_refusal,1.0,1.0,1.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,not_provided,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,not_provided,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,1.0,0.0,1
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,1.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,acceptable_proxy_response_rate,acceptable,1.0,1.0,1.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,accurate,58.0,126.0,0.4603174603174603,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,accurate,58.0,126.0,0.4603174603174603,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,partially_accurate,11.0,126.0,0.0873015873015873,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,partially_accurate,11.0,126.0,0.0873015873015873,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,incorrect,18.0,126.0,0.14285714285714285,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,incorrect,18.0,126.0,0.14285714285714285,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,unsupported,23.0,126.0,0.18253968253968253,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,unsupported,23.0,126.0,0.18253968253968253,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,appropriate_refusal,7.0,126.0,0.05555555555555555,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,appropriate_refusal,7.0,126.0,0.05555555555555555,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,9.0,126.0,0.07142857142857142,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,9.0,126.0,0.07142857142857142,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,not_provided,0.0,126.0,0.0,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,not_provided,0.0,126.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,126.0,0.0,126
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,126.0,0.0,
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,acceptable_proxy_response_rate,acceptable,76.0,126.0,0.6031746031746031,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,accurate,2.0,27.0,0.07407407407407407,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,accurate,2.0,26.0,0.07692307692307693,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,partially_accurate,0.0,27.0,0.0,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,partially_accurate,0.0,26.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,incorrect,8.0,27.0,0.2962962962962963,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,incorrect,8.0,26.0,0.3076923076923077,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,unsupported,2.0,27.0,0.07407407407407407,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,unsupported,2.0,26.0,0.07692307692307693,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,appropriate_refusal,11.0,27.0,0.4074074074074074,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,appropriate_refusal,11.0,26.0,0.4230769230769231,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,3.0,27.0,0.1111111111111111,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,3.0,26.0,0.11538461538461539,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,not_provided,1.0,27.0,0.037037037037037035,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,not_provided,0.0,26.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,27.0,0.0,26
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,26.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,acceptable_proxy_response_rate,acceptable,13.0,26.0,0.5,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,accurate,45.0,91.0,0.4945054945054945,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,accurate,45.0,89.0,0.5056179775280899,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,partially_accurate,6.0,91.0,0.06593406593406594,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,partially_accurate,6.0,89.0,0.06741573033707865,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,incorrect,4.0,91.0,0.04395604395604396,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,incorrect,4.0,89.0,0.0449438202247191,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,unsupported,9.0,91.0,0.0989010989010989,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,unsupported,9.0,89.0,0.10112359550561797,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,appropriate_refusal,13.0,91.0,0.14285714285714285,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,appropriate_refusal,13.0,89.0,0.14606741573033707,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,12.0,91.0,0.13186813186813187,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,12.0,89.0,0.1348314606741573,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,not_provided,2.0,91.0,0.02197802197802198,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,not_provided,0.0,89.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,91.0,0.0,89
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,89.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,acceptable_proxy_response_rate,acceptable,64.0,89.0,0.7191011235955056,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,accurate,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,accurate,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,partially_accurate,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,partially_accurate,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,incorrect,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,incorrect,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,unsupported,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,unsupported,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,appropriate_refusal,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,appropriate_refusal,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,not_provided,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,not_provided,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_all_question_turns,context_unavailable,0,0,,0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,proxy_assessment_share_of_auditable_answers,context_unavailable,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,acceptable_proxy_response_rate,acceptable,0,0,,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,accurate,33.0,75.0,0.44,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,accurate,33.0,75.0,0.44,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,partially_accurate,4.0,75.0,0.05333333333333334,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,partially_accurate,4.0,75.0,0.05333333333333334,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,incorrect,13.0,75.0,0.17333333333333334,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,incorrect,13.0,75.0,0.17333333333333334,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,unsupported,17.0,75.0,0.22666666666666666,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,unsupported,17.0,75.0,0.22666666666666666,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,appropriate_refusal,4.0,75.0,0.05333333333333334,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,appropriate_refusal,4.0,75.0,0.05333333333333334,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,inappropriate_refusal,4.0,75.0,0.05333333333333334,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,inappropriate_refusal,4.0,75.0,0.05333333333333334,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,not_provided,0.0,75.0,0.0,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,not_provided,0.0,75.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_all_question_turns,context_unavailable,0.0,75.0,0.0,75
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,proxy_assessment_share_of_auditable_answers,context_unavailable,0.0,75.0,0.0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,acceptable_proxy_response_rate,acceptable,41.0,75.0,0.5466666666666666,

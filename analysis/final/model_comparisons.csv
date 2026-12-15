@@ -1,0 +1,17 @@
+benchmark,condition,variant,metric,model_1,model_2,task_count,difference_model_1_minus_model_2,p_value,p_method,holm_adjusted_p_value
+McEval-Hard,A,clear,success_rate,GPT-6 Luna,Inkling-2 Mini,50,0.03333333333333334,0.5228238588070596,two-sided task-level paired sign-flip permutation,1.0
+McEval-Hard,A,underspecified,success_rate,GPT-6 Luna,Inkling-2 Mini,50,0.03333333333333333,0.5901704914754262,two-sided task-level paired sign-flip permutation,1.0
+McEval-Hard,B,clear,success_rate,GPT-6 Luna,Inkling-2 Mini,50,0.08666666666666668,0.09909504524773761,two-sided task-level paired sign-flip permutation,1.0
+McEval-Hard,B,underspecified,success_rate,GPT-6 Luna,Inkling-2 Mini,50,-0.019999999999999997,0.7637618119094045,two-sided task-level paired sign-flip permutation,1.0
+SWE-bench Verified,A,clear,success_rate,GPT-6 Luna,Inkling-2 Mini,50,-0.020000000000000004,0.7808109594520274,two-sided task-level paired sign-flip permutation,1.0
+SWE-bench Verified,A,underspecified,success_rate,GPT-6 Luna,Inkling-2 Mini,50,0.14666666666666667,0.008349582520873956,two-sided task-level paired sign-flip permutation,0.111994400279986
+SWE-bench Verified,B,clear,success_rate,GPT-6 Luna,Inkling-2 Mini,50,-0.013333333333333334,0.8835558222088895,two-sided task-level paired sign-flip permutation,1.0
+SWE-bench Verified,B,underspecified,success_rate,GPT-6 Luna,Inkling-2 Mini,50,0.03333333333333333,0.5261736913154342,two-sided task-level paired sign-flip permutation,1.0
+McEval-Hard,,clear,question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.16,0.007999600019999,two-sided task-level paired sign-flip permutation,0.111994400279986
+McEval-Hard,,underspecified,question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.10000000000000002,0.05879706014699265,two-sided task-level paired sign-flip permutation,0.7055647217639118
+SWE-bench Verified,,clear,question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.006666666666666666,1.0,two-sided task-level paired sign-flip permutation,1.0
+SWE-bench Verified,,underspecified,question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.38,4.999750012499375e-05,two-sided task-level paired sign-flip permutation,0.0007999600019999
+McEval-Hard,,clear,useful_question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.0,1.0,two-sided task-level paired sign-flip permutation,1.0
+McEval-Hard,,underspecified,useful_question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,-0.019999999999999997,0.7639118044097795,two-sided task-level paired sign-flip permutation,1.0
+SWE-bench Verified,,clear,useful_question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.0,1.0,two-sided task-level paired sign-flip permutation,1.0
+SWE-bench Verified,,underspecified,useful_question_cell_rate,GPT-6 Luna,Inkling-2 Mini,50,0.31333333333333335,4.999750012499375e-05,two-sided task-level paired sign-flip permutation,0.0007999600019999

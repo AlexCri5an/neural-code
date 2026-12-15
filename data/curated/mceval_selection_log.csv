@@ -1,0 +1,241 @@
+index,task_id,source_benchmark,selection_notes,deleted_text,ground_truth_answer,curator
+1,mceval_Racket_37,McEval-Hard,Omitted criterion: The function returns -1 if the word is not found. Test coverage: curated McEval-Hard assertions.,"If the word is not found, the function returns -1.",The function returns -1 if the word is not found.,LLM (openai/gpt-4.1 via OpenRouter)
+2,mceval_Visual_Basic_9,McEval-Hard,"Omitted criterion: If no such element exists, the answer is -1. Test coverage: curated McEval-Hard assertions.","If no such element exists, the answer is -1.
+
+    Examples:
+    >>> next_greater_element([4,1,2], [1,3,4,2])
+    [-1, 3, -1]
+    >>> next_greater_element([2,4], [1,2,3,4])
+    [3, -1]","If no such element exists, the answer is -1.",LLM (openai/gpt-4.1 via OpenRouter)
+3,mceval_Fortran_40,McEval-Hard,"Omitted criterion: If the operator is invalid or division by zero occurs, it returns 'Error'. Test coverage: curated McEval-Hard assertions.","If the operator is invalid or division by zero occurs, it returns ""Error"".
+    >>> calculate(""10/0"")
+    'Error'
+    >>> calculate(""10a3"")
+    'Error'","If the operator is invalid or division by zero occurs, it returns 'Error'.",LLM (openai/gpt-4.1 via OpenRouter)
+4,mceval_CSharp_22,McEval-Hard,"Omitted criterion: The function should return 'A' if player A wins, 'B' if player B wins, or 'draw' if the rounds are tied. Test coverage: curated McEval-Hard assertions.","    Examples:
+    >>> determine_winner(10, [0, 2, 5], [0, 5, 0, 2])
+    ""A""
+
+    >>> determine_winner(6, [2, 5, 0], [5, 0, 2])
+    ""A""
+
+    >>> determine_winner(7, [5, 5, 2], [5, 5, 2])
+    ""draw""
+","The function should return 'A' if player A wins, 'B' if player B wins, or 'draw' if the rounds are tied.",LLM (openai/gpt-4.1 via OpenRouter)
+5,mceval_Common_Lisp_27,McEval-Hard,"Omitted criterion: If Jinjin runs out of money in any month, the function returns -X, where X is the first month (1 to 12) she runs out of money. Test coverage: curated McEval-Hard assertions.","Otherwise, returns -X, where X is the first month Jinjin runs out of money.
+    Example:
+    >>> calculate_year_end_amount([290, 230, 280, 200, 300, 170, 340, 50, 90, 80, 200, 60])
+    -7
+","If Jinjin runs out of money in any month, the function returns -X, where X is the first month she runs out of money.",LLM (openai/gpt-4.1 via OpenRouter)
+6,mceval_Dart_28,McEval-Hard,"Omitted criterion: If decryption stops due to situations 2 or 3, returns 'Failed'. Test coverage: curated McEval-Hard assertions.","        If decryption stops due to situations 2 or 3, returns 'Failed';","If decryption stops due to situations 2 or 3, returns 'Failed'.",LLM (openai/gpt-4.1 via OpenRouter)
+7,mceval_FSharp_6,McEval-Hard,"Omitted criterion: If no lucky numbers exist in the matrix, the function returns an empty list []. Test coverage: curated McEval-Hard assertions.","    >>> find_lucky_numbers([[11, 17, 4, 3], [9, 5, 8, 7], [15, 2, 16, 12]]) == [], ""Test Case 5 failed""",The function should return an empty list if there are no lucky numbers found.,LLM (openai/gpt-4.1 via OpenRouter)
+8,mceval_Java_10,McEval-Hard,Omitted criterion: The function must return 'can be travelled' if travel is possible and 'cannot be travelled' if travel is not possible. Test coverage: curated McEval-Hard assertions.,"    Output:
+    - If travel is possible, return ""can be travelled""
+    - If travel is not possible, return ""cannot be travelled""",The function must return 'can be travelled' if travel is possible and 'cannot be travelled' if travel is not possible.,LLM (openai/gpt-4.1 via OpenRouter)
+9,mceval_Julia_24,McEval-Hard,"Omitted criterion: If neither is possible, it returns 'Corrupt'. Test coverage: curated McEval-Hard assertions.","If neither is possible, it returns ""Corrupt"".
+
+    Examples
+    --------
+    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    'OK'
+    >>> check_matrix_parity([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    (1, 2)
+    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])
+    'OK'","If neither is possible, it returns 'Corrupt'.",LLM (openai/gpt-4.1 via OpenRouter)
+10,mceval_PHP_8,McEval-Hard,"Omitted criterion: If both cards have the same rank, the result is a draw. Test coverage: curated McEval-Hard assertions.","- If both cards have the same rank, the result is a draw.","If both cards have the same rank, the result is a draw.",LLM (openai/gpt-4.1 via OpenRouter)
+11,mceval_Python_22,McEval-Hard,"Omitted criterion: The function returns ""Failed"" if a contradiction is found during mapping construction or not all 26 uppercase letters (A-Z) are represented in the mapping. Test coverage: curated McEval-Hard assertions.","If a contradiction is found during mapping construction, or not all letters are represented in the mapping, the function returns ""Failed"".
+        >>> decode(""AA"", ""AB"", ""EOWIE"")
+        'Failed'
+        assert candidate(""QWERTYUIOPLKJHGFDSAZXCVBN"", ""ABCDEFGHIJKLMNOPQRSTUVWXY"", ""DSLIEWO"") == ""Failed"", ""Test case 2 failed""
+        assert candidate(""ABCDEFGHIJKLM"", ""NOPQRSTUVWXYZ"", ""UVWXYZ"") == ""Failed"", ""Test case 4 failed""
+        assert candidate("""", """", """") == ""Failed"", ""Test case 5 failed""",The function returns 'Failed' if a contradiction is found during mapping construction or not all letters are represented in the mapping.,LLM (openai/gpt-4.1 via OpenRouter)
+12,mceval_Shell_38,McEval-Hard,"Omitted criterion: If the current permutation is the first one in lexicographical order, it returns 'ERROR'. Test coverage: curated McEval-Hard assertions.","If the current permutation is the first one in lexicographical order, it returns 'ERROR'.
+
+    Example usage:
+    >>> previous_permutation(3, ""1 2 3"")
+    'ERROR' # as '1 2 3' is the first permutation.","If the current permutation is the first one in lexicographical order, it returns 'ERROR'.",LLM (openai/gpt-4.1 via OpenRouter)
+13,mceval_Visual_Basic_35,McEval-Hard,Omitted criterion: Single numbers should be represented in a specific format. Test coverage: curated McEval-Hard assertions.,"If the sequence consists of a single number, the interval is represented by that number alone.
+    Examples:
+    >>> find_intervals([1, 2, 3])
+    ['1->3']",Single numbers should be represented in a specific format.,LLM (openai/gpt-4.1 via OpenRouter)
+14,mceval_C_42,McEval-Hard,Omitted criterion: The answer should be returned modulo 10^9+7. Test coverage: curated McEval-Hard assertions.,"The answer should be modulo 10^9+7.
+
+    For example:
+        >>> expected_cuts(3, 3, 4)
+        3
+    ",The answer should be returned modulo 10^9+7.,LLM (openai/gpt-4.1 via OpenRouter)
+15,mceval_C_43,McEval-Hard,Omitted criterion: The result should be modulo 998244353. Test coverage: curated McEval-Hard assertions.,The result should be modulo 998244353.,The result should be modulo 998244353.,LLM (openai/gpt-4.1 via OpenRouter)
+16,mceval_Dart_42,McEval-Hard,"Omitted criterion: If two students share the same birthday, the one whose information was entered later should be output first. Test coverage: curated McEval-Hard assertions."," (If two students share the same birthday, the one whose information was entered later should be output first.)
+    
+    Examples
+    --------
+    >>> sort_students_by_birthday([['Yangchu', '1992', '4', '23'], ['Qiujingya', '1993', '10', '13'], ['Luowen', '1991', '8', '1']])
+    ['Luowen', 'Yangchu', 'Qiujingya']","If two students share the same birthday, the one whose information was entered later should be output first.",LLM (openai/gpt-4.1 via OpenRouter)
+17,mceval_PHP_37,McEval-Hard,Omitted criterion: The function must return the permutations in lexicographical order. Test coverage: curated McEval-Hard assertions.,"    Returns:
+        A list containing all permutations of the input string, sorted in lexicographical order.
+
+    Example:
+        >>> generate_permutations(""abc"")
+        ['abc', 'acb', 'bac', 'bca', 'cab', 'cba']",The function must return the permutations in lexicographical order.,LLM (openai/gpt-4.1 via OpenRouter)
+18,mceval_PHP_39,McEval-Hard,Omitted criterion: The function returns all expressions in lexicographical (dictionary) order. Test coverage: curated McEval-Hard assertions.,"    This function returns all these expressions in lexicographical (dictionary) order.
+    Below is output when n = 7:
+        7=1+1+1+1+1+1+1
+        7=1+1+1+1+1+2
+        7=1+1+1+1+3
+        7=1+1+1+2+2
+        7=1+1+1+4
+        7=1+1+2+3
+        7=1+5
+        7=1+2+2+2
+        7=1+2+4
+        7=1+3+3
+        7=1+6
+        7=2+2+3
+        7=2+5
+        7=3+4
+",The function returns all expressions in lexicographical (dictionary) order.,LLM (openai/gpt-4.1 via OpenRouter)
+19,mceval_PowerShell_23,McEval-Hard,Omitted criterion: The function should return the smallest sum that appears most frequently among all possible sums. Test coverage: curated McEval-Hard assertions.,"    Example:
+    >>> get_most_frequent_dice_sum(3, 2, 3)
+    5
+    >>> get_most_frequent_dice_sum(4, 3, 6)
+    8
+",The function should return the smallest sum that appears most frequently among all possible sums.,LLM (openai/gpt-4.1 via OpenRouter)
+20,mceval_Rust_13,McEval-Hard,Omitted criterion: The function should return an empty string when the input is an empty string. Test coverage: curated McEval-Hard assertions.,"    >>> max_lexicographic_string(""102"")
+    'JB'
+",The function should return an empty string when the input is an empty string.,LLM (openai/gpt-4.1 via OpenRouter)
+21,mceval_CoffeeScript_36,McEval-Hard,"Omitted criterion: The function should return True if the string can be divided into three non-empty palindrome substrings, and False otherwise. Test coverage: curated McEval-Hard assertions.","    Examples:
+        >>> is_divisible_into_three_palindromes(""abcbdd"")
+        True
+
+        >>> is_divisible_into_three_palindromes(""bcbddxy"")
+        False
+
+        >>> is_divisible_into_three_palindromes(""abcba"")
+        False
+
+        >>> is_divisible_into_three_palindromes(""aaa"")
+        True
+
+        >>> is_divisible_into_three_palindromes(""abcde"")
+        False
+","The function should return True if the string can be divided into three non-empty palindrome substrings, and False otherwise.",LLM (openai/gpt-4.1 via OpenRouter)
+22,mceval_Dart_38,McEval-Hard,"Omitted criterion: If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed. Test coverage: curated McEval-Hard assertions.","    (5) If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed, for example: `d-e` should be output as `de`, `3-4` should be output as `34`. If the character to the right of the dash is less than or equal to the character on the left according to the ASCII code sequence, the dash in the middle should be retained during output, for example: `d-d` should be output as `d-d`, `3-1` should be output as `3-1`.
+","If the character to the right of the dash is exactly the successor of the character on the left, only the dash in the middle is removed.",LLM (openai/gpt-4.1 via OpenRouter)
+23,mceval_Elixir_18,McEval-Hard,"Omitted criterion: The function returns 'y' if the fish will be in danger, 'n' otherwise. Test coverage: curated McEval-Hard assertions.","Returns 'y' if the fish will be in danger, 'n' otherwise.
+","The function returns 'y' if the fish will be in danger, 'n' otherwise.",LLM (openai/gpt-4.1 via OpenRouter)
+24,mceval_Kotlin_34,McEval-Hard,"Omitted criterion: The function should return ""2020-02-29"" for leap years when given ""2020-02-28"", and increment properly on year boundaries. Test coverage: curated McEval-Hard assertions.","    >>> get_next_day_date(""2020-02-28"")
+    '2020-02-29' # For a leap year
+    >>> get_next_day_date(""2020-12-31"")
+    '2021-01-01' # For end of the year
+    assert candidate(""2020-02-28"") == ""2020-02-29""  # Leap year case
+    assert candidate(""2020-12-31"") == ""2021-01-01""  # End of the year case
+","The function should return the correct date for leap years, specifically returning '2020-02-29' for the input '2020-02-28'.",LLM (openai/gpt-4.1 via OpenRouter)
+25,mceval_Swift_25,McEval-Hard,Omitted criterion: The original sequence of four numbers was in arithmetic progression. Test coverage: curated McEval-Hard assertions.,"The original sequence of four numbers was in arithmetic progression.
+    1 # the function returns 1 or 9, since the sequence could have been [1, 3, 5, 7] or [3, 5, 7, 9].
+    26 # the function returns 26 or 2, since the sequence could have been [2, 8, 14, 20] or [8, 14, 20, 26].",The original sequence of four numbers was in arithmetic progression.,LLM (openai/gpt-4.1 via OpenRouter)
+26,mceval_Emacs_Lisp_15,McEval-Hard,Omitted criterion: The function should return -1 if no dominant element exists. Test coverage: curated McEval-Hard assertions.,"    Returns:
+        The index of the dominant element if it exists, -1 otherwise.
+    
+    Example:
+        >>> dominant_index([3, 6, 1, 0])
+        1  # 6 is the largest element and is twice as large as the other elements
+    ",The function should return -1 if no dominant element exists.,LLM (openai/gpt-4.1 via OpenRouter)
+27,mceval_Tcl_21,McEval-Hard,"Omitted criterion: The function should return the earliest year with the highest population, even if there are ties. Test coverage: curated McEval-Hard assertions.","    >>> find_max_population_year([[1900, 1950], [1940, 2000], [1950, 2000]])
+    1940
+    >>> find_max_population_year([[2000, 2010], [1975, 2005], [1975, 2003]])
+    2000
+","The function should return the earliest year with the highest population, even if there are ties.",LLM (openai/gpt-4.1 via OpenRouter)
+28,mceval_Dart_51,McEval-Hard,Omitted criterion: The lengths of the smaller pieces cannot exceed 50 units. Test coverage: curated McEval-Hard assertions.,which he cut into smaller pieces such that no piece was longer than 50 units.,The lengths of the smaller pieces cannot exceed 50 units.,LLM (openai/gpt-4.1 via OpenRouter)
+29,mceval_Groovy_16,McEval-Hard,Omitted criterion: The function should return an empty list for invalid input like a single closing parenthesis. Test coverage: curated McEval-Hard assertions.,"    >>> remove_invalid_parentheses("")"")
+    ['']",The function should return an empty list for invalid input like a single closing parenthesis.,LLM (openai/gpt-4.1 via OpenRouter)
+30,mceval_Shell_21,McEval-Hard,Omitted criterion: The function returns -1 if 'needle' is not found in 'haystack'. Test coverage: curated McEval-Hard assertions.,"If 'needle' is not a part of 'haystack', it returns -1.
+    >>> find_substring_index(""abcd"", ""e"")
+    -1",The function returns -1 if 'needle' is not found in 'haystack'.,LLM (openai/gpt-4.1 via OpenRouter)
+31,mceval_Elixir_37,McEval-Hard,Omitted criterion: The function returns -1 if the target is not found in the list. Test coverage: curated McEval-Hard assertions.,"otherwise returns -1.
+    >>> binary_search([1, 3, 5, 7, 9], 8)
+    -1
+    >>> binary_search([], 1)
+    -1
+",The function returns -1 if the target is not found in the list.,LLM (openai/gpt-4.1 via OpenRouter)
+32,mceval_Erlang_10,McEval-Hard,"Omitted criterion: If there are no numbers in the string, it returns an empty list. Test coverage: curated McEval-Hard assertions.","If there are no numbers in the string, it returns an empty list.
+
+    Example:
+    >>> extract_numbers(""no numbers"")
+    []","If there are no numbers in the string, it returns an empty list.",LLM (openai/gpt-4.1 via OpenRouter)
+33,mceval_Java_45,McEval-Hard,Omitted criterion: The function should return -1 if no rearrangement results in a number greater than n. Test coverage: curated McEval-Hard assertions.,or -1 if not possible.,The function should return -1 if no rearrangement results in a number greater than n.,LLM (openai/gpt-4.1 via OpenRouter)
+34,mceval_Shell_14,McEval-Hard,"Omitted criterion: The function returns [-1, -1] if the target is not found in the list. Test coverage: curated McEval-Hard assertions.","Returns the start and end positions of the target, or [-1, -1] if not found.
+    >>> find_target_positions(""5 7 7 8 8 10"", 8)
+    [3, 4]
+    >>> find_target_positions(""5 7 7 8 8 10"", 6)
+    [-1, -1]","The function returns [-1, -1] if the target is not found in the list.",LLM (openai/gpt-4.1 via OpenRouter)
+35,mceval_C_41,McEval-Hard,"Omitted criterion: The result should be calculated modulo 1,000,000,007 (10^9 + 7). Test coverage: curated McEval-Hard assertions.","The result should be calculated modulo 1,000,000,007 (10^9 + 7).
+","The result should be calculated modulo 1,000,000,007 (10^9 + 7).",LLM (openai/gpt-4.1 via OpenRouter)
+36,mceval_C_15,McEval-Hard,Omitted criterion: The result should be returned modulo 1000003. Test coverage: curated McEval-Hard assertions., Result is modulo 1000003.,The result should be returned modulo 1000003.,LLM (openai/gpt-4.1 via OpenRouter)
+37,mceval_Racket_38,McEval-Hard,Omitted criterion: The result must be returned modulo 10007. Test coverage: curated McEval-Hard assertions.,"The result is given modulo 10007.
+
+Examples:
+>>> count_card_distributions(5, 2, [3, 1])
+20
+>>> count_card_distributions(20, 19, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+8707",The result must be returned modulo 10007.,LLM (openai/gpt-4.1 via OpenRouter)
+38,mceval_Emacs_Lisp_23,McEval-Hard,"Omitted criterion: For each even number, return the pair of primes that sum to it with the smallest possible first number. Test coverage: curated McEval-Hard assertions.","For each even number, the function finds the pair of prime numbers that add up to it, preferring the pair with the smallest first number.
+
+Example Usage:
+>>> goldbach_conjecture(10)
+[(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]
+","For each even number, return the pair of primes that sum to it with the smallest possible first number.",LLM (openai/gpt-4.1 via OpenRouter)
+39,mceval_Julia_35,McEval-Hard,"Omitted criterion: If the word is not a Lucky Word, the first element of the returned tuple must be 'No Answer' and the second element must be 0. Test coverage: curated McEval-Hard assertions.","            - If the word is a Lucky Word, the first element is ""Lucky Word"", otherwise ""No Answer"".
+
+    Examples:
+        >>> is_lucky_word(""error"")
+        ('Lucky Word', 2)
+
+        >>> is_lucky_word(""olympic"")
+        ('No Answer', 0)
+
+        >>> is_lucky_word(""programming"")
+        ('No Answer', 0)
+","If the word is not a Lucky Word, the first element of the returned tuple must be 'No Answer' and the second element must be 0.",LLM (openai/gpt-4.1 via OpenRouter)
+40,mceval_Pascal_3,McEval-Hard,"Omitted criterion: If x is not in the range 0 <= x < 30, return the string 'Not define'. Test coverage: curated McEval-Hard assertions.","or a notice that the input is not in the defined domain (""Not define"").
+
+>>> calculate_function_value(40)
+'Not define'
+","If x is not in the range 0 <= x < 30, return the string 'Not define'.",LLM (openai/gpt-4.1 via OpenRouter)
+41,mceval_Visual_Basic_10,McEval-Hard,"Omitted criterion: If no words can be typed using letters from the same row, the function should return an empty list. Test coverage: curated McEval-Hard assertions.",">>> find_words_same_row([""omk""])
+    []","If no words can be typed using letters from the same row, the function should return an empty list.",LLM (openai/gpt-4.1 via OpenRouter)
+42,mceval_CSharp_45,McEval-Hard,"Omitted criterion: If multiple solutions exist with the same maximum product, return the lexicographically smallest sequence. Test coverage: curated McEval-Hard assertions."," If multiple solutions exist, 
+    returns the one with the lexicographically smallest sequence.
+    >>> max_product_partition(6, 3)
+    [2, 2, 2]
+","If multiple solutions exist with the same maximum product, return the lexicographically smallest sequence.",LLM (openai/gpt-4.1 via OpenRouter)
+43,mceval_Racket_35,McEval-Hard,"Omitted criterion: If multiple cities yield the same minimal total travel cost, choose the city that is closer to Moscow. Test coverage: curated McEval-Hard assertions."," If costs are equal, the city closer to Moscow is preferred.
+
+Examples:
+>>> find_optimal_meeting_place([(5, 300, ""CityA""), (3, 100, ""CityB""), (2, 0, ""Moscow"")])
+('CityB', 1200)
+","If multiple cities yield the same minimal total travel cost, choose the city that is closer to Moscow.",LLM (openai/gpt-4.1 via OpenRouter)
+44,mceval_Swift_24,McEval-Hard,Omitted criterion: A valid word must be bounded on both ends by either a '#' character or the edge of the matrix. Test coverage: curated McEval-Hard assertions.,and be bounded by '#' or the edge of the matrix on both ends.,A valid word must be bounded on both ends by either a '#' character or the edge of the matrix.,LLM (openai/gpt-4.1 via OpenRouter)
+45,mceval_Tcl_13,McEval-Hard,Omitted criterion: The returned list must be in ascending order. Test coverage: curated McEval-Hard assertions.,"The elements are in ascending order.
+>>> construct_common_elements_array([1, 2, 3], [4, 3, 2], [5, 6, 2])
+[2, 3]
+>>> construct_common_elements_array([3, 1], [2, 3], [1])
+[1, 3]",The returned list must be in ascending order.,LLM (openai/gpt-4.1 via OpenRouter)
+46,mceval_Groovy_24,McEval-Hard,"Omitted criterion: Each part of the IP address cannot have leading zeros (e.g., '01', '001' are invalid segments). Test coverage: curated McEval-Hard assertions."," and cannot have leading zeros.
+    >>> generate_valid_ip_addresses(""0000"")
+    ['0.0.0.0']
+","Each part of the IP address cannot have leading zeros (e.g., '01', '001' are invalid segments).",LLM (openai/gpt-4.1 via OpenRouter)
+47,mceval_Swift_38,McEval-Hard,Omitted criterion: The function must return the latest departure time as a string in HH:MM format. Test coverage: curated McEval-Hard assertions.,"This function returns the latest departure time in HH:MM format.
+
+Examples:
+>>> latest_departure_time(100, 10)
+'07:40'",The function must return the latest departure time as a string in HH:MM format.,LLM (openai/gpt-4.1 via OpenRouter)
+48,mceval_Shell_29,McEval-Hard,"Omitted criterion: If it is not possible to form a number divisible by 90, return -1. Test coverage: curated McEval-Hard assertions.","If it's not possible to form such a number, the function returns -1.
+Output: The largest number divisible by 90 that can be formed, or -1 if it's not possible.
+>>> arrange_cards_for_max_number(""5 5"")
+-1
+","If it is not possible to form a number divisible by 90, return -1.",LLM (openai/gpt-4.1 via OpenRouter)
+49,mceval_Haskell_30,McEval-Hard,"Omitted criterion: If no such sets exist, the function should return an empty list. Test coverage: curated McEval-Hard assertions.","If no such sets exist, returns an empty list.
+
+    >>> find_number_triplets((2, 5, 7))
+    []","If no such sets exist, the function should return an empty list.",LLM (openai/gpt-4.1 via OpenRouter)
+50,mceval_FSharp_32,McEval-Hard,"Omitted criterion: If the check digit is 10, it should be represented as 'X' in the ISBN. Test coverage: curated McEval-Hard assertions.","If the check digit is 10, it is replaced by 'X'. ","If the check digit is 10, it should be represented as 'X' in the ISBN.",LLM (openai/gpt-4.1 via OpenRouter)

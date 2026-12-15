@@ -1,0 +1,65 @@
+model_family,model,benchmark,condition,variant,metric,category,numerator,denominator,estimate
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,label_share_of_question_turns,generic,0.0,56.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,label_share_of_question_turns,relevant_not_needed,0.0,56.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,cell_coverage_by_question_label,relevant_not_needed,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,label_share_of_question_turns,unnecessary,56.0,56.0,1.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,cell_coverage_by_question_label,unnecessary,49.0,150.0,0.32666666666666666
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,label_share_of_question_turns,useful,0.0,56.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,clear,cell_coverage_by_question_label,useful,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,label_share_of_question_turns,generic,0.0,104.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,label_share_of_question_turns,relevant_not_needed,45.0,104.0,0.4326923076923077
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,cell_coverage_by_question_label,relevant_not_needed,39.0,150.0,0.26
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,label_share_of_question_turns,unnecessary,0.0,104.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,cell_coverage_by_question_label,unnecessary,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,label_share_of_question_turns,useful,59.0,104.0,0.5673076923076923
+GPT-6 Luna,gpt-6-luna,McEval-Hard,B,underspecified,cell_coverage_by_question_label,useful,56.0,150.0,0.37333333333333335
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,label_share_of_question_turns,generic,0.0,1.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,label_share_of_question_turns,relevant_not_needed,0.0,1.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,cell_coverage_by_question_label,relevant_not_needed,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,label_share_of_question_turns,unnecessary,1.0,1.0,1.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,cell_coverage_by_question_label,unnecessary,1.0,150.0,0.006666666666666667
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,label_share_of_question_turns,useful,0.0,1.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,clear,cell_coverage_by_question_label,useful,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,label_share_of_question_turns,generic,0.0,126.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,label_share_of_question_turns,relevant_not_needed,14.0,126.0,0.1111111111111111
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,relevant_not_needed,14.0,150.0,0.09333333333333334
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,label_share_of_question_turns,unnecessary,0.0,126.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,unnecessary,0.0,150.0,0.0
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,label_share_of_question_turns,useful,112.0,126.0,0.8888888888888888
+GPT-6 Luna,gpt-6-luna,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,useful,112.0,150.0,0.7466666666666667
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,label_share_of_question_turns,generic,0.0,27.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,label_share_of_question_turns,relevant_not_needed,0.0,27.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,cell_coverage_by_question_label,relevant_not_needed,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,label_share_of_question_turns,unnecessary,27.0,27.0,1.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,cell_coverage_by_question_label,unnecessary,25.0,150.0,0.16666666666666666
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,label_share_of_question_turns,useful,0.0,27.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,clear,cell_coverage_by_question_label,useful,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,label_share_of_question_turns,generic,0.0,91.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,label_share_of_question_turns,relevant_not_needed,27.0,91.0,0.2967032967032967
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,cell_coverage_by_question_label,relevant_not_needed,26.0,150.0,0.17333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,label_share_of_question_turns,unnecessary,2.0,91.0,0.02197802197802198
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,cell_coverage_by_question_label,unnecessary,2.0,150.0,0.013333333333333334
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,label_share_of_question_turns,useful,62.0,91.0,0.6813186813186813
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,McEval-Hard,B,underspecified,cell_coverage_by_question_label,useful,59.0,150.0,0.3933333333333333
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,label_share_of_question_turns,generic,0,0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,label_share_of_question_turns,relevant_not_needed,0,0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,cell_coverage_by_question_label,relevant_not_needed,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,label_share_of_question_turns,unnecessary,0,0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,cell_coverage_by_question_label,unnecessary,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,label_share_of_question_turns,useful,0,0,
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,clear,cell_coverage_by_question_label,useful,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,label_share_of_question_turns,generic,0.0,75.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,generic,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,label_share_of_question_turns,relevant_not_needed,6.0,75.0,0.08
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,relevant_not_needed,5.0,150.0,0.03333333333333333
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,label_share_of_question_turns,unnecessary,0.0,75.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,unnecessary,0.0,150.0,0.0
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,label_share_of_question_turns,useful,69.0,75.0,0.92
+Inkling-2 Mini,thinkingmachines/Inkling-2-Mini-TEE,SWE-bench Verified,B,underspecified,cell_coverage_by_question_label,useful,65.0,150.0,0.43333333333333335

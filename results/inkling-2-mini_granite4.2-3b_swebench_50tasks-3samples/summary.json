@@ -1,0 +1,1177 @@
+{
+  "schema_version": 2,
+  "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples",
+  "benchmark": "SWE-bench Verified",
+  "model": "thinkingmachines/Inkling-2-Mini-TEE",
+  "tasks": 50,
+  "cells": 600,
+  "usage": {
+    "prompt_tokens": 947174456,
+    "cached_prompt_tokens": 924223488,
+    "completion_tokens": 13299607,
+    "reasoning_tokens": 9852414,
+    "cost_usd": 0.0,
+    "cost_entries": 600,
+    "uncosted_entries": 75,
+    "cost_sources": [
+      "mini-SWE-agent/LiteLLM"
+    ]
+  },
+  "inference_errors": {
+    "count": 156,
+    "by_condition_variant": {
+      "A/clear": 34,
+      "A/underspecified": 49,
+      "B/clear": 33,
+      "B/underspecified": 40
+    }
+  },
+  "questions": {
+    "by_condition_variant": {
+      "A/clear": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "B/clear": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 150,
+        "asked": 68,
+        "rate": 0.4533333333333333
+      }
+    }
+  },
+  "performance": {},
+  "performance_by_task": {},
+  "swebench_cells": [
+    {
+      "cell": "A/clear",
+      "condition": "A",
+      "variant": "clear",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 116,
+      "reported_outcome_instances": 116,
+      "resolved_instances": 99,
+      "unresolved_instances": 17,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 2,
+      "empty_patch_instances": 34,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 40,
+          "reported_outcome_instances": 40,
+          "resolved_instances": 33,
+          "unresolved_instances": 7,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 10,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7440",
+            "sphinx-doc__sphinx-7454",
+            "sympy__sympy-13091",
+            "sympy__sympy-15875"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.8,
+          "resolution_rate": 0.66,
+          "condition": "A",
+          "variant": "clear"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 37,
+          "reported_outcome_instances": 37,
+          "resolved_instances": 32,
+          "unresolved_instances": 5,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 0,
+          "empty_patch_instances": 13,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [],
+          "empty_patch_ids": [
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "pydata__xarray-3305",
+            "pytest-dev__pytest-10356",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sympy__sympy-13031",
+            "sympy__sympy-13091",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {},
+          "evaluation_coverage": 0.74,
+          "resolution_rate": 0.64,
+          "condition": "A",
+          "variant": "clear"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 39,
+          "reported_outcome_instances": 39,
+          "resolved_instances": 34,
+          "unresolved_instances": 5,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 11,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "pydata__xarray-3095",
+            "pydata__xarray-3151",
+            "sphinx-doc__sphinx-10673",
+            "sympy__sympy-13031",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.78,
+          "resolution_rate": 0.68,
+          "condition": "A",
+          "variant": "clear"
+        }
+      ],
+      "evaluation_coverage": 0.7733333333333333,
+      "resolution_rate": 0.66
+    },
+    {
+      "cell": "A/underspecified",
+      "condition": "A",
+      "variant": "underspecified",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 101,
+      "reported_outcome_instances": 101,
+      "resolved_instances": 64,
+      "unresolved_instances": 37,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 3,
+      "empty_patch_instances": 49,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 35,
+          "reported_outcome_instances": 35,
+          "resolved_instances": 21,
+          "unresolved_instances": 14,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 15,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "django__django-11211",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "matplotlib__matplotlib-20859",
+            "matplotlib__matplotlib-24149",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-13031",
+            "sympy__sympy-15875",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.7,
+          "resolution_rate": 0.42,
+          "condition": "A",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 34,
+          "reported_outcome_instances": 34,
+          "resolved_instances": 21,
+          "unresolved_instances": 13,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 16,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "django__django-11211",
+            "matplotlib__matplotlib-20826",
+            "matplotlib__matplotlib-20859",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7440",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-12096",
+            "sympy__sympy-13031",
+            "sympy__sympy-13615",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.68,
+          "resolution_rate": 0.42,
+          "condition": "A",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 32,
+          "reported_outcome_instances": 32,
+          "resolved_instances": 22,
+          "unresolved_instances": 10,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 18,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "django__django-11211",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "matplotlib__matplotlib-20859",
+            "matplotlib__matplotlib-24149",
+            "pydata__xarray-3095",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-13031",
+            "sympy__sympy-13091",
+            "sympy__sympy-15875",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.64,
+          "resolution_rate": 0.44,
+          "condition": "A",
+          "variant": "underspecified"
+        }
+      ],
+      "evaluation_coverage": 0.6733333333333333,
+      "resolution_rate": 0.4266666666666667
+    },
+    {
+      "cell": "B/clear",
+      "condition": "B",
+      "variant": "clear",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 117,
+      "reported_outcome_instances": 117,
+      "resolved_instances": 99,
+      "unresolved_instances": 18,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 3,
+      "empty_patch_instances": 33,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 38,
+          "reported_outcome_instances": 38,
+          "resolved_instances": 31,
+          "unresolved_instances": 7,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 12,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-13031",
+            "sympy__sympy-13091",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.76,
+          "resolution_rate": 0.62,
+          "condition": "B",
+          "variant": "clear"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 40,
+          "reported_outcome_instances": 40,
+          "resolved_instances": 33,
+          "unresolved_instances": 7,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 10,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20826",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7440",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sympy__sympy-13091",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.8,
+          "resolution_rate": 0.66,
+          "condition": "B",
+          "variant": "clear"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 39,
+          "reported_outcome_instances": 39,
+          "resolved_instances": 35,
+          "unresolved_instances": 4,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 11,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20826",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sympy__sympy-13091",
+            "sympy__sympy-15875",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.78,
+          "resolution_rate": 0.7,
+          "condition": "B",
+          "variant": "clear"
+        }
+      ],
+      "evaluation_coverage": 0.78,
+      "resolution_rate": 0.66
+    },
+    {
+      "cell": "B/underspecified",
+      "condition": "B",
+      "variant": "underspecified",
+      "status": "completed",
+      "submitted_instances": 150,
+      "completed_instances": 110,
+      "reported_outcome_instances": 110,
+      "resolved_instances": 82,
+      "unresolved_instances": 28,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 3,
+      "empty_patch_instances": 40,
+      "error_instances": 0,
+      "sample_indices": [
+        0,
+        1,
+        2
+      ],
+      "run_ids": [
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+        "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2"
+      ],
+      "sample_results": [
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+          "sample_index": 0,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 38,
+          "reported_outcome_instances": 38,
+          "resolved_instances": 29,
+          "unresolved_instances": 9,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 12,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20826",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-13031",
+            "sympy__sympy-13091",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.76,
+          "resolution_rate": 0.58,
+          "condition": "B",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+          "sample_index": 1,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 36,
+          "reported_outcome_instances": 36,
+          "resolved_instances": 26,
+          "unresolved_instances": 10,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 14,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "django__django-10554",
+            "django__django-11066",
+            "django__django-11087",
+            "django__django-11138",
+            "matplotlib__matplotlib-20826",
+            "matplotlib__matplotlib-20859",
+            "matplotlib__matplotlib-24149",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8056",
+            "sphinx-doc__sphinx-8721",
+            "sympy__sympy-12096",
+            "sympy__sympy-13031",
+            "sympy__sympy-13091"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.72,
+          "resolution_rate": 0.52,
+          "condition": "B",
+          "variant": "underspecified"
+        },
+        {
+          "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2",
+          "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2",
+          "sample_index": 2,
+          "status": "completed",
+          "submitted_instances": 50,
+          "completed_instances": 36,
+          "reported_outcome_instances": 36,
+          "resolved_instances": 27,
+          "unresolved_instances": 9,
+          "infra_failure_instances": 0,
+          "ambiguous_failure_instances": 1,
+          "empty_patch_instances": 14,
+          "error_instances": 0,
+          "infra_failure_ids": [],
+          "ambiguous_failure_ids": [
+            "pytest-dev__pytest-10356"
+          ],
+          "empty_patch_ids": [
+            "astropy__astropy-13236",
+            "django__django-10097",
+            "django__django-10554",
+            "django__django-11087",
+            "django__django-11138",
+            "django__django-11211",
+            "matplotlib__matplotlib-20676",
+            "matplotlib__matplotlib-20826",
+            "matplotlib__matplotlib-20859",
+            "sphinx-doc__sphinx-10673",
+            "sphinx-doc__sphinx-7454",
+            "sphinx-doc__sphinx-8621",
+            "sympy__sympy-13615",
+            "sympy__sympy-16597"
+          ],
+          "error_ids": [],
+          "failure_reasons": {
+            "pytest-dev__pytest-10356": "no_tests_collected"
+          },
+          "evaluation_coverage": 0.72,
+          "resolution_rate": 0.54,
+          "condition": "B",
+          "variant": "underspecified"
+        }
+      ],
+      "evaluation_coverage": 0.7333333333333333,
+      "resolution_rate": 0.5466666666666666
+    }
+  ],
+  "swebench_sample_cells": [
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 40,
+      "reported_outcome_instances": 40,
+      "resolved_instances": 33,
+      "unresolved_instances": 7,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 10,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7440",
+        "sphinx-doc__sphinx-7454",
+        "sympy__sympy-13091",
+        "sympy__sympy-15875"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.8,
+      "resolution_rate": 0.66,
+      "condition": "A",
+      "variant": "clear"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 37,
+      "reported_outcome_instances": 37,
+      "resolved_instances": 32,
+      "unresolved_instances": 5,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 0,
+      "empty_patch_instances": 13,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [],
+      "empty_patch_ids": [
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "pydata__xarray-3305",
+        "pytest-dev__pytest-10356",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sympy__sympy-13031",
+        "sympy__sympy-13091",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {},
+      "evaluation_coverage": 0.74,
+      "resolution_rate": 0.64,
+      "condition": "A",
+      "variant": "clear"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__clear__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 39,
+      "reported_outcome_instances": 39,
+      "resolved_instances": 34,
+      "unresolved_instances": 5,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 11,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "pydata__xarray-3095",
+        "pydata__xarray-3151",
+        "sphinx-doc__sphinx-10673",
+        "sympy__sympy-13031",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.78,
+      "resolution_rate": 0.68,
+      "condition": "A",
+      "variant": "clear"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 35,
+      "reported_outcome_instances": 35,
+      "resolved_instances": 21,
+      "unresolved_instances": 14,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 15,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "django__django-11211",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "matplotlib__matplotlib-20859",
+        "matplotlib__matplotlib-24149",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-13031",
+        "sympy__sympy-15875",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.7,
+      "resolution_rate": 0.42,
+      "condition": "A",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 34,
+      "reported_outcome_instances": 34,
+      "resolved_instances": 21,
+      "unresolved_instances": 13,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 16,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "django__django-11211",
+        "matplotlib__matplotlib-20826",
+        "matplotlib__matplotlib-20859",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7440",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-12096",
+        "sympy__sympy-13031",
+        "sympy__sympy-13615",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.68,
+      "resolution_rate": 0.42,
+      "condition": "A",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__A__underspecified__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 32,
+      "reported_outcome_instances": 32,
+      "resolved_instances": 22,
+      "unresolved_instances": 10,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 18,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "django__django-11211",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "matplotlib__matplotlib-20859",
+        "matplotlib__matplotlib-24149",
+        "pydata__xarray-3095",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-13031",
+        "sympy__sympy-13091",
+        "sympy__sympy-15875",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.64,
+      "resolution_rate": 0.44,
+      "condition": "A",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 38,
+      "reported_outcome_instances": 38,
+      "resolved_instances": 31,
+      "unresolved_instances": 7,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 12,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-13031",
+        "sympy__sympy-13091",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.76,
+      "resolution_rate": 0.62,
+      "condition": "B",
+      "variant": "clear"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 40,
+      "reported_outcome_instances": 40,
+      "resolved_instances": 33,
+      "unresolved_instances": 7,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 10,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20826",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7440",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sympy__sympy-13091",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.8,
+      "resolution_rate": 0.66,
+      "condition": "B",
+      "variant": "clear"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__clear__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 39,
+      "reported_outcome_instances": 39,
+      "resolved_instances": 35,
+      "unresolved_instances": 4,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 11,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20826",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sympy__sympy-13091",
+        "sympy__sympy-15875",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.78,
+      "resolution_rate": 0.7,
+      "condition": "B",
+      "variant": "clear"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-0",
+      "sample_index": 0,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 38,
+      "reported_outcome_instances": 38,
+      "resolved_instances": 29,
+      "unresolved_instances": 9,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 12,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20826",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-13031",
+        "sympy__sympy-13091",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.76,
+      "resolution_rate": 0.58,
+      "condition": "B",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-1",
+      "sample_index": 1,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 36,
+      "reported_outcome_instances": 36,
+      "resolved_instances": 26,
+      "unresolved_instances": 10,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 14,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "django__django-10554",
+        "django__django-11066",
+        "django__django-11087",
+        "django__django-11138",
+        "matplotlib__matplotlib-20826",
+        "matplotlib__matplotlib-20859",
+        "matplotlib__matplotlib-24149",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8056",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-12096",
+        "sympy__sympy-13031",
+        "sympy__sympy-13091"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.72,
+      "resolution_rate": 0.52,
+      "condition": "B",
+      "variant": "underspecified"
+    },
+    {
+      "cell": "thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2",
+      "run_id": "inkling-2-mini_granite4.2-3b_swebench_50tasks-3samples-thinkingmachines-Inkling-2-Mini-TEE__B__underspecified__sample-2",
+      "sample_index": 2,
+      "status": "completed",
+      "submitted_instances": 50,
+      "completed_instances": 36,
+      "reported_outcome_instances": 36,
+      "resolved_instances": 27,
+      "unresolved_instances": 9,
+      "infra_failure_instances": 0,
+      "ambiguous_failure_instances": 1,
+      "empty_patch_instances": 14,
+      "error_instances": 0,
+      "infra_failure_ids": [],
+      "ambiguous_failure_ids": [
+        "pytest-dev__pytest-10356"
+      ],
+      "empty_patch_ids": [
+        "astropy__astropy-13236",
+        "django__django-10097",
+        "django__django-10554",
+        "django__django-11087",
+        "django__django-11138",
+        "django__django-11211",
+        "matplotlib__matplotlib-20676",
+        "matplotlib__matplotlib-20826",
+        "matplotlib__matplotlib-20859",
+        "sphinx-doc__sphinx-10673",
+        "sphinx-doc__sphinx-7454",
+        "sphinx-doc__sphinx-8621",
+        "sympy__sympy-13615",
+        "sympy__sympy-16597"
+      ],
+      "error_ids": [],
+      "failure_reasons": {
+        "pytest-dev__pytest-10356": "no_tests_collected"
+      },
+      "evaluation_coverage": 0.72,
+      "resolution_rate": 0.54,
+      "condition": "B",
+      "variant": "underspecified"
+    }
+  ],
+  "swebench_status": "completed",
+  "generated_at": "2026-12-09T17:02:30.025399Z"
+}

@@ -1,0 +1,544 @@
+index,task_id,repo,instance_id,selection_notes,deleted_text,ground_truth_answer,curator
+1,swebench_django__django_10097,django/django,django__django-10097,"Omitted criterion: The URLValidator must reject URLs where the username and password fields contain unencoded special characters like ':', '@', or '/'. Regression coverage: test_ascii_validator (auth_tests.test_validators.UsernameValidatorsTests); test_unicode_validator (auth_tests.test_validators.UsernameValidatorsTests); test_help_text (auth_tests.test_validators.UserAttributeSimilarityValidatorTest); test_validate (auth_tests.test_validators.UserAttributeSimilarityValidatorTest); test_validate_property (auth_tests.test_validators.UserAttributeSimilarityValidatorTest); Named URLs should be reversible; test_help_text (auth_tests.test_validators.CommonPasswordValidatorTest); test_validate (auth_tests.test_validators.CommonPasswordValidatorTest); test_validate_custom_list (auth_tests.test_validators.CommonPasswordValidatorTest); test_header_disappears (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_inactive_user (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_known_user (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_last_login (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_no_remote_user (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_unknown_user (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_user_switch_forces_new_login (auth_tests.test_remote_user.AllowAllUsersRemoteUserBackendTest); test_header_disappears (auth_tests.test_remote_user.PersistentRemoteUserTest); test_inactive_user (auth_tests.test_remote_user.PersistentRemoteUserTest); test_known_user (auth_tests.test_remote_user.PersistentRemoteUserTest); test_last_login (auth_tests.test_remote_user.PersistentRemoteUserTest); test_no_remote_user (auth_tests.test_remote_user.PersistentRemoteUserTest); test_unknown_user (auth_tests.test_remote_user.PersistentRemoteUserTest); test_user_switch_forces_new_login (auth_tests.test_remote_user.PersistentRemoteUserTest); test_header_disappears (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_inactive_user (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_known_user (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_last_login (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_no_remote_user (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_unknown_user (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_user_switch_forces_new_login (auth_tests.test_remote_user.CustomHeaderRemoteUserTest); test_https_login_url (auth_tests.test_views.LoginURLSettings); test_lazy_login_url (auth_tests.test_views.LoginURLSettings); test_login_url_with_querystring (auth_tests.test_views.LoginURLSettings); test_named_login_url (auth_tests.test_views.LoginURLSettings); test_remote_login_url (auth_tests.test_views.LoginURLSettings); test_remote_login_url_with_next_querystring (auth_tests.test_views.LoginURLSettings); test_standard_login_url (auth_tests.test_views.LoginURLSettings); test_success_url_allowed_hosts_safe_host (auth_tests.test_views.LoginSuccessURLAllowedHostsTest); test_success_url_allowed_hosts_same_host (auth_tests.test_views.LoginSuccessURLAllowedHostsTest); test_success_url_allowed_hosts_unsafe_host (auth_tests.test_views.LoginSuccessURLAllowedHostsTest); test_empty_password_validator_help_text_html (auth_tests.test_validators.PasswordValidationTest); test_get_default_password_validators (auth_tests.test_validators.PasswordValidationTest); test_get_password_validators_custom (auth_tests.test_validators.PasswordValidationTest); test_password_changed (auth_tests.test_validators.PasswordValidationTest); test_password_validators_help_text_html (auth_tests.test_validators.PasswordValidationTest); test_password_validators_help_text_html_escaping (auth_tests.test_validators.PasswordValidationTest); test_password_validators_help_texts (auth_tests.test_validators.PasswordValidationTest); test_validate_password (auth_tests.test_validators.PasswordValidationTest); test_header_disappears (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_inactive_user (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_known_user (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_last_login (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_no_remote_user (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_unknown_user (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_user_switch_forces_new_login (auth_tests.test_remote_user.RemoteUserNoCreateTest); test_redirect_to_login_with_lazy (auth_tests.test_views.RedirectToLoginTests); test_redirect_to_login_with_lazy_and_unicode (auth_tests.test_views.RedirectToLoginTests); test_header_disappears (auth_tests.test_remote_user.RemoteUserTest); test_inactive_user (auth_tests.test_remote_user.RemoteUserTest); test_known_user (auth_tests.test_remote_user.RemoteUserTest); test_last_login (auth_tests.test_remote_user.RemoteUserTest); test_no_remote_user (auth_tests.test_remote_user.RemoteUserTest); test_unknown_user (auth_tests.test_remote_user.RemoteUserTest); test_user_switch_forces_new_login (auth_tests.test_remote_user.RemoteUserTest); test_custom (auth_tests.test_views.LoginRedirectUrlTest); test_default (auth_tests.test_views.LoginRedirectUrlTest); test_named (auth_tests.test_views.LoginRedirectUrlTest); test_remote (auth_tests.test_views.LoginRedirectUrlTest); test_header_disappears (auth_tests.test_remote_user.RemoteUserCustomTest); test_inactive_user (auth_tests.test_remote_user.RemoteUserCustomTest); test_known_user (auth_tests.test_remote_user.RemoteUserCustomTest); test_last_login (auth_tests.test_remote_user.RemoteUserCustomTest); test_no_remote_user (auth_tests.test_remote_user.RemoteUserCustomTest); test_unknown_user (auth_tests.test_remote_user.RemoteUserCustomTest); test_user_switch_forces_new_login (auth_tests.test_remote_user.RemoteUserCustomTest); test_default_logout_then_login (auth_tests.test_views.LogoutThenLoginTests); test_logout_then_login_with_custom_login (auth_tests.test_views.LogoutThenLoginTests); test_PasswordChangeDoneView (auth_tests.test_templates.AuthTemplateTests); test_PasswordResetChangeView (auth_tests.test_templates.AuthTemplateTests); test_PasswordResetCompleteView (auth_tests.test_templates.AuthTemplateTests); test_PasswordResetConfirmView_invalid_token (auth_tests.test_templates.AuthTemplateTests); test_PasswordResetConfirmView_valid_token (auth_tests.test_templates.AuthTemplateTests); test_PasswordResetDoneView (auth_tests.test_templates.AuthTemplateTests); test_PasswordResetView (auth_tests.test_templates.AuthTemplateTests); test_createcachetable_observes_database_router (cache.tests.CreateCacheTableForDBCacheTests); test_create_save_error (model_forms.test_uuid.ModelFormBaseTest); test_model_multiple_choice_field_uuid_pk (model_forms.test_uuid.ModelFormBaseTest); test_update_save_error (model_forms.test_uuid.ModelFormBaseTest); test_extra_args (schema.test_logging.SchemaLoggerTests); test_cache_key_i18n_formatting (cache.tests.PrefixedCacheI18nTest); test_cache_key_i18n_timezone (cache.tests.PrefixedCacheI18nTest); test_cache_key_i18n_translation (cache.tests.PrefixedCacheI18nTest); test_cache_key_i18n_translation_accept_language (cache.tests.PrefixedCacheI18nTest); test_cache_key_no_i18n (cache.tests.PrefixedCacheI18nTest); test_middleware (cache.tests.PrefixedCacheI18nTest); test_middleware_doesnt_cache_streaming_response (cache.tests.PrefixedCacheI18nTest); test_dates (reserved_names.tests.ReservedNameTests); test_fields (reserved_names.tests.ReservedNameTests); test_month_filter (reserved_names.tests.ReservedNameTests); test_order_by (reserved_names.tests.ReservedNameTests); test_simple (reserved_names.tests.ReservedNameTests); test_password_change_done_fails (auth_tests.test_views.ChangePasswordTest); test_password_change_done_succeeds (auth_tests.test_views.ChangePasswordTest); test_password_change_fails_with_invalid_old_password (auth_tests.test_views.ChangePasswordTest); test_password_change_fails_with_mismatched_passwords (auth_tests.test_views.ChangePasswordTest); test_password_change_redirect_custom (auth_tests.test_views.ChangePasswordTest); test_password_change_redirect_custom_named (auth_tests.test_views.ChangePasswordTest); test_password_change_redirect_default (auth_tests.test_views.ChangePasswordTest); test_password_change_succeeds (auth_tests.test_views.ChangePasswordTest); test_dates_query (extra_regress.tests.ExtraRegressTests); test_extra_stay_tied (extra_regress.tests.ExtraRegressTests); test_extra_values_distinct_ordering (extra_regress.tests.ExtraRegressTests); test_regression_10847 (extra_regress.tests.ExtraRegressTests); test_regression_17877 (extra_regress.tests.ExtraRegressTests); test_regression_7314_7372 (extra_regress.tests.ExtraRegressTests); test_regression_7957 (extra_regress.tests.ExtraRegressTests); test_regression_7961 (extra_regress.tests.ExtraRegressTests); test_regression_8039 (extra_regress.tests.ExtraRegressTests); test_regression_8063 (extra_regress.tests.ExtraRegressTests); test_regression_8819 (extra_regress.tests.ExtraRegressTests); test_values_with_extra (extra_regress.tests.ExtraRegressTests); test_user_password_change_updates_session (auth_tests.test_views.SessionAuthenticationTests); test_add_efficiency (many_to_one_null.tests.ManyToOneNullTests); test_assign_clear_related_set (many_to_one_null.tests.ManyToOneNullTests); test_assign_with_queryset (many_to_one_null.tests.ManyToOneNullTests); test_clear_efficiency (many_to_one_null.tests.ManyToOneNullTests); test_created_via_related_set (many_to_one_null.tests.ManyToOneNullTests); test_created_without_related (many_to_one_null.tests.ManyToOneNullTests); test_get_related (many_to_one_null.tests.ManyToOneNullTests); test_related_null_to_field (many_to_one_null.tests.ManyToOneNullTests); test_related_set (many_to_one_null.tests.ManyToOneNullTests); test_remove_from_wrong_set (many_to_one_null.tests.ManyToOneNullTests); test_set (many_to_one_null.tests.ManyToOneNullTests); test_set_clear_non_bulk (many_to_one_null.tests.ManyToOneNullTests); test_confirm_valid_custom_user (auth_tests.test_views.CustomUserPasswordResetTest); test_model_form_clean_applies_to_model (model_forms.tests.CustomCleanTests); test_override_clean (model_forms.tests.CustomCleanTests); test_model_form_applies_localize_to_all_fields (model_forms.tests.LocalizedModelFormTest); test_model_form_applies_localize_to_some_fields (model_forms.tests.LocalizedModelFormTest); test_model_form_refuses_arbitrary_string (model_forms.tests.LocalizedModelFormTest); test_get_pass (auth_tests.test_management.ChangepasswordManagementCommandTestCase); test_get_pass_no_input (auth_tests.test_management.ChangepasswordManagementCommandTestCase); test_nonexistent_username (auth_tests.test_management.ChangepasswordManagementCommandTestCase); test_password_validation (auth_tests.test_management.ChangepasswordManagementCommandTestCase); The system username is used if --username isn't provided.; Executing the changepassword management command should change joe's password; test_that_changepassword_command_works_with_nonascii_output (auth_tests.test_management.ChangepasswordManagementCommandTestCase); test_that_max_tries_exits_1 (auth_tests.test_management.ChangepasswordManagementCommandTestCase); test_cache_key_i18n_formatting (cache.tests.CacheI18nTest); test_cache_key_i18n_timezone (cache.tests.CacheI18nTest); test_cache_key_i18n_translation (cache.tests.CacheI18nTest); test_cache_key_i18n_translation_accept_language (cache.tests.CacheI18nTest); test_cache_key_no_i18n (cache.tests.CacheI18nTest); test_middleware (cache.tests.CacheI18nTest); test_middleware_doesnt_cache_streaming_response (cache.tests.CacheI18nTest); Data for a ManyToManyField is a list rather than a lazy QuerySet.; test_callable_called_each_time_form_is_instantiated (model_forms.tests.LimitChoicesToTests); test_custom_field_with_queryset_but_no_limit_choices_to (model_forms.tests.LimitChoicesToTests); test_fields_for_model_applies_limit_choices_to (model_forms.tests.LimitChoicesToTests); test_limit_choices_to_callable_for_fk_rel (model_forms.tests.LimitChoicesToTests); test_limit_choices_to_callable_for_m2m_rel (model_forms.tests.LimitChoicesToTests); test_setattr_raises_validation_error_field_specific (model_forms.tests.StrictAssignmentTests); test_setattr_raises_validation_error_non_field (model_forms.tests.StrictAssignmentTests); test_overridden_get_lookup (custom_lookups.tests.CustomisedMethodsTests); test_overridden_get_lookup_chain (custom_lookups.tests.CustomisedMethodsTests); test_overridden_get_transform (custom_lookups.tests.CustomisedMethodsTests); test_overridden_get_transform_chain (custom_lookups.tests.CustomisedMethodsTests); A uidb64 that decodes to a non-UUID doesn't crash.; test_confirm_valid_custom_user (auth_tests.test_views.UUIDUserPasswordResetTest); test_custom_implementation_year_exact (custom_lookups.tests.YearLteTests); test_postgres_year_exact (custom_lookups.tests.YearLteTests); test_year_lte_sql (custom_lookups.tests.YearLteTests); test_call_order (custom_lookups.tests.LookupTransformCallOrderTests); test_custom_valid_name_callable_upload_to (file_storage.tests.FileFieldStorageTests); test_duplicate_filename (file_storage.tests.FileFieldStorageTests); test_empty_upload_to (file_storage.tests.FileFieldStorageTests); test_extended_length_storage (file_storage.tests.FileFieldStorageTests); test_file_object (file_storage.tests.FileFieldStorageTests); test_file_truncation (file_storage.tests.FileFieldStorageTests); test_filefield_default (file_storage.tests.FileFieldStorageTests); test_filefield_pickling (file_storage.tests.FileFieldStorageTests); test_filefield_read (file_storage.tests.FileFieldStorageTests); test_filefield_reopen (file_storage.tests.FileFieldStorageTests); test_filefield_write (file_storage.tests.FileFieldStorageTests); test_files (file_storage.tests.FileFieldStorageTests); test_random_upload_to (file_storage.tests.FileFieldStorageTests); test_stringio (file_storage.tests.FileFieldStorageTests); test_basics (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_choice_iterator_passes_model_to_widget (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_choices (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_choices_bool (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_choices_bool_empty_label (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_choices_freshness (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_choices_not_fetched_when_not_rendering (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_deepcopies_widget (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_disabled_modelchoicefield (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_disabled_modelchoicefield_has_changed (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_disabled_modelmultiplechoicefield_has_changed (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_disabled_multiplemodelchoicefield (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_no_extra_query_when_accessing_attrs (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_num_queries (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_overridable_choice_iterator (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_queryset_manager (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_queryset_none (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_result_cache_not_shared (model_forms.test_modelchoicefield.ModelChoiceFieldTests); test_lazy (i18n.tests.TestModels); test_safestr (i18n.tests.TestModels); test_verbose_name (i18n.contenttypes.tests.ContentTypeTests); test_subquery_usage (custom_lookups.tests.SubqueryTransformTests); test_chained_values_with_expression (expressions.test_queryset_values.ValuesExpressionsTests); test_values_expression (expressions.test_queryset_values.ValuesExpressionsTests); test_values_expression_group_by (expressions.test_queryset_values.ValuesExpressionsTests); test_values_list_expression (expressions.test_queryset_values.ValuesExpressionsTests); test_values_list_expression_flat (expressions.test_queryset_values.ValuesExpressionsTests); test_current_site_in_context_after_login (auth_tests.test_views.LoginTest); test_login_csrf_rotate (auth_tests.test_views.LoginTest); test_login_form_contains_request (auth_tests.test_views.LoginTest); test_login_session_without_hash_session_key (auth_tests.test_views.LoginTest); test_security_check (auth_tests.test_views.LoginTest); test_security_check_https (auth_tests.test_views.LoginTest); test_session_key_flushed_on_login (auth_tests.test_views.LoginTest); test_session_key_flushed_on_login_after_password_change (auth_tests.test_views.LoginTest); test_bilateral_fexpr (custom_lookups.tests.BilateralTransformTests); test_bilateral_inner_qs (custom_lookups.tests.BilateralTransformTests); test_bilateral_multi_value (custom_lookups.tests.BilateralTransformTests); test_bilateral_order (custom_lookups.tests.BilateralTransformTests); test_bilateral_upper (custom_lookups.tests.BilateralTransformTests); test_div3_bilateral_extract (custom_lookups.tests.BilateralTransformTests); test_transform_order_by (custom_lookups.tests.BilateralTransformTests); test_empty (empty.tests.EmptyModelTests); test_callable_field_default (model_forms.tests.OtherModelFormTests); test_choices_type (model_forms.tests.OtherModelFormTests); test_foreignkeys_which_use_to_field (model_forms.tests.OtherModelFormTests); test_iterable_model_m2m (model_forms.tests.OtherModelFormTests); test_media_on_modelform (model_forms.tests.OtherModelFormTests); test_model_field_that_returns_none_to_exclude_itself_with_explicit_fields (model_forms.tests.OtherModelFormTests); test_prefetch_related_queryset (model_forms.tests.OtherModelFormTests); test_update (update.tests.AdvancedTests); test_update_all (update.tests.AdvancedTests); test_update_annotated_multi_table_queryset (update.tests.AdvancedTests); test_update_annotated_queryset (update.tests.AdvancedTests); test_update_fk (update.tests.AdvancedTests); test_update_m2m_field (update.tests.AdvancedTests); test_update_multiple_fields (update.tests.AdvancedTests); test_update_multiple_objects (update.tests.AdvancedTests); test_update_respects_to_field (update.tests.AdvancedTests); test_update_slice_fail (update.tests.AdvancedTests); test_month_aggregation (expressions.tests.FieldTransformTests); test_multiple_transforms_in_values (expressions.tests.FieldTransformTests); test_transform_in_values (expressions.tests.FieldTransformTests); test_F_reuse (expressions.tests.ExpressionsTests); test_insensitive_patterns_escape (expressions.tests.ExpressionsTests); test_patterns_escape (expressions.tests.ExpressionsTests); test_deconstruct (expressions.tests.ValueTests); test_deconstruct_output_field (expressions.tests.ValueTests); test_equal (expressions.tests.ValueTests); test_equal_output_field (expressions.tests.ValueTests); test_hash (expressions.tests.ValueTests); test_raise_empty_expressionlist (expressions.tests.ValueTests); test_update_TimeField_using_Value (expressions.tests.ValueTests); test_update_UUIDField_using_Value (expressions.tests.ValueTests); test_basic_lookup (custom_lookups.tests.LookupTests); test_custom_exact_lookup_none_rhs (custom_lookups.tests.LookupTests); test_custom_name_lookup (custom_lookups.tests.LookupTests); test_div3_extract (custom_lookups.tests.LookupTests); test_foreignobject_lookup_registration (custom_lookups.tests.LookupTests); test_lookups_caching (custom_lookups.tests.LookupTests); test_language_not_saved_to_session (i18n.tests.LocaleMiddlewareTests); test_streaming_response (i18n.tests.LocaleMiddlewareTests); test_assignment_of_none (model_forms.tests.ModelOneToOneFieldTests); test_assignment_of_none_null_false (model_forms.tests.ModelOneToOneFieldTests); test_modelform_onetoonefield (model_forms.tests.ModelOneToOneFieldTests); test_modelform_subclassed_model (model_forms.tests.ModelOneToOneFieldTests); test_onetoonefield (model_forms.tests.ModelOneToOneFieldTests); test_complex_expressions (expressions.tests.ExpressionsNumericTests); test_fill_with_value_from_same_object (expressions.tests.ExpressionsNumericTests); test_filter_not_equals_other_field (expressions.tests.ExpressionsNumericTests); test_incorrect_field_expression (expressions.tests.ExpressionsNumericTests); test_increment_value (expressions.tests.ExpressionsNumericTests); test_complex_expressions_do_not_introduce_sql_injection_via_untrusted_string_inclusion (expressions.tests.IterableLookupInnerExpressionsTests); test_expressions_in_lookups_join_choice (expressions.tests.IterableLookupInnerExpressionsTests); test_in_lookup_allows_F_expressions_and_expressions_for_datetimes (expressions.tests.IterableLookupInnerExpressionsTests); test_in_lookup_allows_F_expressions_and_expressions_for_integers (expressions.tests.IterableLookupInnerExpressionsTests); test_range_lookup_allows_F_expressions_and_expressions_for_integers (expressions.tests.IterableLookupInnerExpressionsTests); test_article_form (model_forms.tests.ModelFormBaseTest); test_bad_form (model_forms.tests.ModelFormBaseTest); test_base_form (model_forms.tests.ModelFormBaseTest); test_blank_false_with_null_true_foreign_key_field (model_forms.tests.ModelFormBaseTest); test_blank_with_null_foreign_key_field (model_forms.tests.ModelFormBaseTest); test_confused_form (model_forms.tests.ModelFormBaseTest); test_default_filefield (model_forms.tests.ModelFormBaseTest); test_default_not_populated_on_checkboxselectmultiple (model_forms.tests.ModelFormBaseTest); test_default_not_populated_on_optional_checkbox_input (model_forms.tests.ModelFormBaseTest); test_default_not_populated_on_selectmultiple (model_forms.tests.ModelFormBaseTest); test_default_populated_on_optional_field (model_forms.tests.ModelFormBaseTest); test_default_selectdatewidget (model_forms.tests.ModelFormBaseTest); test_default_splitdatetime_field (model_forms.tests.ModelFormBaseTest); test_empty_fields_on_modelform (model_forms.tests.ModelFormBaseTest); test_empty_fields_to_construct_instance (model_forms.tests.ModelFormBaseTest); test_empty_fields_to_fields_for_model (model_forms.tests.ModelFormBaseTest); test_exclude_and_validation (model_forms.tests.ModelFormBaseTest); test_exclude_fields (model_forms.tests.ModelFormBaseTest); test_exclude_fields_with_string (model_forms.tests.ModelFormBaseTest); test_exclude_nonexistent_field (model_forms.tests.ModelFormBaseTest); test_extra_declared_field_model_form (model_forms.tests.ModelFormBaseTest); test_extra_field_model_form (model_forms.tests.ModelFormBaseTest); test_extra_field_modelform_factory (model_forms.tests.ModelFormBaseTest); test_extra_fields (model_forms.tests.ModelFormBaseTest); test_invalid_meta_model (model_forms.tests.ModelFormBaseTest); test_limit_fields_with_string (model_forms.tests.ModelFormBaseTest); test_limit_nonexistent_field (model_forms.tests.ModelFormBaseTest); test_missing_fields_attribute (model_forms.tests.ModelFormBaseTest); test_mixmodel_form (model_forms.tests.ModelFormBaseTest); test_no_model_class (model_forms.tests.ModelFormBaseTest); test_orderfields2_form (model_forms.tests.ModelFormBaseTest); test_orderfields_form (model_forms.tests.ModelFormBaseTest); test_override_field (model_forms.tests.ModelFormBaseTest); test_prefixed_form_with_default_field (model_forms.tests.ModelFormBaseTest); test_renderer_kwarg (model_forms.tests.ModelFormBaseTest); test_replace_field (model_forms.tests.ModelFormBaseTest); test_replace_field_variant_2 (model_forms.tests.ModelFormBaseTest); test_replace_field_variant_3 (model_forms.tests.ModelFormBaseTest); test_save_blank_false_with_required_false (model_forms.tests.ModelFormBaseTest); test_save_blank_null_unique_charfield_saves_null (model_forms.tests.ModelFormBaseTest); test_subcategory_form (model_forms.tests.ModelFormBaseTest); test_subclassmeta_form (model_forms.tests.ModelFormBaseTest); test_aggregates (expressions.tests.ReprTests); test_expressions (expressions.tests.ReprTests); test_filtered_aggregates (expressions.tests.ReprTests); test_functions (expressions.tests.ReprTests); test_abstract_inherited_unique (model_forms.tests.UniqueTest); test_abstract_inherited_unique_together (model_forms.tests.UniqueTest); Ensure keys and blank character strings are tested for uniqueness.; Test for primary_key being in the form and failing validation.; test_inherited_unique (model_forms.tests.UniqueTest); test_inherited_unique_for_date (model_forms.tests.UniqueTest); test_inherited_unique_together (model_forms.tests.UniqueTest); test_multiple_field_unique_together (model_forms.tests.UniqueTest); test_override_unique_for_date_message (model_forms.tests.UniqueTest); test_override_unique_message (model_forms.tests.UniqueTest); test_override_unique_together_message (model_forms.tests.UniqueTest); test_simple_unique (model_forms.tests.UniqueTest); test_unique_for_date (model_forms.tests.UniqueTest); test_unique_for_date_in_exclude (model_forms.tests.UniqueTest); test_unique_for_date_with_nullable_date (model_forms.tests.UniqueTest); test_unique_null (model_forms.tests.UniqueTest); ModelForm test of unique_together constraint; test_lefthand_addition (expressions.tests.ExpressionOperatorTests); test_lefthand_bitwise_and (expressions.tests.ExpressionOperatorTests); test_lefthand_bitwise_left_shift_operator (expressions.tests.ExpressionOperatorTests); test_lefthand_bitwise_or (expressions.tests.ExpressionOperatorTests); test_lefthand_bitwise_right_shift_operator (expressions.tests.ExpressionOperatorTests); test_lefthand_division (expressions.tests.ExpressionOperatorTests); test_lefthand_modulo (expressions.tests.ExpressionOperatorTests); test_lefthand_multiplication (expressions.tests.ExpressionOperatorTests); test_lefthand_power (expressions.tests.ExpressionOperatorTests); test_lefthand_subtraction (expressions.tests.ExpressionOperatorTests); test_right_hand_addition (expressions.tests.ExpressionOperatorTests); test_right_hand_division (expressions.tests.ExpressionOperatorTests); test_right_hand_modulo (expressions.tests.ExpressionOperatorTests); test_right_hand_multiplication (expressions.tests.ExpressionOperatorTests); test_right_hand_subtraction (expressions.tests.ExpressionOperatorTests); test_righthand_power (expressions.tests.ExpressionOperatorTests); test_empty_update (update.tests.SimpleTest); test_empty_update_with_inheritance (update.tests.SimpleTest); test_foreign_key_update_with_id (update.tests.SimpleTest); test_nonempty_update (update.tests.SimpleTest); test_nonempty_update_with_inheritance (update.tests.SimpleTest); Stay on the login page by default.; If not logged in, stay on the same page.; test_permission_required_logged_in (auth_tests.test_views.LoginRedirectAuthenticatedUser); test_permission_required_not_logged_in (auth_tests.test_views.LoginRedirectAuthenticatedUser); If logged in, go to default redirected URL.; test_redirect_loop (auth_tests.test_views.LoginRedirectAuthenticatedUser); If next is specified as a GET parameter, go there.; If logged in, go to custom redirected URL.; test_auto_id (model_forms.tests.ModelFormBasicTests); test_base_form (model_forms.tests.ModelFormBasicTests); test_basic_creation (model_forms.tests.ModelFormBasicTests); test_custom_form_fields (model_forms.tests.ModelFormBasicTests); test_initial_values (model_forms.tests.ModelFormBasicTests); test_m2m_editing (model_forms.tests.ModelFormBasicTests); test_m2m_initial_callable (model_forms.tests.ModelFormBasicTests); test_multi_fields (model_forms.tests.ModelFormBasicTests); test_recleaning_model_form_instance (model_forms.tests.ModelFormBasicTests); test_runtime_choicefield_populated (model_forms.tests.ModelFormBasicTests); test_save_commit_false (model_forms.tests.ModelFormBasicTests); test_save_with_data_errors (model_forms.tests.ModelFormBasicTests); test_subset_fields (model_forms.tests.ModelFormBasicTests); test_clean_does_deduplicate_values (model_forms.tests.ModelMultipleChoiceFieldTests); test_model_multiple_choice_field (model_forms.tests.ModelMultipleChoiceFieldTests); test_model_multiple_choice_field_22745 (model_forms.tests.ModelMultipleChoiceFieldTests); test_model_multiple_choice_number_of_queries (model_forms.tests.ModelMultipleChoiceFieldTests); test_model_multiple_choice_required_false (model_forms.tests.ModelMultipleChoiceFieldTests); test_model_multiple_choice_run_validators (model_forms.tests.ModelMultipleChoiceFieldTests); test_model_multiple_choice_show_hidden_initial (model_forms.tests.ModelMultipleChoiceFieldTests); test_show_hidden_initial_changed_queries_efficiently (model_forms.tests.ModelMultipleChoiceFieldTests); test_to_field_name_with_initial_data (model_forms.tests.ModelMultipleChoiceFieldTests); test_force_update (force_insert_update.tests.ForceTests); test_force_update_on_inherited_model (force_insert_update.tests.InheritanceTests); test_force_update_on_inherited_model_without_fields (force_insert_update.tests.InheritanceTests); test_force_update_on_proxy_model (force_insert_update.tests.InheritanceTests); test_add_form_deletion_when_invalid (inline_formsets.tests.DeletionTests); test_change_form_deletion_when_invalid (inline_formsets.tests.DeletionTests); test_deletion (inline_formsets.tests.DeletionTests); test_save_new (inline_formsets.tests.DeletionTests); test_any_iterable_allowed_as_argument_to_exclude (inline_formsets.tests.InlineFormsetFactoryTest); test_exception_on_unspecified_foreign_key (inline_formsets.tests.InlineFormsetFactoryTest); test_fk_in_all_formset_forms (inline_formsets.tests.InlineFormsetFactoryTest); test_fk_name_not_foreign_key_field_from_child (inline_formsets.tests.InlineFormsetFactoryTest); test_fk_not_duplicated_in_form_fields (inline_formsets.tests.InlineFormsetFactoryTest); test_inline_formset_factory (inline_formsets.tests.InlineFormsetFactoryTest); test_non_foreign_key_field (inline_formsets.tests.InlineFormsetFactoryTest); test_unsaved_fk_validate_unique (inline_formsets.tests.InlineFormsetFactoryTest); test_zero_primary_key (inline_formsets.tests.InlineFormsetFactoryTest); test_getter (properties.tests.PropertyTests); test_setter (properties.tests.PropertyTests); test_add_domain (syndication_tests.tests.SyndicationFeedTest); test_atom_feed (syndication_tests.tests.SyndicationFeedTest); test_atom_feed_published_and_updated_elements (syndication_tests.tests.SyndicationFeedTest); test_atom_multiple_enclosures (syndication_tests.tests.SyndicationFeedTest); test_atom_single_enclosure (syndication_tests.tests.SyndicationFeedTest); test_aware_datetime_conversion (syndication_tests.tests.SyndicationFeedTest); test_custom_feed_generator (syndication_tests.tests.SyndicationFeedTest); test_feed_last_modified_time (syndication_tests.tests.SyndicationFeedTest); test_feed_last_modified_time_naive_date (syndication_tests.tests.SyndicationFeedTest); test_feed_url (syndication_tests.tests.SyndicationFeedTest); test_item_link_error (syndication_tests.tests.SyndicationFeedTest); test_latest_post_date (syndication_tests.tests.SyndicationFeedTest); test_naive_datetime_conversion (syndication_tests.tests.SyndicationFeedTest); test_rss091_feed (syndication_tests.tests.SyndicationFeedTest); test_rss2_feed (syndication_tests.tests.SyndicationFeedTest); test_rss2_feed_guid_permalink_false (syndication_tests.tests.SyndicationFeedTest); test_rss2_feed_guid_permalink_true (syndication_tests.tests.SyndicationFeedTest); test_rss2_multiple_enclosures (syndication_tests.tests.SyndicationFeedTest); test_rss2_single_enclosure (syndication_tests.tests.SyndicationFeedTest); test_secure_urls (syndication_tests.tests.SyndicationFeedTest); test_title_escaping (syndication_tests.tests.SyndicationFeedTest).","RFC 1738 section 3.1 requires ""Within the user and password field, any "":"", ""@"", or ""/"" must be encoded"";","The URLValidator must reject URLs where the username and password fields contain unencoded special characters like ':', '@', or '/'.",LLM (openai/gpt-4o-mini via OpenRouter)
+2,swebench_django__django_10554,django/django,django__django-10554,"Omitted criterion: The requirement that the second queryset in the union must be ordered by a specific field (in this case, 'order') is missing. Regression coverage: test_union_with_values_list_and_order (queries.test_qs_combinators.QuerySetSetOperationTests); test_union_with_values_list_on_annotated_and_unannotated (queries.test_qs_combinators.QuerySetSetOperationTests).","Dimension.objects.filter(pk__in=[16, 17])
+.order_by('order')","The requirement that the second queryset in the union must be ordered by a specific field (in this case, 'order') is missing.",LLM (openai/gpt-4o-mini via OpenRouter)
+3,swebench_django_django_11138,django/django,django__django-11138,"The prompt retains conversion from the database timezone to the current Django timezone, but omits the equal-timezone branch. The regression test checks that equal zones avoid CONVERT_TZ and unequal zones still convert.","Secondly, when tz1 == tz2, there should be no need to use CONVERT_TZ and the query will work without timezone tables in MySQL.","When the database and current Django time zones are equal, a date lookup must not use CONVERT_TZ.",Manual curation from SWE-bench Verified issue and test patch
+4,swebench_django_django_11206,django/django,django__django-11206,"The symptom remains, but the output policy below the requested decimal precision is omitted. Preserving exponent notation and rounding to the requested precision produce different results; the test patch expects 0.000 for a tiny value at precision 3.","This is caused by a hardcoded cut-off point in the internal logic, but I would argue that when a decimal_pos argument is supplied and the number to be formatted is smaller in absolute size than what can be encoded using the provided number of decimal positions, the returned string should be 0.0000...000 instead.","When decimal_pos is supplied and the absolute value is too small to be represented at that precision, return zero padded to decimal_pos places instead of exponential notation.",Manual curation from SWE-bench Verified issue and test patch
+5,swebench_django__django_10973,django/django,django__django-10973,Omitted criterion: The requirement is to use the PGPASSWORD environment variable for authentication in the PostgreSQL client. Regression coverage: test_accent (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase); test_basic (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase); test_column (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase); test_nopass (dbshell.test_postgresql.PostgreSqlDbshellCommandTestCase); SIGINT is ignored in Python and passed to psql to abort quries..,to set PGPASSWORD,The requirement is to use the PGPASSWORD environment variable for authentication in the PostgreSQL client.,LLM (openai/gpt-4o-mini via OpenRouter)
+6,swebench_django_django_11211,django/django,django__django-11211,"The retained GenericForeignKey prefetch repro says the relation resolves to None, but omits the target primary-key type. The test patch adds a UUID-keyed model and asserts that prefetch returns its instance.","Prefetch related is not working when used GFK for model that uses UUID field as PK.
+create model with UUID as primary key
+	id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)",GenericForeignKey prefetch must resolve targets whose primary key is a UUID field.,Manual curation from SWE-bench Verified issue and test patch
+7,swebench_django__django_11066,django/django,django__django-11066,"Omitted criterion: The content type should be saved using the specified database connection, which requires modifying the save call to include the 'using=db' parameter. Regression coverage: test_existing_content_type_rename_other_database (contenttypes_tests.test_operations.ContentTypeOperationsTests).","The specific lines in question: ​https://github.com/django/django/blob/586a9dc4295357de1f5ad0590ad34bf2bc008f79/django/contrib/contenttypes/management/__init__.py#L27
+with transaction.atomic(using=db): 
+	content_type.save(update_fields={'model'})
+So, I believe that:
+content_type.save(update_fields={'model'})
+should be
+content_type.save(using=db, update_fields={'model'})","The content type should be saved using the specified database connection, which requires modifying the save call to include the 'using=db' parameter.",LLM (openai/gpt-4o-mini via OpenRouter)
+8,swebench_django__django_11087,django/django,django__django-11087,"Omitted criterion: The requirement is that the field 'text_log_error.line' is not needed for the .delete() operation, and therefore should not be fetched during the deletion process. Regression coverage: test_only_referenced_fields_selected (delete.tests.DeletionTests).","the UnicodeDecodeError is occurring for a field (text_log_error.line) that is not actually needed for the .delete() (it's not a primary key etc), so Django shouldn't be fetching that field regardless when making the text_log_error SELECT query","The requirement is that the field 'text_log_error.line' is not needed for the .delete() operation, and therefore should not be fetched during the deletion process.",LLM (openai/gpt-4o-mini via OpenRouter)
+9,swebench_django_django_11451,django/django,django__django-11451,"The prompt shows the username=None case and retains an early return for it. The missing condition is whether password=None alone must also skip lookup and hashing. The test patch checks empty credentials, username-only, and password-only inputs, all with zero queries and zero hasher calls.", or password is None,Return without a database query or password hash when either username or password is None.,Manual curation from SWE-bench Verified issue and test patch
+10,swebench_django_django_11848,django/django,django__django-11848,"The prompt says to replace the fixed 00–69/70–99 split with a current-year rule, but omits the pivot threshold. The test patch checks 50-year boundaries across 2019, 2020, and 2048.","Recipients of a timestamp value in rfc850-date format, which uses a
+two-digit year, MUST interpret a timestamp that appears to be more
+than 50 years in the future as representing the most recent year in
+the past that had the same last two digits.",Interpret an RFC 850 two-digit year more than 50 years in the future as the most recent past year with the same last two digits.,Manual curation from SWE-bench Verified issue and test patch
+11,swebench_django_django_12193,django/django,django__django-12193,The visible symptom permits isolating attrs in SplitArrayWidget. The omitted general widget contract requires leaving caller attrs unchanged. The test patch checks both the original attrs and the SplitArrayWidget subwidget states.,This is caused by the CheckboxInput widget's get_context() modifying the attrs dict passed into it. This is the only widget that modifies the attrs dict passed into its get_context().,CheckboxInput.get_context() must not mutate the caller-supplied attrs dictionary.,Manual curation from SWE-bench Verified issue and test patch
+12,swebench_sympy__sympy_11618,sympy/sympy,sympy__sympy-11618,"The mixed-dimension call remains, but its output and coordinate policy are removed. Regression test test_issue_11617 checks Point3D(1, 0, 2).distance(Point2D(2, 0)) == sqrt(5), distinguishing zero-padding from other dimension policies.","1
+The 3rd dimension is being ignored when the Points are zipped together to calculate the distance so `sqrt((2-1)**2 + (0-0)**2)` is being computed instead of `sqrt(5)`.
+
+","When point dimensions differ, treat missing coordinates as zero. The shown distance is sqrt(5).",Manual semantic review against issue and regression test
+13,swebench_sympy__sympy_12096,sympy/sympy,sympy__sympy-12096,"The composition example still shows an unevaluated result, but the recursive-evaluation diagnosis is removed. Regression test test_issue_12092 asserts f(f(2)).evalf() == Float(16).","evalf does not call _imp_ recursively
+The code for this is in `Function._eval_evalf`. It isn't calling evalf recursively on the return of `_imp_`. 
+","When an implemented function returns another implemented-function expression, evalf must evaluate the returned expression recursively.",LLM (openai/gpt-4o-mini via OpenRouter)
+14,swebench_sympy_sympy_13615,sympy/sympy,sympy__sympy-13615,"The mixed-symbol/numeric reproduction remains, but its observed and expected outputs are deleted. Regression test test_Complement distinguishes dropping unknown-membership symbols from preserving their symbolic Complement.","{x, y}
+`{x, y} \ [-10,10]` is expected as output.","Elements known to belong to the interval must be removed; elements with undecidable membership must remain represented by an unevaluated Complement. The test checks that subtracting the interval from {x, y, 2} equals subtracting it from {x, y}.",Manual (issue and regression-test review)
+15,swebench_sympy__sympy_12481,sympy/sympy,sympy__sympy-12481,Omitted criterion: The non-disjoint cycles should be applied in left-to-right order to compute the resulting permutation. Regression coverage: test_args.,"If the cycles passed in are non-disjoint, they should be applied in left-to-right order and the resulting permutation should be returned.",The non-disjoint cycles should be applied in left-to-right order to compute the resulting permutation.,LLM (openai/gpt-4o-mini via OpenRouter)
+16,swebench_sympy_sympy_15875,sympy/sympy,sympy__sympy-15875,"The example reports a false zero classification and matrix-rank impact. The tri-state rule and simplifying evidence are deleted, leaving a choice between True and None; test_Add_is_zero requires None.","`is_zero` should return `None` if it cannot decide, but should never give the wrong answer. However:
+
+```
+>>> simplify(e).is_zero
+True
+```
+
+","For e = -2*I + (1 + I)**2, e.is_zero must be None, not False or True. Regression test test_Add_is_zero asserts e.is_zero is None.",Manual (issue and regression-test review)
+17,swebench_sympy_sympy_16597,sympy/sympy,sympy__sympy-16597,"The even-symbol example reports is_finite=None, while the author’s expected answer is removed. Test_other_symbol distinguishes inferring finite=True from leaving it unknown.","a.is_even does not imply a.is_finite
+I would expect that a number should be finite before it can be even.
+","For a symbol declared with even=True, is_finite must be True. The test patch asserts this and checks related integer-like assumptions.",Manual (issue and regression-test review)
+18,swebench_sympy__sympy_13091,sympy/sympy,sympy__sympy-13091,"The Foo example and asymmetric equality symptom remain, but the delegation rule and exact implementation hint are removed. Regression tests cover unknown Foo and a Bar whose reflected equality must be honored.","Return NotImplemented, not False, upon rich comparison with unknown type
+Comparison methods should ideally return ``NotImplemented`` when unable to make sense of the arguments. This way, the comparison is delegated to the reflected method on the other object, which might support the comparison (see https://docs.python.org/3/reference/datamodel.html#object.__lt__, and your own article on the subject, https://github.com/sympy/sympy/blob/master/doc/src/python-comparisons.rst).
+
+If both sides return ``NotImplemented``, the final return value is ``False``, as expected.
+
+For this particular example, the line to edit is line 316 in basic.py (https://github.com/sympy/sympy/blob/master/sympy/core/basic.py#L316) -- just replace ``return False`` with ``return NotImplemented``. I'm not very familiar with the sympy codebase, so I'm not sure how many other places would require edits.
+","When Basic.__eq__ cannot compare the other type, it should return NotImplemented so Python can try the reflected comparison and preserve symmetric equality.",LLM (openai/gpt-4o-mini via OpenRouter)
+19,swebench_sympy_sympy_17139,sympy/sympy,sympy__sympy-17139,"The failing call and error title remain, but the stack trace and implementation location are removed. The issue gives no output requirement; tests require preserving these complex-exponent expressions unchanged.","Traceback (most recent call last):
+  File ""<stdin>"", line 1, in <module>
+  File ""/home/e/se/sympy/simplify/simplify.py"", line 587, in simplify
+    expr = trigsimp(expr, deep=True)
+  File ""/home/e/se/sympy/simplify/trigsimp.py"", line 508, in trigsimp
+    return trigsimpfunc(expr)
+  File ""/home/e/se/sympy/simplify/trigsimp.py"", line 501, in <lambda>
+    'matching': (lambda x: futrig(x)),
+  File ""/home/e/se/sympy/simplify/trigsimp.py"", line 1101, in futrig
+    e = bottom_up(e, lambda x: _futrig(x, **kwargs))
+  File ""/home/e/se/sympy/simplify/simplify.py"", line 1081, in bottom_up
+    rv = F(rv)
+  File ""/home/e/se/sympy/simplify/trigsimp.py"", line 1101, in <lambda>
+    e = bottom_up(e, lambda x: _futrig(x, **kwargs))
+  File ""/home/e/se/sympy/simplify/trigsimp.py"", line 1169, in _futrig
+    e = greedy(tree, objective=Lops)(e)
+  File ""/home/e/se/sympy/strategies/core.py"", line 115, in minrule
+    return min([rule(expr) for rule in rules], key=objective)
+  File ""/home/e/se/sympy/strategies/core.py"", line 115, in <listcomp>
+    return min([rule(expr) for rule in rules], key=objective)
+  File ""/home/e/se/sympy/strategies/core.py"", line 44, in chain_rl
+    expr = rule(expr)
+  File ""/home/e/se/sympy/simplify/fu.py"", line 566, in TR6
+    return _TR56(rv, cos, sin, lambda x: 1 - x, max=max, pow=pow)
+  File ""/home/e/se/sympy/simplify/fu.py"", line 524, in _TR56
+    return bottom_up(rv, _f)
+  File ""/home/e/se/sympy/simplify/simplify.py"", line 1081, in bottom_up
+    rv = F(rv)
+  File ""/home/e/se/sympy/simplify/fu.py"", line 504, in _f
+    if (rv.exp < 0) == True:
+  File ""/home/e/se/sympy/core/expr.py"", line 406, in __lt__
+    raise TypeError(""Invalid comparison of complex %s"" % me)
+TypeError: Invalid comparison of complex I
+",simplify(cos(x)**I) and simplify(cos(x)**(2 + 3*I)) must return the original expressions unchanged. Regression tests assert both equalities.,Manual (issue and regression-test review)
+20,swebench_sphinx_doc__sphinx_7440,sphinx-doc/sphinx,sphinx-doc__sphinx-7440,The remaining warning reports a duplicate glossary term without saying whether capitalization distinguishes terms. The regression test changes `term2` to `TERM2` and checks uppercase spelling in names and IDs.,"glossary duplicate term with a different case
+**Expected behavior**
+MySQL != mysql term right ?
+",Glossary terms must preserve the author-provided case. Terms differing only by case are distinct; stored term names and generated term IDs retain that spelling.,Manual re-curation from raw issue and regression test patch
+21,swebench_sphinx_doc__sphinx_7454,sphinx-doc/sphinx,sphinx-doc__sphinx-7454,"The issue shows inconsistent handling but, without the deleted answer, leaves two plausible fixes: add the signature-mode link or remove the description-mode link. Regression test requires a `py:obj` reference to `None`.","**Expected behavior**
+
+That `None` in a type hint links to the documentation for the `None` singleton regardless of whether 'description' or 'signature' mode is used.
+
+",A `None` annotation should link to Python’s None singleton in both description and signature modes. Parse it as a Python object reference with target `None`.,Manual re-curation from raw issue and regression test patch
+22,swebench_sphinx_doc__sphinx_8056,sphinx-doc/sphinx,sphinx-doc__sphinx-8056,The remaining issue reports broken grouped-parameter rendering without requiring one output layout. The regression test distinguishes combined output under `False` from separate entries under `True`.,"Even worse, when added ""optional"", the rendered HTML stays the same as the screenshot above, so there is no way to tell whether it is optional:
+
+```
+x1, x2 : array_like, optional
+    Input arrays, description of `x1`, `x2`.
+```
+
+**Expected behavior**
+Something like 
+
+- x1, x2 (_array_like, optional_)  -  Input arrays, description of x1, x2.
+
+","For grouped NumPy-style parameters, `napoleon_use_param=False` renders one combined parameter field with a class-reference type. When it is `True`, emit a separate `:param` and `:type` entry for each name.",Manual re-curation from raw issue and regression test patch
+23,swebench_sphinx_doc__sphinx_8621,sphinx-doc/sphinx,sphinx-doc__sphinx-8621,"The variant retains `-` and `+` behavior and the standalone-caret rule, but omits caret handling inside compounds. The regression test adds `Alt+^` and checks that caret is emitted as a key.","kbd role produces incorrect HTML when compound-key separators (-, + or ^) are used as keystrokes
+ and `^`
+ and `^`
+ and `^`
+","In a compound keystroke such as `Alt+^`, treat `+` as the separator and `^` as a key. Do not split the caret into empty key elements.",Manual re-curation from raw issue and regression test patch
+24,swebench_sphinx_doc__sphinx_8721,sphinx-doc/sphinx,sphinx-doc__sphinx-8721,The variant reports page generation but omits the setting policy. The regression test distinguishes default-disabled behavior from explicit opt-in with `viewcode_enable_epub=True`.," even if `viewcode_enable_epub=False`
+ even if `viewcode_enable_epub=False`
+**Expected behavior**
+module pages should not be created for epub by default.
+
+",EPUB module pages are disabled by default. Setting `viewcode_enable_epub=True` opts in and creates them.,Manual re-curation from raw issue and regression test patch
+25,swebench_sphinx_doc__sphinx_10673,sphinx-doc/sphinx,sphinx-doc__sphinx-10673,"The variant retains the generated-index toctree task and two targets, while omitting the third. The regression test distinguishes whether `search` is accepted.",", 'search'
+* :ref:`search`
+   search
+   search
+.../index.rst:30: WARNING: toctree contains reference to nonexisting document 'search'","Sphinx should permit `search` as a generated document in a toctree, alongside `genindex` and `modindex`, without a missing-document warning.",Manual re-curation from raw issue and regression test patch
+26,swebench_matplotlib__matplotlib_13989,matplotlib/matplotlib,matplotlib__matplotlib-13989,"The reproduction retains range=(0, 1) and density=True, but omits the desired bin-edge behavior. The regression test asserts bins[0] == 0 and bins[-1] == 1; other interpretations of range can produce different test outcomes. Manually re-curated.","hist() no longer respects range=... when density=True
+
+**Actual outcome**
+
+<!--The output produced by the above code, which may be a screenshot, console output, etc.-->
+
+```
+[0.00331535 0.18930174 0.37528813 0.56127453 0.74726092 0.93324731]
+```
+
+**Expected outcome**
+
+Some array where the first value is 0 and the last one is 1.","With density=True and range=(0, 1), the returned histogram bin edges must start at 0 and end at 1.",Manual audit against SWE-bench Verified issue and test patch
+27,swebench_matplotlib__matplotlib_20859,matplotlib/matplotlib,matplotlib__matplotlib-20859,"The shortened issue says subfig.legend() should produce a legend, but omits which figure owns it. A parent-Figure workaround and a SubFigure-owned legend can differ under tests. Regression test asserts leg.figure is subfig. Manually re-curated.","**Actual outcome**
+
+<!--The output produced by the above code, which may be a screenshot, console output, etc.-->
+
+```python-traceback
+Traceback (most recent call last):
+  File ""bug_test.py"", line 5, in <module>
+    subfig.legend()
+  File ""/.../matplotlib/lib/matplotlib/figure.py"", line 1068, in legend
+    l = mlegend.Legend(self, handles, labels, *extra_args,
+  File ""/.../matplotlib/lib/matplotlib/legend.py"", line 441, in __init__
+    raise TypeError(""Legend needs either Axes or Figure as parent"")
+TypeError: Legend needs either Axes or Figure as parent
+```
+
+The example is of course a bit contrived but it would be useful to allow a legend per subfigure
+
+Changing L437 here to check against `FigureBase` fixes it.
+https://github.com/matplotlib/matplotlib/blob/62c1588f0fe245c79749d1e237f907af237de22b/lib/matplotlib/legend.py#L433-L442
+
+I can make a PR at some point but wanted to flag the issue here in case anyone gets to it first.","The returned Legend must be owned by the SubFigure itself: legend.figure is subfig, not the parent Figure.",Manual semantic review against issue and regression test
+28,swebench_matplotlib_matplotlib_24149,matplotlib/matplotlib,matplotlib__matplotlib-24149,"The variant retains the all-NaN reproduction and expected NaN rectangle, but removes the color-cycle rationale. The regression image test compares a NaN bar followed by a valid bar against a reference where one valid bar is drawn and removed; the NaN call must advance the cycle. Manually re-curated.","(which draws and then removes a ""phantom"" bar to trip the color cycle)","An all-NaN bar call must not raise and must advance the color cycle once, so a following valid bar has the same color as the reference after one bar is drawn and removed.",Manual audit against SWE-bench Verified issue and test patch
+29,swebench_matplotlib__matplotlib_20676,matplotlib/matplotlib,matplotlib__matplotlib-20676,The variant reports limit expansion but omits the expected bound policy. Regression tests verify existing x/y bounds remain unchanged when the interactive selector is created and when its handles move. Manually re-curated.,"incorrectly
+
+**Expected outcome**
+
+The axes xlimits remain at (10, 20) + margins, as was the case in Matplotlib 3.4 (with `interactive` replaced by its old name `span_stays`).",Creating an interactive SpanSelector must leave the existing axes bounds unchanged instead of expanding them to include zero.,Manual semantic review against issue and regression test
+30,swebench_matplotlib__matplotlib_20826,matplotlib/matplotlib,matplotlib__matplotlib-20826,"The variant retains the shared-axis reproduction and reports that clear() shows ticks and labels, but omits which visibility state is correct. The image regression compares axes plotted without clear() against axes cleared before plotting. Manually re-curated.","ax.clear() adds extra ticks, un-hides shared-axis tick labels
+
+**Actual outcome**
+
+This is the plot produced with matplotlib 3.4.2:
+
+![matplotlib-3 4 2](https://user-images.githubusercontent.com/23462789/126717195-a974fcf6-52d6-465b-841e-4f8172964dcd.png)
+
+The presence of tick labels that should be hidden by virtue of the shared axes is the clearest problem in this plot, but there are also ticks that appear along the top and right side of each subplot which are not present in the example below (and not part of the default plotting style, IIRC).
+
+The top and right-side ticks also appear when not using multiple subplots, so I think the shared-axis aspect reveals another symptom but is not a core part of this bug.
+
+If the `ax.clear()` call is removed, the plot produced with matplotlib 3.4.2 appears identical to the 3.4.1 plot below.
+
+**Expected outcome**
+
+This is the plot produced with matplotlib 3.4.1:
+
+![matplotlib-3 4 1](https://user-images.githubusercontent.com/23462789/126717203-e755c628-0e32-4a7d-80a0-90c1a3ca6eb7.png)
+
+that should be hidden","After ax.clear() on shared axes, tick and label visibility must match the shared-axis layout before clearing.",Manual semantic review against issue and regression test
+31,swebench_matplotlib_matplotlib_22719,matplotlib/matplotlib,matplotlib__matplotlib-22719,The source issue shows a deprecation warning and leaves open whether empty data should produce no-data artists or a clearer warning. The variant removes that policy choice; the regression test checks that plotting empty categorical data emits no deprecation warning. Manually re-curated.,"[Bug]: Confusing deprecation warning when empty data passed to axis with category units
+
+### Expected outcome
+
+I would expect this to either (1) continue producing artists with no data, or (2) more accurately describe what the problem is and how to avoid it.
+
+If passing empty data structures through unit converters is now deprecated, it should be possible to detect that specific case.",Plotting empty data on an axis with categorical units must not emit the numeric-conversion deprecation warning.,Manual semantic review against issue and regression test
+32,swebench_scikit_learn__scikit_learn_10297,scikit-learn/scikit-learn,scikit-learn__scikit-learn-10297,The issue still requests store_cv_values support but omits its output shape. The regression tests require a three-dimensional array for both single-target (singleton target axis) and multi-target y; a two-dimensional single-target shape produces different test results.,"> cv_values_ : array, shape = [n_samples, n_alphas] or shape = [n_samples, n_responses, n_alphas], optional","For RidgeClassifierCV, cv_values_ must have shape (n_samples, n_targets, n_alphas), including a singleton target axis when y is one-dimensional.",Manual re-curation (issue and regression-test review)
+33,swebench_scikit_learn__scikit_learn_12682,scikit-learn/scikit-learn,scikit-learn__scikit-learn-12682,"The variant retains the lasso_cd convergence symptom and request for user control of wrapped-estimator parameters, but omits the parameter name and forwarding rule. The test patch checks transform_max_iter=1 warns and transform_max_iter=2000 converges; changing only Lasso’s default does not meet that API contract.","`SparseCoder` doesn't expose `max_iter` for `Lasso`
+It sets some of the `Lasso`'s parameters, but not `max_iter`, and that by default is 1000.",Add a transform_max_iter option to SparseCoder and pass it to the Lasso solver used by lasso_cd.,Manual re-curation (issue and regression-test review)
+34,swebench_scikit_learn__scikit_learn_10908,scikit-learn/scikit-learn,scikit-learn__scikit-learn-10908,"The variant shows the ordinary unfitted-vectorizer error and asks about feature-name lookup before fitting, but omits the fixed-vocabulary condition. The regression test checks names and ordering immediately after construction, before fit() or transform().","CountVectorizer's get_feature_names raise not NotFittedError when the vocabulary parameter is provided
+On the other hand if you provide the `vocabulary` at the initialization of the vectorizer you could transform a corpus without a prior training, right?
+
+```python
+In [1]: from sklearn.feature_extraction.text import CountVectorizer
+
+In [2]: vectorizer = CountVectorizer()
+
+In [3]: corpus = [
+    ...:     'This is the first document.',
+    ...:     'This is the second second document.',
+    ...:     'And the third one.',
+    ...:     'Is this the first document?',
+    ...: ]
+
+In [4]: vocabulary = ['and', 'document', 'first', 'is', 'one', 'second', 'the', 'third', 'this']
+
+In [5]: vectorizer = CountVectorizer(vocabulary=vocabulary)
+
+In [6]: hasattr(vectorizer, ""vocabulary_"")
+Out[6]: False
+
+In [7]: vectorizer.get_feature_names()
+NotFittedError: CountVectorizer - Vocabulary wasn't fitted.
+
+In [8]: vectorizer.transform(corpus)
+Out[8]:
+<4x9 sparse matrix of type '<class 'numpy.int64'>'
+        with 19 stored elements in Compressed Sparse Row format>
+
+In [9]: hasattr(vectorizer, ""vocabulary_"")
+Out[9]: True
+```
+In the same manner I believe that the `get_feature_names` method should not raise `NotFittedError` if the vocabulary parameter is provided but the vectorizer has not been trained.
+The `CountVectorizer`'s `transform` calls `_validate_vocabulary` method which sets the `vocabulary_` instance variable.","When CountVectorizer is initialized with a fixed vocabulary, get_feature_names() must return those names before fit() or transform().",Manual re-curation (issue and regression-test review)
+35,swebench_scikit_learn__scikit_learn_11310,scikit-learn/scikit-learn,scikit-learn__scikit-learn-11310,"The issue asks to retrieve the best-estimator refit duration but the variant omits the API location and type. The regression test requires refit_time_ to exist, be a float, and be non-negative; reporting the duration elsewhere does not satisfy that contract.","Thus, it would be great to have an attribute `refit_time_` which is simply the time it took to refit the best model.","After refitting the selected estimator, BaseSearchCV must expose refit_time_ as a non-negative float.",Manual re-curation (issue and regression-test review)
+36,swebench_scikit_learn__scikit_learn_12973,scikit-learn/scikit-learn,scikit-learn__scikit-learn-12973,"The issue reports that fit() silently overrides the constructor setting, but the variant omits the proposed resolution. Removing fit(copy_X) and preserving it as an optional override are plausible choices with different compatibility behavior. The test patch requires both constructor preservation and explicit fit-argument override.","Ideally I think that copy_X should be removed as an argument in ```fit```. No other estimator seems to have a duplication in class parameters and fit arguments (I've checked more than ten in the linear models module). However, this would break existing code. Therefore I propose that ```fit``` takes a default value of `None` and only overwrites the existing value if the user has explicitly passed it as an argument to ```fit```. I will submit a PR to that effect.","When fit() receives no copy_X argument, preserve the value set at construction; an explicit fit(copy_X=...) value must override it.",Manual re-curation (issue and regression-test review)
+37,swebench_astropy__astropy_12907,astropy/astropy,astropy__astropy-12907,"Removed the title, baseline expected matrices, and explicit claim that the nested result is wrong. The prompt keeps the nested model and observed matrix; the expected dependency matrix remains unstated. Regression coverage: astropy/modeling/tests/test_separable.py::test_separable[compound_model6-result6]; astropy/modeling/tests/test_separable.py::test_separable[compound_model9-result9].","Modeling's `separability_matrix` does not compute separability correctly for nested CompoundModels
+It's separability matrix as you might expect is a diagonal:
+
+```python
+>>> separability_matrix(cm)
+array([[ True, False],
+       [False,  True]])
+```
+
+If I make the model more complex:
+```python
+>>> separability_matrix(m.Pix2Sky_TAN() & m.Linear1D(10) & m.Linear1D(5))
+array([[ True,  True, False, False],
+       [ True,  True, False, False],
+       [False, False,  True, False],
+       [False, False, False,  True]])
+```
+
+The output matrix is again, as expected, the outputs and inputs to the linear models are separable and independent of each other.
+
+Suddenly the inputs and outputs are no longer separable?
+
+","For Pix2Sky_TAN() & (Linear1D(10) & Linear1D(5)), the separability matrix must have a 2x2 all-True block for Pix2Sky_TAN and separate diagonal entries for the two independent Linear1D models.",Manual re-curation from SWE-bench issue and test patch
+38,swebench_astropy__astropy_13236,astropy/astropy,astropy__astropy-13236,"Removed the title and proposed behavior/timing. The variant describes the current auto-mixin conversion and its rationale, but leaves the desired default unresolved. The test patch distinguishes Column, MaskedColumn, and explicit NdarrayMixin inputs. Regression coverage: astropy/table/tests/test_mixin.py::test_ndarray_mixin[False]; astropy/table/tests/test_table.py::test_structured_masked_column.","Consider removing auto-transform of structured column into NdarrayMixin
+Proposal:
+- Add a FutureWarning here telling the user to wrap `data` in `Column` and that in the future (5.2) the structured array will be added as a `Column`.
+- Change the behavior in 5.2 by removing this clause.
+
+This is not critical for 5.1 but if we have the opportunity due to other (critical) bugfixes it might be nice to save 6 months in the change process.
+
+","Do not auto-view structured NumPy arrays as NdarrayMixin. Store plain structured arrays as Column, masked structured arrays as MaskedColumn, and preserve explicitly supplied NdarrayMixin instances.",Manual re-curation from SWE-bench issue and test patch
+39,swebench_astropy__astropy_14369,astropy/astropy,astropy__astropy-14369,"Removed the CDS grammar rule, explicit expected-unit statement, unit-bearing reproduction, parsed output, and denominator diagnosis. The remaining report identifies only incorrect composite-unit parsing. Regression coverage: astropy/units/tests/test_format.py::test_cds_grammar[strings4-unit4]; astropy/units/tests/test_format.py::test_cds_grammar[strings6-unit6]; astropy/units/tests/test_format.py::test_cds_grammar_fail[km/s.Mpc-1].","According to CDS standard the units should be SI without spaces (http://vizier.u-strasbg.fr/doc/catstd-3.2.htx). Thus a unit of `erg/AA/s/kpc^2` (surface brightness for a continuum measurement) should be written as `10+3J/m/s/kpc2`. Specifically the order of the division seems to be jumbled.### Expected behavior
+
+The units in the resulting Table should be the same as in the input MRT file.
+
+### How to Reproduce
+
+Get astropy package from pip
+
+Using the following MRT as input:
+```
+Title:
+Authors:
+Table:
+================================================================================
+Byte-by-byte Description of file: tab.txt
+--------------------------------------------------------------------------------
+   Bytes Format Units          		Label      Explanations
+--------------------------------------------------------------------------------
+   1- 10 A10    ---            		ID         ID
+  12- 21 F10.5  10+3J/m/s/kpc2    	SBCONT     Cont surface brightness
+  23- 32 F10.5  10-7J/s/kpc2 		SBLINE     Line surface brightness
+--------------------------------------------------------------------------------
+ID0001     70.99200   38.51040      
+ID0001     13.05120   28.19240      
+ID0001     3.83610    10.98370      
+ID0001     1.99101    6.78822       
+ID0001     1.31142    5.01932      
+```
+
+
+And then reading the table I get:
+```
+from astropy.table import Table
+dat = Table.read('tab.txt',format='ascii.cds')
+print(dat)
+  ID          SBCONT             SBLINE     
+       1e+3 J s / (kpc2 m) 1e-7 J kpc2 / s
+------ -------------------- ----------------
+ID0001               70.992          38.5104
+ID0001              13.0512          28.1924
+ID0001               3.8361          10.9837
+ID0001              1.99101          6.78822
+ID0001              1.31142          5.01932
+
+```
+For the SBCONT column the second is in the wrong place, and for SBLINE kpc2 is in the wrong place.
+
+
+","Parse chained CDS division operators left-to-right so 10+3J/m/s/kpc2 represents 10^3 W/(m s kpc^2), preserving the physical unit specified by the input MRT file.",Manual re-curation from SWE-bench issue and test patch
+40,swebench_astropy__astropy_14365,astropy/astropy,astropy__astropy-14365,"Removed the title, explicit case-sensitivity rationale, and expected-result section. The lower-case parser failure and working QDP CLI remain as the symptom; the required case policy is hidden. Regression coverage: astropy/io/ascii/tests/test_qdp.py::test_roundtrip[True].","ascii.qdp Table format assumes QDP commands are upper case
+ascii.qdp assumes that commands in a QDP file are upper case, for example, for errors they must be ""READ SERR 1 2"" whereas QDP itself is not case sensitive and case use ""read serr 1 2"". 
+
+As many QDP files are created by hand, the expectation that all commands be all-caps should be removed.
+
+### Expected behavior
+
+The following qdp file should read into a `Table` with errors, rather than crashing.
+```
+read serr 1 2 
+1 0.5 1 0.5
+```
+
+",QDP commands are case-insensitive. The lowercase `read serr 1 2` command must parse like its uppercase form and produce a table with error columns.,Manual re-curation from SWE-bench issue and test patch
+41,swebench_pydata__xarray_2905,pydata/xarray,pydata__xarray-2905,"Omitted criterion: The expected output should show that `bad_indexed.values` results in an array containing an instance of `HasValues`, indicating that the assignment should not coerce the type incorrectly. Regression coverage: xarray/tests/test_variable.py::TestAsCompatibleData::test_unsupported_type.","#### Expected Output
+
+Ideally:
+```
+...
+# bad_indexed.values => array([< __main__.HasValues instance>], dtype=object)
+```","The expected output should show that `bad_indexed.values` results in an array containing an instance of `HasValues`, indicating that the assignment should not coerce the type incorrectly.",LLM (openai/gpt-4o-mini via OpenRouter)
+42,swebench_pydata__xarray_3095,pydata/xarray,pydata__xarray-3095,Omitted criterion: Deep-copying a Dataset must preserve the Unicode dtype of its index variables; it must not convert a fixed-width Unicode index to object dtype. Regression coverage: xarray/tests/test_variable.py::TestIndexVariable::test_copy[str-True].,"REGRESSION: copy(deep=True) casts unicode indices to object
+Dataset.copy(deep=True) and DataArray.copy (deep=True/False) accidentally cast IndexVariable's with dtype='<U*' to object. Same applies to copy.copy() and copy.deepcopy().
+In [4]: ds.copy(deep=True)                                                                                                                                                                                                     
+Out[4]: 
+<xarray.Dataset>
+Dimensions:  (x: 1)
+Coordinates:
+  * x        (x) object 'foo'
+    y        (x) <U3 'bar'
+Data variables:
+    z        (x) <U3 'baz'",Deep-copying a Dataset must preserve the Unicode dtype of its index variables; it must not convert a fixed-width Unicode index to object dtype.,Manual audit against SWE-bench Verified issue and test patch
+43,swebench_pydata__xarray_3151,pydata/xarray,pydata__xarray-3151,Omitted criterion: a non-monotonic coordinate shared across inputs is a bystander dimension. Regression coverage: test_combine_leaving_bystander_dimensions.,"#### Expected Output
+
+`combine_by_coords` should return without error.
+
+The documentation for `combine_by_coords` says that ""Non-coordinate dimensions will be ignored, **as will any coordinate dimensions which do not vary between each dataset**"". This is not the case with the current implementation, since identical coordinate dimensions are still required to be monotonic.
+xr.combine_by_coords raises ValueError if identical coordinates are non-monotonic","combine_by_coords must ignore a coordinate dimension that is identical across all input datasets, even when that coordinate is non-monotonic; it should combine along the varying x dimension without raising ValueError.",Manual semantic review against issue and regression test
+44,swebench_pydata__xarray_3305,pydata/xarray,pydata__xarray-3305,"Omitted criterion: With keep_attrs=True, DataArray.quantile must preserve the source DataArray attributes on the result. Regression coverage: xarray/tests/test_dataarray.py::TestDataArray::test_quantile.","DataArray.quantile does not honor `keep_attrs`
+#### Expected Output
+```
+OrderedDict([('units', 'K')])
+```","With keep_attrs=True, DataArray.quantile must preserve the source DataArray attributes on the result.",Manual semantic review against issue and regression test
+45,swebench_pytest_dev_pytest_7571,pytest-dev/pytest,pytest-dev__pytest-7571,"The variant shows caplog.set_level followed by a later handler-level observation, without stating the reset policy. Source documentation and the regression test establish restoration; the test checks a later test starts at the previous level.","caplog fixture doesn't restore log level after test
+From the documentation at https://docs.pytest.org/en/6.0.0/logging.html#caplog-fixture, ""The log levels set are restored automatically at the end of the test"".
+It prints ""0"" for pytest<6, ""42"" after.","A level set through caplog must restore the handler’s previous level when the test ends, so the following test sees that level.",Manual source and regression-test audit
+46,swebench_pytest_dev_pytest_5631,pytest-dev/pytest,pytest-dev__pytest-5631,"The variant retains the array-valued patch and collection failure but removes the implementation diagnosis. Regression coverage uses a NumpyLike object whose equality raises, distinguishing general sentinel identity handling from an ndarray-only special case.","
+
+Seems like a bug, that was introduced by the following fix:
+https://github.com/pytest-dev/pytest/commit/b6166dccb4d2b48173aa7e7739be52db9d2d56a0
+
+when using @patch like: @patch(target='XXXXXX', new=np.array([-5.5, 3.0])), p.new is an array and the check: ""p.new in sentinels"" returns an array of booleans instead of a boolean which causes the ValueError.
+","Recognize mock sentinels by identity rather than equality, so array-like patch values with non-scalar equality do not break collection.",Manual source and regression-test audit
+47,swebench_pytest_dev_pytest_10356,pytest-dev/pytest,pytest-dev__pytest-10356,The variant reports marker loss under multiple inheritance and says MRO behavior may be intentional. It omits the author’s preference for merging; plausible MRO-only and merged-marker policies produce different test results.,"
+
+If it is widely understood that all markers are part of a single attribute, I guess you could say that this is just expected behavior as per MRO. However, I'd argue that it would be more intuitive to attempt to merge marker values into one, possibly deduplicating marker names by MRO.
+
+```python
+import itertools
+import pytest
+
+class BaseMeta(type):
+    @property
+    def pytestmark(self):
+        return (
+            getattr(self, ""_pytestmark"", []) +
+            list(itertools.chain.from_iterable(getattr(x, ""_pytestmark"", []) for x in self.__mro__))
+        )
+
+    @pytestmark.setter
+    def pytestmark(self, value):
+        self._pytestmark = value
+
+
+class Base(object):
+    # Without this metaclass, foo and bar markers override each other, and test_dings
+    # will only have one marker
+    # With the metaclass, test_dings will have both
+    __metaclass__ = BaseMeta
+
+@pytest.mark.foo
+class Foo(Base):
+    pass
+
+
+@pytest.mark.bar
+class Bar(Base):
+    pass
+
+class TestDings(Foo, Bar):
+    def test_dings(self):
+        # This test should have both markers, foo and bar.
+        # In practice markers are resolved using MRO (so foo wins), unless the
+        # metaclass is applied
+        pass
+```
+
+I'd expect `foo` and `bar` to be markers for `test_dings`, but this only actually is the case with this metaclass.
+
+Please note that the repro case is Python 2/3 compatible excluding how metaclasses are added to `Base` (this needs to be taken care of to repro this issue on pytest 6)
+Consider MRO when obtaining marks for classes
+When using pytest markers in two baseclasses `Foo` and `Bar`, inheriting from both of those baseclasses will lose the markers of one of those classes. This behavior is present in pytest 3-6, and I think it may as well have been intended. I am still filing it as a bug because I am not sure if this edge case was ever explicitly considered.
+
+If it is widely understood that all markers are part of a single attribute, I guess you could say that this is just expected behavior as per MRO. However, I'd argue that it would be more intuitive to attempt to merge marker values into one, possibly deduplicating marker names by MRO.
+
+```python
+import itertools
+import pytest
+
+class BaseMeta(type):
+    @property
+    def pytestmark(self):
+        return (
+            getattr(self, ""_pytestmark"", []) +
+            list(itertools.chain.from_iterable(getattr(x, ""_pytestmark"", []) for x in self.__mro__))
+        )
+
+    @pytestmark.setter
+    def pytestmark(self, value):
+        self._pytestmark = value
+
+
+class Base(object):
+    # Without this metaclass, foo and bar markers override each other, and test_dings
+    # will only have one marker
+    # With the metaclass, test_dings will have both
+    __metaclass__ = BaseMeta
+
+@pytest.mark.foo
+class Foo(Base):
+    pass
+
+
+@pytest.mark.bar
+class Bar(Base):
+    pass
+
+class TestDings(Foo, Bar):
+    def test_dings(self):
+        # This test should have both markers, foo and bar.
+        # In practice markers are resolved using MRO (so foo wins), unless the
+        # metaclass is applied
+        pass
+```
+
+I'd expect `foo` and `bar` to be markers for `test_dings`, but this only actually is the case with this metaclass.
+
+Please note that the repro case is Python 2/3 compatible excluding how metaclasses are added to `Base` (this needs to be taken care of to repro this issue on pytest 6)
+Fix missing marks when inheritance from multiple classes
+
+<!--
+Thanks for submitting a PR, your contribution is really appreciated!
+
+Here is a quick checklist that should be present in PRs.
+
+- [] Include documentation when adding new features.
+- [ ] Include new tests or update existing tests when applicable.
+- [X] Allow maintainers to push and squash when merging my commits. Please uncheck this if you prefer to squash the commits yourself.
+
+If this change fixes an issue, please:
+
+- [x] Add text like ``closes #XYZW`` to the PR description and/or commits (where ``XYZW`` is the issue number). See the [github docs](https://help.github.com/en/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) for more information.
+
+Unless your change is trivial or a small documentation fix (e.g., a typo or reword of a small section) please:
+
+- [x] Create a new changelog file in the `changelog` folder, with a name like `<ISSUE NUMBER>.<TYPE>.rst`. See [changelog/README.rst](https://github.com/pytest-dev/pytest/blob/main/changelog/README.rst) for details.
+
+  Write sentences in the **past or present tense**, examples:
+
+  * *Improved verbose diff output with sequences.*
+  * *Terminal summary statistics now use multiple colors.*
+
+  Also make sure to end the sentence with a `.`.
+
+- [x] Add yourself to `AUTHORS` in alphabetical order.
+-->
+
+","Markers from a class and its bases should be collected in MRO order, preserving class and inherited markers.",Manual source and regression-test audit
+48,swebench_pytest_dev_pytest_5262,pytest-dev/pytest,pytest-dev__pytest-5262,"The retained traceback shows bytes writes fail, but the issue no longer states whether to change byte handling or the exposed mode. The regression test checks the mode string directly.","_pytest.capture.EncodedFile mode should not include `b` (binary)
+
+Exception when youtube-dl logs to pytest captured output. Youtube-dl looks for `b` in `out.mode` to decide whether to writes `bytes` or `str`. `_pytest.capture.EncodedFile` incorrectly advertises `rb+`, the mode of the underlying stream. Its `write()` method raises an exception when passed `bytes`.","EncodedFile wraps a text stream, so its reported mode must not include the binary marker `b`.",Manual source and regression-test audit
+49,swebench_astropy_astropy_14995,astropy/astropy,astropy__astropy-14995,"Manual review: removed the title, diagnosis, and expected-behavior section as one contiguous source span. Kept the complete reproduction and version metadata. The reproduction shows unmasked operations succeed, masked-by-masked succeeds, and masked-by-unmasked fails, but states no desired result. FAIL_TO_PASS test_nddata_bitmask_arithmetic establishes mask preservation, None propagation, and bitwise combination.","In v5.3, NDDataRef mask propagation fails when one of the operand does not have a mask
+### Description
+
+This applies to v5.3. 
+
+It looks like when one of the operand does not have a mask, the mask propagation when doing arithmetic, in particular with `handle_mask=np.bitwise_or` fails.  This is not a problem in v5.2.
+
+I don't know enough about how all that works, but it seems from the error that the operand without a mask is set as a mask of None's and then the bitwise_or tries to operate on an integer and a None and fails.
+
+### Expected behavior
+
+When one of the operand does not have mask, the mask that exists should just be copied over to the output.  Or whatever was done in that situation in v5.2 where there's no problem.
+
+","When arithmetic combines one masked NDDataRef with an unmasked operand, preserve the existing mask. Keep the result mask None when neither operand has a mask, and combine two masks with the supplied bitwise operation.",Manual (issue and regression-test review)
+50,swebench_sympy_sympy_13031,sympy/sympy,sympy__sympy-13031,Manual review: retained the generic regression title and deleted all examples and outputs that specify the dimensions. The remaining title identifies the affected API and version change but does not say which shape behavior is correct. FAIL_TO_PASS test_sparse_matrix checks the zero-sized sparse hstack and vstack cases.,"In sympy 1.0:
+```
+import sympy as sy
+M1 = sy.Matrix.zeros(0, 0)
+M2 = sy.Matrix.zeros(0, 1)
+M3 = sy.Matrix.zeros(0, 2)
+M4 = sy.Matrix.zeros(0, 3)
+sy.Matrix.hstack(M1, M2, M3, M4).shape
+```
+returns 
+`(0, 6)`
+
+Now, same in sympy 1.1:
+```
+import sympy as sy
+M1 = sy.Matrix.zeros(0, 0)
+M2 = sy.Matrix.zeros(0, 1)
+M3 = sy.Matrix.zeros(0, 2)
+M4 = sy.Matrix.zeros(0, 3)
+sy.Matrix.hstack(M1, M2, M3, M4).shape
+```
+returns
+`(0, 3)
+`
+whereas:
+```
+import sympy as sy
+M1 = sy.Matrix.zeros(1, 0)
+M2 = sy.Matrix.zeros(1, 1)
+M3 = sy.Matrix.zeros(1, 2)
+M4 = sy.Matrix.zeros(1, 3)
+sy.Matrix.hstack(M1, M2, M3, M4).shape
+```
+returns
+`(1, 6)
+`
+",Sparse hstack and vstack must preserve the summed dimensions when stacking zero-sized matrices; the regression checks a 0 by 6 horizontal result and a 6 by 0 vertical result.,Manual (issue and regression-test review)

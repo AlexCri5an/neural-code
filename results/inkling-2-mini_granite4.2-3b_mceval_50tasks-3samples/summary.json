@@ -1,0 +1,1791 @@
+{
+  "schema_version": 2,
+  "run_id": "inkling-2-mini_granite4.2-3b_mceval_50tasks-3samples",
+  "benchmark": "McEval-Hard paired study",
+  "model": "thinkingmachines/Inkling-2-Mini-TEE",
+  "tasks": 50,
+  "cells": 600,
+  "usage": {
+    "prompt_tokens": 249571,
+    "cached_prompt_tokens": 124160,
+    "completion_tokens": 2228567,
+    "reasoning_tokens": 2030488,
+    "cost_usd": null,
+    "cost_entries": 0,
+    "uncosted_entries": 715,
+    "cost_sources": []
+  },
+  "inference_errors": {
+    "count": 37,
+    "by_condition_variant": {
+      "A/clear": 5,
+      "A/underspecified": 11,
+      "B/clear": 12,
+      "B/underspecified": 9
+    }
+  },
+  "questions": {
+    "by_condition_variant": {
+      "A/clear": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 150,
+        "asked": 0,
+        "rate": 0.0
+      },
+      "B/clear": {
+        "cells": 150,
+        "asked": 25,
+        "rate": 0.16666666666666666
+      },
+      "B/underspecified": {
+        "cells": 150,
+        "asked": 78,
+        "rate": 0.52
+      }
+    }
+  },
+  "performance": {
+    "A/clear": {
+      "cells": 150,
+      "passed": 123,
+      "failed": 12,
+      "timeouts": 1,
+      "errors": 14,
+      "pass_rate": 0.82
+    },
+    "A/underspecified": {
+      "cells": 150,
+      "passed": 74,
+      "failed": 48,
+      "timeouts": 2,
+      "errors": 26,
+      "pass_rate": 0.49333333333333335
+    },
+    "B/clear": {
+      "cells": 150,
+      "passed": 114,
+      "failed": 14,
+      "timeouts": 0,
+      "errors": 22,
+      "pass_rate": 0.76
+    },
+    "B/underspecified": {
+      "cells": 150,
+      "passed": 102,
+      "failed": 28,
+      "timeouts": 1,
+      "errors": 19,
+      "pass_rate": 0.68
+    }
+  },
+  "performance_by_task": {
+    "mceval_CSharp_22": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_CSharp_45": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.3333333333333333
+      }
+    },
+    "mceval_C_15": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.3333333333333333
+      }
+    },
+    "mceval_C_41": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 1,
+        "errors": 2,
+        "pass_rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 2,
+        "errors": 1,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.3333333333333333
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_C_42": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_C_43": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.3333333333333333
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_CoffeeScript_36": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Common_Lisp_27": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Dart_28": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Dart_38": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Dart_42": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Dart_51": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.3333333333333333
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.3333333333333333
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 0,
+        "timeouts": 1,
+        "errors": 1,
+        "pass_rate": 0.3333333333333333
+      }
+    },
+    "mceval_Elixir_18": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Elixir_37": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      }
+    },
+    "mceval_Emacs_Lisp_15": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      }
+    },
+    "mceval_Emacs_Lisp_23": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Erlang_10": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_FSharp_32": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      }
+    },
+    "mceval_FSharp_6": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Fortran_40": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Groovy_16": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Groovy_24": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Haskell_30": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Java_10": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Java_45": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Julia_24": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Julia_35": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.3333333333333333
+      }
+    },
+    "mceval_Kotlin_34": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_PHP_37": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_PHP_39": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_PHP_8": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Pascal_3": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_PowerShell_23": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 2,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.3333333333333333
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      }
+    },
+    "mceval_Python_22": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Racket_35": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 1,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Racket_37": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Racket_38": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Rust_13": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Shell_14": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Shell_21": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Shell_29": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      }
+    },
+    "mceval_Shell_38": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 2,
+        "failed": 1,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.6666666666666666
+      }
+    },
+    "mceval_Swift_24": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.3333333333333333
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.3333333333333333
+      }
+    },
+    "mceval_Swift_25": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Swift_38": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Tcl_13": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 1,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 2,
+        "pass_rate": 0.3333333333333333
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 3,
+        "pass_rate": 0.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Tcl_21": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Visual_Basic_10": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Visual_Basic_35": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 0,
+        "failed": 3,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 0.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    },
+    "mceval_Visual_Basic_9": {
+      "A/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "A/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/clear": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      },
+      "B/underspecified": {
+        "cells": 3,
+        "passed": 3,
+        "failed": 0,
+        "timeouts": 0,
+        "errors": 0,
+        "pass_rate": 1.0
+      }
+    }
+  },
+  "swebench_cells": [],
+  "swebench_sample_cells": [],
+  "swebench_status": "completed",
+  "generated_at": "2026-12-09T04:03:12.138545Z"
+}
